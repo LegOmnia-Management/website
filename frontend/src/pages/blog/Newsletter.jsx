@@ -15,6 +15,20 @@ const SUBSCRIBE_URL = "https://4e427ef9.sibforms.com/serve/MUIFAPDN2gwe8jwDZl0aG
 // Éditions de la newsletter : la page de chaque édition est une page statique (public/newsletter/...)
 const EDITIONS = [
     {
+        id: 'numero-5',
+        number: '5',
+        href: '/newsletter/numero-5/',
+        date: { fr: 'Semaine du 22 au 29 novembre 2026', en: 'Week of 22 to 29 November 2026' },
+        title: {
+            fr: "La Revue de Presse Juridique d'Afrique Francophone",
+            en: "The Legal Press Review of French-speaking Africa",
+        },
+        intro: {
+            fr: "Procédure pénale, budgets 2027 et charte des investissements : Abidjan, Lomé, Dakar, Brazzaville et Tunis. Dix-neuf sujets de la semaine, sourcés.",
+            en: "Criminal procedure, 2027 budgets and the investment charter: Abidjan, Lomé, Dakar, Brazzaville and Tunis. Nineteen stories of the week, sourced.",
+        },
+    },
+    {
         id: 'numero-4',
         number: '4',
         href: '/newsletter/numero-4/',
