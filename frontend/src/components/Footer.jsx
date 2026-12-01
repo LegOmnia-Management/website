@@ -18,7 +18,7 @@ const SOCIAL_LINKS = [
 
 const Footer = () => {
 
-    const { lp, t } = useLang();
+    const { lp, t, tr } = useLang();
     const { footer: txt } = t({ fr, en });
 
     return (
@@ -72,6 +72,9 @@ const Footer = () => {
                         </li>
                         <li>
                             <Link to={lp("/juridictions")}>{txt.jurisdictions}</Link>
+                        </li>
+                        <li>
+                            <Link to={lp("/jurisprudence")}>{tr("Jurisprudence", "Case law")}</Link>
                         </li>
                         <li>
                             <Link to={lp("/blog/articles")}>Blog</Link>

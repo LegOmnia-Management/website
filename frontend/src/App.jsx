@@ -11,7 +11,9 @@ import Contact from './pages/Contact';
 import Faq from './pages/Faq';
 import Geode from './pages/Geode';
 import Juridictions from './pages/Juridictions';
+import Jurisprudence from './pages/Jurisprudence';
 import CountryPage from './pages/CountryPage';
+import NotFound from './pages/NotFound';
 import Home from './pages/Home';
 import MentionsLegales from './pages/MentionsLegales';
 import Omnia from './pages/Omnia';
@@ -57,6 +59,7 @@ const PAGES = [
     { route: ROUTES.contact, element: <Contact/> },
     { route: ROUTES.faq, element: <Faq/> },
     { route: ROUTES.juridictions, element: <Juridictions/> },
+    { route: ROUTES.jurisprudence, element: <Jurisprudence/> },
     { route: { fr: `${ROUTES.juridictions.fr}/:slug`, en: `${ROUTES.juridictions.en}/:slug` }, element: <CountryPage/> },
     { route: ROUTES.waitlist, element: <Waitlist/> },
     { route: ROUTES.mentionsLegales, element: <MentionsLegales/> },
@@ -86,6 +89,8 @@ function App() {
                         <Route key={route[lang]} path={route[lang]} element={element}></Route>
                     ))
                 )}
+                {/* Toute autre URL : page 404 en noindex (évite les « soft 404 » indexées) */}
+                <Route path="*" element={<NotFound/>} />
             </Routes>
 
             <Footer/>

@@ -16,7 +16,10 @@ const ArticleDetail = () => {
     const { lang, lp, tr } = useLang();
 
     // recup article en cours (dans la langue du site si une traduction existe)
-    const article = localizeArticle(articles.find(a => a.slug === slug), lang);
+    const rawArticle = articles.find(a => a.slug === slug);
+    const article = localizeArticle(rawArticle, lang);
+    // Version anglaise sans traduction : la page affiche le texte français, on la retire de l'index (contenu dupliqué)
+    const untranslatedEn = lang === 'en' && rawArticle && rawArticle.lang !== 'en' && !rawArticle.titleEn;
     const content = localizeContent(articlesContent.find(c => c.slug === slug), lang);
 
     // recup index article en cours
@@ -41,12 +44,13 @@ const ArticleDetail = () => {
         <main className="main detailArticle">
 
             <SEOHead
-                title={article.seoTitle || `${article.title} | Blog LegOmnia`}
+                title={article.seoTitle || article.title}
                 description={article.seoDescription || article.recap}
                 canonical={`/blog/articles/${article.slug}`}
                 ogImage={article.ogImage || article.img}
                 ogType="article"
                 contentLang={article.lang}
+                noIndex={untranslatedEn}
             />
 
             <script
@@ -56,9 +60,9 @@ const ArticleDetail = () => {
                         "@context": "https://schema.org",
                         "@type": "BreadcrumbList",
                         "itemListElement": [
-                            { "@type": "ListItem", "position": 1, "name": tr("Accueil", "Home"), "item": `https://legomnia.com${lp("/")}` },
-                            { "@type": "ListItem", "position": 2, "name": "Articles", "item": `https://legomnia.com${lp("/blog/articles")}` },
-                            { "@type": "ListItem", "position": 3, "name": article.title, "item": `https://legomnia.com${lp(`/blog/articles/${article.slug}`)}` }
+                            { "@type": "ListItem", "position": 1, "name": tr("Accueil", "Home"), "item": `https://www.legomnia.com${lp("/")}` },
+                            { "@type": "ListItem", "position": 2, "name": "Articles", "item": `https://www.legomnia.com${lp("/blog/articles")}` },
+                            { "@type": "ListItem", "position": 3, "name": article.title, "item": `https://www.legomnia.com${lp(`/blog/articles/${article.slug}`)}` }
                         ]
                     })
                 }}
@@ -85,12 +89,12 @@ const ArticleDetail = () => {
                             "name": "LegOmnia",
                             "logo": {
                                 "@type": "ImageObject",
-                                "url": "https://legomnia.com/logo.png"
+                                "url": "https://www.legomnia.com/favicon.svg"
                             }
                         },
                         "mainEntityOfPage": {
                             "@type": "WebPage",
-                            "@id": `https://legomnia.com${lp(`/blog/articles/${article.slug}`)}`
+                            "@id": `https://www.legomnia.com${lp(`/blog/articles/${article.slug}`)}`
                         }
                     })
                 }}
