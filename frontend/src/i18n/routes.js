@@ -23,6 +23,7 @@ export const ROUTES = {
     contact:         { fr: '/contact',                                       en: '/en/contact' },
     faq:             { fr: '/faq',                                           en: '/en/faq' },
     juridictions:    { fr: '/juridictions',                                  en: '/en/jurisdictions' },
+    jurisprudence:   { fr: '/jurisprudence',                                 en: '/en/case-law' },
     waitlist:        { fr: '/liste-attente',                                 en: '/en/waitlist' },
     mentionsLegales: { fr: '/mentions-legales',                              en: '/en/legal-notice' },
     articles:        { fr: '/blog/articles',                                 en: '/en/blog/articles' },

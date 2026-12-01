@@ -13,6 +13,7 @@ const Webinaires = () => {
                 title={tr("Webinaires LegOmnia : droit africain et legaltech", "LegOmnia webinars: African law and legaltech")}
                 description={tr("Participez aux webinaires LegOmnia sur le droit OHADA, la legaltech en Afrique et les outils de recherche juridique pour avocats et juristes.", "Join LegOmnia webinars on OHADA law, legaltech in Africa and legal research tools for lawyers and in-house counsel.")}
                 canonical="/blog/webinaires"
+                noIndex={true}
             />
 
             {/* Hero */}
