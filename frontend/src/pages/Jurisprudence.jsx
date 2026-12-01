@@ -5,6 +5,8 @@ import useLang from '../i18n/useLang';
 import SEOHead from '../components/SEOHead';
 import { BASE_URL } from '../data/siteMeta';
 import { ROUTES } from '../i18n/routes';
+import { countryPagePath } from '../data/countryPages';
+import { JURISDICTIONS } from '../data/juridictions';
 
 import '../assets/styles/jurisdiction.css';
 
@@ -131,6 +133,19 @@ const Jurisprudence = () => {
                             'Compare solutions from several OHADA countries to assess how consistent a rule is across the area.'
                         )}
                     </li>
+                </ul>
+            </section>
+
+            <section className="container jurisdiction__section" aria-labelledby="pays-title">
+                <h2 id="pays-title" className="title__h2">
+                    {tr('Jurisprudence par pays', 'Case law by country')}
+                </h2>
+                <ul>
+                    {Object.entries(JURISDICTIONS).map(([iso, country]) => (
+                        <li key={iso}>
+                            <Link to={countryPagePath(iso, lang)}>{country.name[lang]}</Link>
+                        </li>
+                    ))}
                 </ul>
             </section>
 
