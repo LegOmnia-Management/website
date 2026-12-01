@@ -134,6 +134,9 @@ const Home = () => {
                 </div>
             </section>
 
+            {/* Newsletter */}
+            <NewsletterPromo />
+
             {/* Carte */}
             <section className="home__map">
                 <div className="container">
@@ -270,7 +273,6 @@ const Home = () => {
             </section>
             <LatestPublications />
             <FaqSection group="home" />
-            <NewsletterPromo />
         </main>
     );
 };
