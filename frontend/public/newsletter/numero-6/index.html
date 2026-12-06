@@ -1,0 +1,1032 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La Revue de Presse Juridique d'Afrique Francophone · numéro 6</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ibarra+Real+Nova:ital,wght@0,400;0,700;1,400&family=Lato:wght@400;700&display=swap">
+<style>
+:root {
+  --paper: #fff1e5; --paper-2: #f7e4d3; --ink: #1a1a1a; --muted: #66605c; --rule: #1a1a1a; --rule-soft: #d9cfc4;
+  --violet: #6b63d0; --link: #4a0f9d; --turq: #5ce1e6; --on-ink: #fff1e5;
+  --f-display: "Ibarra Real Nova", Georgia, "Times New Roman", serif;
+  --f-ui: Lato, "Helvetica Neue", Arial, sans-serif;
+  --gutter: clamp(16px, 4vw, 32px);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #1d1916; --paper-2: #26211d; --ink: #f4ebe2; --muted: #b5aaa0; --rule: #f4ebe2; --rule-soft: #3b342e;
+    --violet: #a9a3ff; --link: #c4bfff; --on-ink: #1d1916; color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--f-display); font-size: 18px; line-height: 1.6; padding-inline: var(--gutter); padding-block: 0 56px; }
+a { color: var(--link); }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--violet); outline-offset: 3px; }
+.wrap { max-width: 1040px; margin-inline: auto; }
+
+.mast { border-top: 4px solid var(--rule); margin-top: 18px; padding-top: 14px; text-align: center; }
+.mast .eyebrow { font: 700 11px var(--f-ui); letter-spacing: .22em; text-transform: uppercase; color: var(--link); }
+.mast h1 { font-size: clamp(30px, 7vw, 52px); line-height: 1.05; font-weight: 700; margin: 6px 0 4px; letter-spacing: -.01em; text-wrap: balance; }
+.par { font: 700 12px var(--f-ui); letter-spacing: .08em; color: var(--link); margin: -2px 0 6px; text-align: center; }
+.mast .date { font: 13px var(--f-ui); color: var(--muted); }
+.dbl { border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule-soft); height: 5px; margin-top: 14px; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 8px 10px; justify-content: center; padding: 16px 0 4px; }
+.chips button { font: 700 12px var(--f-ui); letter-spacing: .06em; text-transform: uppercase; background: transparent; color: var(--ink); border: 1px solid var(--rule); padding: 7px 12px; cursor: pointer; }
+.chips button:hover { background: var(--ink); color: var(--on-ink); }
+
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin-top: 22px; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+.stat { padding: 14px 16px 14px 0; background: none; border: 0; border-right: 1px solid var(--rule-soft); text-align: left; cursor: pointer; font: inherit; color: inherit; min-width: 0; }
+.stat:last-child { border-right: 0; }
+.stat + .stat { padding-left: 16px; }
+.stat b { display: block; font-size: 36px; line-height: 1.05; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.stat b small { font: 700 12px var(--f-ui); letter-spacing: .04em; margin-left: 4px; color: var(--link); text-transform: uppercase; }
+.stat span { display: block; font: 13px/1.4 var(--f-ui); color: var(--muted); margin-top: 4px; }
+.stat:hover b { color: var(--link); }
+@media (max-width: 600px) { .stat, .stat + .stat { padding-left: 0; border-right: 0; border-bottom: 1px solid var(--rule-soft); } .stat:last-child { border-bottom: 0; } }
+
+.label { font: 700 11px var(--f-ui); letter-spacing: .2em; text-transform: uppercase; color: var(--link); }
+.edito { max-width: 760px; margin: 30px auto 0; }
+.edito p { font-size: 21px; line-height: 1.55; font-style: italic; margin: 8px 0 0; text-wrap: pretty; }
+
+.art { background: var(--ab); aspect-ratio: 16 / 9; width: 100%; overflow: hidden; display: block; }
+.art svg { display: block; width: 100%; height: 100%; }
+.art[data-d="penal"]    { --ab: #1f1a17; --af: #fff1e5; --aa: #5ce1e6; }
+.art[data-d="fisc"]     { --ab: #1f1a17; --af: #fff1e5; --aa: #e896f6; }
+.art[data-d="banque"]   { --ab: #12384a; --af: #fff1e5; --aa: #5ce1e6; }
+.art[data-d="invest"]   { --ab: #7a3b12; --af: #fff1e5; --aa: #5ce1e6; }
+.art[data-d="mines"]    { --ab: #5b2a52; --af: #fff1e5; --aa: #5ce1e6; }
+.art[data-d="secteurs"] { --ab: #6b63d0; --af: #fff1e5; --aa: #1a1a1a; }
+.art .f  { fill: var(--af); }
+.art .fm { fill: var(--af); opacity: .45; }
+.art .a  { fill: var(--aa); }
+.art .sf { stroke: var(--af); fill: none; }
+.art .sa { stroke: var(--aa); fill: none; }
+
+.une { margin-top: 34px; border-top: 1px solid var(--rule); padding-top: 14px; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 28px; align-items: start; }
+.une h2 { font-size: clamp(28px, 4.4vw, 42px); line-height: 1.1; font-weight: 700; margin: 8px 0 12px; text-wrap: balance; }
+.une h2 a, .card h3 a, .brief h3 a { color: inherit; text-decoration: none; }
+.une h2 a:hover, .card h3 a:hover, .brief h3 a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.une .dek { font-size: 19px; margin: 0 0 14px; }
+.meta { font: 12px var(--f-ui); color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: center; }
+.tag { font: 700 10.5px var(--f-ui); letter-spacing: .08em; text-transform: uppercase; border: 1px solid var(--rule); padding: 3px 7px; color: var(--ink); }
+.read { font: 700 13px var(--f-ui); letter-spacing: .04em; text-transform: uppercase; color: var(--link); text-decoration: none; }
+.read:hover { text-decoration: underline; }
+@media (max-width: 760px) { .une { grid-template-columns: minmax(0, 1fr); } .une .art-link { order: -1; } }
+
+.sec { margin-top: 44px; scroll-margin-top: 12px; }
+.sec-h { border-top: 2px solid var(--rule); padding-top: 8px; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.sec-h h2 { font: 700 13px var(--f-ui); letter-spacing: .18em; text-transform: uppercase; margin: 0; }
+.sec-h span { font: 12px var(--f-ui); color: var(--muted); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 30px 28px; margin-top: 18px; }
+.card { min-width: 0; display: flex; flex-direction: column; gap: 10px; }
+.card .kick, .brief .kick { font: 700 11px var(--f-ui); letter-spacing: .14em; text-transform: uppercase; color: var(--link); }
+.card h3 { font-size: 24px; line-height: 1.18; font-weight: 700; margin: 0; text-wrap: balance; }
+.card p { font-size: 17px; line-height: 1.5; margin: 0; }
+.card .art-link { display: block; }
+
+.briefs { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 440px), 1fr)); gap: 0 32px; margin-top: 6px; }
+.brief { border-top: 1px solid var(--rule-soft); padding: 14px 0; min-width: 0; }
+.brief h3 { font-size: 20px; line-height: 1.25; margin: 4px 0 6px; font-weight: 700; text-wrap: balance; }
+.brief p { font-size: 16px; line-height: 1.5; margin: 0 0 6px; }
+
+.cta-site { margin: 18px 0 0; }
+.btn { display: inline-block; background: var(--link); color: var(--paper); font: 700 13px var(--f-ui); padding: 10px 16px; text-decoration: none; }
+.btn-2 { background: transparent; color: var(--link); border: 2px solid var(--link); }
+
+.foot { margin-top: 56px; border-top: 4px solid var(--rule); padding-top: 14px; font: 12px/1.65 var(--f-ui); color: var(--muted); max-width: 760px; }
+.foot b { color: var(--link); }
+.foot .ia { margin: 10px 0 0; font: 700 12px var(--f-ui); color: var(--ink); }
+
+.reader { max-width: 700px; margin-inline: auto; padding-top: 22px; }
+.back { font: 700 12px var(--f-ui); letter-spacing: .08em; text-transform: uppercase; background: none; border: 0; color: var(--link); cursor: pointer; padding: 6px 0; }
+.back:hover { text-decoration: underline; }
+.reader .kick { margin-top: 18px; }
+.reader h1 { font-size: clamp(30px, 6vw, 46px); line-height: 1.1; font-weight: 700; margin: 8px 0 14px; text-wrap: balance; }
+.reader .dek { font-size: 21px; line-height: 1.45; font-style: italic; margin: 0 0 18px; text-wrap: pretty; }
+.byline { border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule-soft); padding: 10px 0; margin-bottom: 20px; }
+.reader .art { margin-bottom: 26px; }
+.prose p { margin: 0 0 1.05em; text-wrap: pretty; }
+.prose h2 { font-size: 25px; line-height: 1.2; margin: 1.6em 0 .5em; font-weight: 700; }
+.prose ul { margin: 0 0 1.2em; padding-left: 1.2em; }
+.prose li { margin-bottom: .45em; }
+.note { font: 15px/1.6 var(--f-ui); background: var(--paper-2); border-top: 2px solid var(--violet); padding: 12px 16px; margin: 1.6em 0; }
+.note b { color: var(--link); }
+.tablewrap { overflow-x: auto; margin: 0 0 1.4em; }
+table { border-collapse: collapse; width: 100%; font: 15px/1.45 var(--f-ui); min-width: 460px; }
+th { text-align: left; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; border-bottom: 2px solid var(--rule); padding: 8px 10px 8px 0; }
+td { border-bottom: 1px solid var(--rule-soft); padding: 9px 10px 9px 0; vertical-align: top; }
+td:first-child { font-weight: 700; }
+
+.fiche { border: 2px solid var(--rule); margin: 34px 0 28px; }
+.fiche-h { background: var(--ink); color: var(--on-ink); padding: 10px 16px; display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+.fiche-h strong { font: 700 12px var(--f-ui); letter-spacing: .2em; text-transform: uppercase; }
+.fiche-h span { font: 700 10.5px var(--f-ui); letter-spacing: .08em; text-transform: uppercase; border: 1px solid var(--on-ink); padding: 3px 8px; }
+.fiche dl { margin: 0; font: 15px/1.5 var(--f-ui); }
+.fiche .row { display: grid; grid-template-columns: 168px minmax(0, 1fr); gap: 4px 16px; padding: 10px 16px; border-top: 1px solid var(--rule-soft); }
+.fiche .row:first-child { border-top: 0; }
+.fiche dt { font-weight: 700; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); padding-top: 2px; }
+.fiche dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.fiche .verif { background: var(--paper-2); font: 13px/1.5 var(--f-ui); color: var(--muted); padding: 10px 16px; border-top: 1px solid var(--rule); }
+@media (max-width: 560px) { .fiche .row { grid-template-columns: minmax(0, 1fr); } }
+.src h2 { font: 700 12px var(--f-ui); letter-spacing: .2em; text-transform: uppercase; border-top: 2px solid var(--rule); padding-top: 8px; margin: 0 0 8px; }
+.src ul { font: 15px/1.5 var(--f-ui); margin: 0; padding-left: 1.1em; }
+.src li { margin-bottom: 6px; overflow-wrap: anywhere; }
+.pn { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; margin-top: 36px; border-top: 1px solid var(--rule); padding-top: 16px; }
+.pn a { text-decoration: none; color: inherit; display: block; }
+.pn small { display: block; font: 700 11px var(--f-ui); letter-spacing: .14em; text-transform: uppercase; color: var(--link); margin-bottom: 4px; }
+.pn span { font-size: 18px; line-height: 1.25; font-weight: 700; }
+.pn a:hover span { text-decoration: underline; }
+.pn .next { text-align: right; }
+@media (max-width: 560px) { .pn { grid-template-columns: minmax(0, 1fr); } .pn .next { text-align: left; } }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+/* Numéro 6 · semaine du 29 novembre au 6 décembre 2026. Faits tirés des sources citées (consultées le 6/12/2026). */
+const NUMERO = 6;
+const SEMAINE = "semaine du 29 novembre au 6 décembre 2026";
+const MOIS = "6 décembre 2026";
+
+const DOMAINS = {
+  penal:    { label: "Justice pénale", short: "Pénal" },
+  fisc:     { label: "Finances publiques, fiscalité et douane", short: "Fiscalité" },
+  banque:   { label: "Banque, finance et lutte contre le blanchiment", short: "Banque" },
+  invest:   { label: "Investissement et fonds souverains", short: "Investissement" },
+  mines:    { label: "Mines et industries extractives", short: "Mines" },
+  secteurs: { label: "Administration, foncier et secteurs", short: "Secteurs" }
+};
+
+const ARTS = [
+/* ================================================================== À LA UNE */
+{
+  id: "ci-code-penal-orpaillage", d: "penal", art: "scales", une: true,
+  pays: "Côte d'Ivoire", date: "3 décembre 2026",
+  kicker: "Justice pénale · Côte d'Ivoire",
+  title: "Côte d'Ivoire : le Code pénal durci contre l'orpaillage illégal, les violences sexuelles et la sextorsion",
+  dek: "Présentée aux députés le 3 décembre, la réforme porte jusqu'à 20 ans de prison et 500 millions de FCFA d'amende les peines des financiers et commanditaires de l'orpaillage. Elle redéfinit aussi le viol et crée des incriminations nouvelles.",
+  status: "Projet de loi adopté en commission",
+  body: [
+    "Le garde des Sceaux, ministre de la Justice et des Droits de l'Homme, Jean Sansan Kambilé, a présenté le 3 décembre 2026 devant la Commission des affaires générales et institutionnelles (CAGI) de l'Assemblée nationale le projet de loi modifiant la loi n° 2019-574 du 26 juin 2019 portant Code pénal, déjà modifiée par les lois du 21 décembre 2021 et du 11 juillet 2024. Le texte avait été adopté en Conseil des ministres le 23 septembre 2026. Il complète la réforme de la procédure pénale engagée par le gouvernement le 25 novembre.",
+    "Selon le communiqué du Conseil des ministres, l'objectif est double : rendre la législation plus conforme aux engagements internationaux de la Côte d'Ivoire et répondre plus efficacement aux nouvelles formes de criminalité.",
+    { h: "Orpaillage illégal : toute la chaîne visée" },
+    "Le cœur du texte est la répression de l'orpaillage clandestin, qui ne vise plus seulement l'exploitant sur le site mais l'ensemble de ceux qui le rendent possible.",
+    { table: {
+      head: ["Personnes visées", "Peine prévue par le projet"],
+      rows: [
+        ["Auteurs d'orpaillage illégal", "Peine portée de 5 à 10 ans d'emprisonnement ; la prison s'ajoute obligatoirement à l'amende"],
+        ["Financiers, commanditaires, fournisseurs de moyens, propriétaires de sites", "10 à 20 ans d'emprisonnement et 100 à 500 millions de FCFA d'amende"],
+        ["Commerce illicite de produits chimiques et d'explosifs liés à l'orpaillage", "10 à 20 ans d'emprisonnement et 100 à 500 millions de FCFA d'amende"],
+        ["Agents publics impliqués", "Jusqu'à 20 ans d'emprisonnement et confiscation de leurs biens"],
+        ["Étrangers condamnés", "Expulsion du territoire possible"]
+      ]
+    } },
+    { h: "Violences sexuelles et sextorsion" },
+    { ul: [
+      "la définition du viol est revue : le mariage ne permet plus de présumer le consentement ;",
+      "le fait d'administrer une substance à la victime à son insu pour commettre l'infraction peut être puni de la réclusion à perpétuité ;",
+      "la sextorsion, chantage à caractère sexuel, est réprimée ; lorsqu'elle a entraîné la mort de la victime, la peine peut atteindre 20 ans."
+    ] },
+    { h: "Cohésion sociale et environnement" },
+    { ul: [
+      "protection pénale des rois et chefs traditionnels ;",
+      "répression du racisme, de la xénophobie, du tribalisme et des discriminations ;",
+      "remblais non autorisés sur les rivages et voies d'eau : 5 à 10 ans d'emprisonnement et 50 à 100 millions de FCFA d'amende."
+    ] },
+    { h: "Ce que cela change en pratique" },
+    { ul: [
+      "pour les sociétés minières et leurs sous-traitants : un risque pénal accru pour toute fourniture de moyens (engins, intrants chimiques, explosifs, financement) à des exploitations non autorisées, d'où l'intérêt d'un contrôle renforcé de la chaîne d'approvisionnement ;",
+      "pour les négociants, transporteurs et fournisseurs de produits chimiques : la qualification de fournisseur de moyens les expose aux peines les plus lourdes ;",
+      "pour les propriétaires fonciers : la mise à disposition d'un terrain à une exploitation illégale devient une infraction lourdement sanctionnée ;",
+      "pour les administrations : la responsabilité personnelle des agents publics complices est expressément visée."
+    ] },
+    { note: "À retenir. Le texte n'est pas encore en vigueur. Les peines décrites sont celles du projet présenté aux députés ; elles peuvent évoluer lors du vote en plénière puis au Sénat." },
+    { h: "Calendrier" },
+    "Après l'examen en commission, le projet doit être voté en séance plénière par l'Assemblée nationale, puis examiné par le Sénat. Il entrera en vigueur après promulgation et publication au Journal officiel."
+  ],
+  fiche: [
+    ["Autorité", "Gouvernement (ministère de la Justice et des Droits de l'Homme) ; Assemblée nationale, Commission des affaires générales et institutionnelles"],
+    ["Texte", "Projet de loi modifiant la loi n° 2019-574 du 26 juin 2019 portant Code pénal, modifiée par les lois du 21 décembre 2021 et du 11 juillet 2024"],
+    ["Statut", "Adopté en Conseil des ministres le 23 septembre 2026 ; examiné en commission le 3 décembre 2026"],
+    ["Peine maximale (orpaillage)", "20 ans d'emprisonnement et 500 millions de FCFA d'amende pour les financiers et commanditaires"],
+    ["Personnes concernées", "Opérateurs miniers, négociants, fournisseurs d'intrants, propriétaires fonciers, agents publics, justiciables"],
+    ["Entrée en vigueur", "Après vote du Parlement, promulgation et publication au Journal officiel"],
+    ["Prochaine étape", "Séance plénière de l'Assemblée nationale, puis Sénat"]
+  ],
+  verif: "Communiqué du Conseil des ministres du 23 septembre 2026 (Abidjan.net, Fraternité Matin) pour l'objet du texte ; Koaci, AIP, APA et Alwihda Info pour le détail des peines ; Koaci pour l'examen en commission du 3 décembre. Les montants et durées concordent entre les sources.",
+  sources: [
+    { t: "Koaci : orpaillage clandestin, sextorsion, viol, le nouveau Code pénal prévoit jusqu'à 20 ans de prison (3 décembre 2026)", u: "https://www.koaci.com/article/2026/12/03/cote-divoire/politique/cote-divoire-orpaillage-clandestin-sextorsion-viol-le-nouveau-code-penal-prevoit-une-repression-musclee-jusqua-20-ans-de-prison-et-500-millions-fcfa-damende-pour-les-auteurs_203317.html" },
+    { t: "Abidjan.net : communiqué du Conseil des ministres du 23 septembre 2026", u: "https://news.abidjan.net/articles/749359/communique-du-conseils-des-ministres-du-mercredi-23-septembre-2026" },
+    { t: "AIP : le gouvernement renforce les sanctions contre l'orpaillage illégal, les violences sexuelles et les atteintes à l'environnement", u: "https://www.aip.ci/cote-divoire-aip-le-gouvernement-renforce-les-sanctions-contre-lorpaillage-illegal-les-violences-sexuelles-et-les-atteintes-a-lenvironnement/" },
+    { t: "APA : des sanctions plus lourdes contre l'orpaillage illégal", u: "https://fr.apanews.net/cote-divoire/rci-des-sanctions-plus-lourdes-contre-lorpaillage-illegal/" },
+    { t: "Fraternité Matin : orpaillage illégal, le gouvernement renforce le dispositif pénal", u: "https://www.fratmat.info/article/2644730/politique/orpaillage-illegal-le-gouvernement-renforce-le-dispositif-penal" },
+    { t: "Alwihda Info : le gouvernement durcit la loi contre l'orpaillage illégal et les commanditaires", u: "https://www.alwihdainfo.com/cote-divoire-le-gouvernement-durcit-la-loi-contre-lorpaillage-illegal-et-les-commanditaires/" }
+  ]
+},
+
+/* ================================================================== CAMEROUN */
+{
+  id: "cameroun-plf-2027", d: "fisc", art: "budgets",
+  pays: "Cameroun", date: "3 décembre 2026",
+  kicker: "Finances publiques · Cameroun",
+  title: "Cameroun : un projet de budget 2027 de 9 761,7 milliards de FCFA, qui taxe plateformes, fintechs et paiements en espèces",
+  dek: "Le projet de loi de finances, en hausse de 10,7 %, vise un déficit de 2,4 % du PIB. Il crée un impôt minimum sur le chiffre d'affaires local des services numériques et une retenue de 5 % sur les commissions des fintechs.",
+  status: "Projet de loi déposé à l'Assemblée nationale",
+  body: [
+    "Le Premier ministre Joseph Dion Ngute a présenté le 3 décembre 2026 devant l'Assemblée nationale le programme économique, financier, social et culturel du gouvernement, qui accompagne le projet de loi de finances pour 2027. Selon l'article 74 du projet, le budget de l'État s'équilibre en ressources et en dépenses à 9 761,7 milliards de FCFA, contre 8 816,4 milliards dans la loi de finances initiale de 2026, soit une hausse de 10,7 %. Le gouvernement retient une croissance de 3,6 % et une inflation de 3 %.",
+    { h: "Les grands équilibres" },
+    { table: {
+      head: ["Poste", "Montant 2027"],
+      rows: [
+        ["Budget total", "9 761,7 Md FCFA (budget général 9 576,0 ; comptes d'affectation spéciale 185,7)"],
+        ["Recettes budgétaires nettes", "6 062,4 Md FCFA, dont recettes fiscales 4 862,7 et pétrolières 591,2"],
+        ["Dépenses budgétaires", "7 011,2 Md FCFA, dont 1 790,6 d'investissement"],
+        ["Déficit", "948,8 Md FCFA, soit 2,4 % du PIB"],
+        ["Besoins de financement", "3 619,3 Md FCFA"],
+        ["Emprunts de marché autorisés", "Jusqu'à 2 050 Md FCFA (650 sur le marché intérieur, 1 400 à l'extérieur)"]
+      ]
+    } },
+    "Le déficit reste sous le seuil de 2,5 % retenu dans le cadre de la surveillance multilatérale de la CEMAC. Les intérêts et commissions de la dette sont estimés à 724,5 milliards de FCFA.",
+    { h: "Numérique, fintech, espèces : les mesures qui concernent les entreprises" },
+    { ul: [
+      "services numériques : minimum libératoire de 3 % du chiffre d'affaires réalisé localement, ou option pour une imposition à 30 % du bénéfice ;",
+      "fintechs et paris : retenue à la source de 5 % sur les commissions perçues par les fintechs et sur les gains de paris ;",
+      "plateformes de commerce en ligne : déclaration sommaire 24 heures avant l'arrivée des marchandises et rapports mensuels ;",
+      "paiements en espèces de 100 000 FCFA ou plus : charges non déductibles et droit de timbre de 1 %."
+    ] },
+    { h: "Douane et accises" },
+    { ul: [
+      "exonérations de 24 mois sur les équipements pour l'eau, les énergies renouvelables, l'élevage, la pêche et l'aquaculture ;",
+      "abattement de 50 % pour les véhicules électriques et de 30 % pour les hybrides rechargeables ;",
+      "droits de 5 % sur certains blés et de 10 % sur le riz standard ; fin du taux réduit sur le maïs ;",
+      "droits d'accises jusqu'à 25 % (12,5 % pour les fromages) ; 100 FCFA par kilo de sucre raffiné ; 25 FCFA par kilo de sel ; minimum de 5 000 FCFA pour 1 000 cigarettes."
+    ] },
+    { note: "À retenir. Le Premier ministre a évoqué devant les députés une enveloppe de 9 732 milliards de FCFA, alors que le projet de loi retient 9 761,7 milliards. Les mesures fiscales ne s'appliqueront qu'après le vote du Parlement et la promulgation de la loi de finances." }
+  ],
+  fiche: [
+    ["Autorité", "Gouvernement du Cameroun ; Assemblée nationale (session budgétaire)"],
+    ["Texte", "Projet de loi de finances de la République du Cameroun pour l'exercice 2027"],
+    ["Statut", "Déposé au Parlement ; programme du gouvernement présenté le 3 décembre 2026"],
+    ["Chiffres clés", "9 761,7 Md FCFA ; recettes nettes 6 062,4 Md ; déficit 948,8 Md (2,4 % du PIB)"],
+    ["Personnes concernées", "Plateformes numériques, fintechs, opérateurs de paris, importateurs, industries agroalimentaires et du tabac, toutes entreprises (paiements en espèces)"],
+    ["Entrée en vigueur", "1er janvier 2027, après adoption et promulgation"],
+    ["Prochaine étape", "Vote de l'Assemblée nationale puis du Sénat"]
+  ],
+  verif: "Cameroon Tribune pour les montants du projet et le discours du Premier ministre ; EcoMatin, Financial Afrik et Sikafinance pour les grands équilibres. L'écart entre 9 732 et 9 761,7 milliards de FCFA provient des deux sources de Cameroon Tribune.",
+  sources: [
+    { t: "Cameroon Tribune : budget 2027, 6 062 milliards de FCFA de recettes et 2,4 % de déficit", u: "https://cameroon-tribune.cm/article.html/83280/fr.html/details_2" },
+    { t: "Cameroon Tribune : loi de finances 2027, un projet de 9 732 milliards de F (4 décembre 2026)", u: "https://cameroon-tribune.cm/articles/12306/fr/details_2" },
+    { t: "EcoMatin : le gouvernement prévoit un budget de 9 762 milliards FCFA en 2027", u: "https://ecomatin.net/cameroun-le-gouvernement-prevoit-un-budget-de-9-762-milliards-fcfa-en-2027-en-hausse-de-107" },
+    { t: "Financial Afrik : un budget 2027 d'environ 16,22 milliards USD sous pression de la dette", u: "https://www.financialafrik.com/2026/11/30/cameroun-un-budget-2027-denviron-1622-milliards-usd-sous-pression-de-la-dette/" },
+    { t: "Sikafinance : le Cameroun prévoit un budget de 9 761,7 milliards FCFA en 2027", u: "https://www.sikafinance.com/marches/le-cameroun-prevoit-un-budget-de-9-761-7-milliards-fcfa-en-2027_66013" }
+  ]
+},
+
+/* ================================================================== BANQUE SANCTIONS */
+{
+  id: "bceao-cobac-sanctions-bancaires", d: "banque", art: "columns",
+  pays: "UEMOA et CEMAC", date: "1er décembre 2026",
+  kicker: "Supervision bancaire · UEMOA et CEMAC",
+  title: "Sanctions bancaires : la BCEAO fixe un nouveau barème des amendes, la COBAC frappe une banque de 195,5 millions de FCFA",
+  dek: "L'instruction n° 028-12-2026 de la BCEAO entre en vigueur le 1er janvier 2027. En Afrique centrale, la COBAC a sanctionné sept établissements et écarté plusieurs dirigeants.",
+  status: "Instruction publiée ; décisions disciplinaires",
+  body: [
+    "Les deux régulateurs bancaires de la zone franc ont durci, en parallèle, l'encadrement des sanctions contre les établissements de crédit et leurs dirigeants.",
+    { h: "UEMOA : l'instruction n° 028-12-2026" },
+    "La BCEAO a publié l'instruction n° 028-12-2026 du 1er décembre 2026 fixant les montants et les modalités d'application des sanctions pécuniaires prononcées par la Commission bancaire de l'UMOA à l'encontre des établissements de crédit et des compagnies financières. Le texte entre en vigueur le 1er janvier 2027. Il abroge et remplace notamment l'instruction n° 001-03-2019 du 25 mars 2019 et l'instruction n° 006-05-2018 du 16 mai 2018.",
+    "Le niveau des amendes compte : lors de sa 155e session, tenue les 29 et 30 septembre 2026, le Collège de supervision de la Commission bancaire de l'UMOA a infligé un blâme et une sanction pécuniaire de 300 millions de FCFA à trois banques, implantées en Côte d'Ivoire, au Niger et au Sénégal. Les manquements portaient sur la gouvernance, la gestion des risques et la lutte contre le blanchiment, ainsi que sur les normes prudentielles pour la banque nigérienne.",
+    { h: "CEMAC : la session disciplinaire de la COBAC" },
+    "Réunie en session disciplinaire le 27 octobre 2026 à Libreville sous la présidence du gouverneur de la BEAC, Yvon Sana Bangui, la Commission bancaire de l'Afrique centrale a examiné la situation de trois établissements de crédit et de quatre établissements de microfinance. Les décisions ont été rendues publiques au début de décembre.",
+    { ul: [
+      "une amende de 195 540 000 FCFA contre un établissement de crédit ;",
+      "le retrait de l'agrément d'un directeur général ;",
+      "la démission d'office de deux présidents de conseil d'administration ;",
+      "l'interdiction d'exercer pendant cinq ans pour trois dirigeants d'établissements de microfinance ;",
+      "des amendes de 1 à 13 millions de FCFA contre des dirigeants d'établissements de crédit et de microfinance."
+    ] },
+    "La COBAC n'a pas précisé la nature de l'infraction ayant motivé l'amende la plus lourde, ni le montant cumulé des sanctions de la session.",
+    { note: "À retenir. Dans les deux zones, les dirigeants sont personnellement exposés : retrait d'agrément, démission d'office et interdiction d'exercer s'ajoutent aux amendes contre l'établissement. Les banques de l'UEMOA doivent intégrer le nouveau barème à leur cartographie des risques de conformité avant le 1er janvier 2027." }
+  ],
+  fiche: [
+    ["Autorités", "BCEAO et Commission bancaire de l'UMOA ; Commission bancaire de l'Afrique centrale (COBAC)"],
+    ["Textes et actes", "Instruction n° 028-12-2026 du 1er décembre 2026 ; décisions de la 155e session de la Commission bancaire de l'UMOA ; décisions de la session disciplinaire de la COBAC du 27 octobre 2026"],
+    ["Textes abrogés", "Notamment les instructions n° 001-03-2019 du 25 mars 2019 et n° 006-05-2018 du 16 mai 2018"],
+    ["Entrée en vigueur", "Instruction BCEAO : 1er janvier 2027"],
+    ["Personnes concernées", "Établissements de crédit, compagnies financières, établissements de microfinance et leurs dirigeants"],
+    ["Prochaine étape", "Application du nouveau barème aux procédures ouvertes à partir de 2027"]
+  ],
+  verif: "Site de la BCEAO pour l'instruction et pour le communiqué de la Commission bancaire ; EcoMatin et Droit Médias Finance pour la session de la COBAC. Le barème détaillé figure dans le texte intégral de l'instruction, disponible sur le site de la BCEAO.",
+  sources: [
+    { t: "BCEAO : instruction n° 028-12-2026 fixant les montants et les modalités d'application des sanctions pécuniaires", u: "https://www.bceao.int/fr/reglementations/instruction-ndeg-028-12-2026-fixant-les-montants-et-les-modalites-dapplication-des" },
+    { t: "BCEAO : sanctions disciplinaires et pécuniaires prononcées par le Collège de supervision de la Commission bancaire", u: "https://www.bceao.int/index.php/fr/communique-presse/sanctions-disciplinaires-et-pecuniaires-prononcees-par-le-college-de-6" },
+    { t: "EcoMatin : la COBAC inflige une amende de 195 millions FCFA à une banque", u: "https://ecomatin.net/la-cobac-inflige-une-amende-de-195-millions-fcfa-a-une-banque-et-ecarte-trois-dirigeants-de-microfinance" },
+    { t: "Droit Médias Finance : une amende de 195 540 000 FCFA et des démissions d'office prononcées par la COBAC", u: "https://droitmediasfinance.com/index.php/actualites/droit-bancaire/1454-cemac-une-amende-de-195-540-000-fcfa-contre-un-etablissement-de-credit-et-des-demissions-doffice-de-pca-prononcees-par-la-cobac" }
+  ]
+},
+
+/* ================================================================== BÉNIN LBC */
+{
+  id: "benin-lbc-ft-loi-2024-01", d: "banque", art: "shield",
+  pays: "Bénin", date: "2 décembre 2026",
+  kicker: "Lutte contre le blanchiment · Bénin",
+  title: "Bénin : la loi de 2024 contre le blanchiment révisée, deux décrets sur la coordination et les sanctions ciblées",
+  dek: "Le projet de loi part à l'Assemblée nationale. Un mois après l'adoption de la stratégie nationale 2026-2030, le gouvernement complète le dispositif exigé par le GIABA.",
+  status: "Projet de loi transmis ; décrets adoptés",
+  body: [
+    "Le Conseil des ministres du 2 décembre 2026 a décidé de transmettre à l'Assemblée nationale un projet de loi modifiant la loi n° 2024-01 du 20 février 2024 relative à la lutte contre le blanchiment de capitaux, le financement du terrorisme et de la prolifération des armes de destruction massive.",
+    { h: "Trois textes" },
+    { ul: [
+      "le projet de loi modifiant la loi n° 2024-01, soumis au vote des députés ;",
+      "un décret portant attributions, organisation et fonctionnement du Comité national de coordination des activités de lutte contre le blanchiment, le financement du terrorisme et de la prolifération ;",
+      "un décret de mise en conformité du régime des sanctions financières ciblées, c'est-à-dire du gel des avoirs des personnes et entités désignées."
+    ] },
+    { h: "Le contexte" },
+    "Le Bénin est placé sous le régime de suivi renforcé du GIABA depuis son évaluation mutuelle de 2021. Le Conseil des ministres précédent avait adopté la stratégie nationale de lutte contre le blanchiment et le financement du terrorisme pour 2026-2030. Les réformes répondent aux exigences de l'organisme régional.",
+    { h: "Ce que cela change pour les assujettis" },
+    { ul: [
+      "banques, établissements de paiement, assurances, sociétés de bourse : adaptation des procédures de filtrage au régime révisé des sanctions financières ciblées ;",
+      "professions non financières (notaires, avocats, agents immobiliers, commissaires aux comptes) : obligations à vérifier dans le texte voté ;",
+      "toutes les entreprises : attention aux règles sur les bénéficiaires effectifs, régulièrement au cœur des évaluations."
+    ] },
+    { note: "À retenir. Le contenu exact des modifications de la loi n° 2024-01 n'est pas encore public. Les assujettis devront suivre le texte adopté par l'Assemblée et les décrets à leur publication." }
+  ],
+  fiche: [
+    ["Autorité", "Conseil des ministres du Bénin, 2 décembre 2026"],
+    ["Textes", "Projet de loi modifiant la loi n° 2024-01 du 20 février 2024 ; décret sur le Comité national de coordination ; décret sur les sanctions financières ciblées"],
+    ["Statut", "Projet de loi transmis à l'Assemblée nationale ; décrets adoptés"],
+    ["Personnes concernées", "Institutions financières, entreprises et professions non financières désignées"],
+    ["Entrée en vigueur", "Loi : après vote et promulgation ; décrets : à leur publication"],
+    ["Prochaine étape", "Examen par l'Assemblée nationale"]
+  ],
+  verif: "Compte rendu du Conseil des ministres reproduit par Bénin Web TV et La Nouvelle Tribune ; Bénin Web TV pour le contexte GIABA et la stratégie 2026-2030.",
+  sources: [
+    { t: "Bénin Web TV : compte rendu du Conseil des ministres du 2 décembre 2026", u: "https://beninwebtv.bj/benin-compte-rendu-du-conseil-des-ministres-du-02-decembre-2026/" },
+    { t: "Bénin Web TV : blanchiment de capitaux, le Bénin engage une révision de sa loi de 2024", u: "https://beninwebtv.bj/benin-blanchiment-revision-loi-2024-decembre-2026/" },
+    { t: "La Nouvelle Tribune : Conseil des ministres du 2 décembre 2026, grandes décisions", u: "https://lanouvelletribune.info/2026/12/conseil-des-ministres-du-2-decembre-2026-de-grandes-decisions-pour-les-ame-et-le-foncier-une-vague-de-nominations/" }
+  ]
+},
+
+/* ================================================================== BURKINA CRED */
+{
+  id: "burkina-cred-douane", d: "fisc", art: "crates",
+  pays: "Burkina Faso", date: "3 décembre 2026",
+  kicker: "Douane · Burkina Faso",
+  title: "Burkina Faso : une Commission de recours et d'expertise douanière pour trancher les litiges d'espèce, de valeur et d'origine",
+  dek: "Le décret, pris en application du Code des douanes de 2025, ouvre un recours après épuisement des voies internes. Un second décret encadre la vente des marchandises confisquées.",
+  status: "Décrets adoptés",
+  body: [
+    "Le Conseil des ministres du 3 décembre 2026 a adopté, sur rapport du ministère de l'Économie et des Finances, un décret portant création de la Commission de recours et d'expertise douanière (CRED). Le texte est pris en application de la loi n° 003-2025/ALT du 24 mars 2025 portant Code des douanes.",
+    { h: "Ce que fait la Commission" },
+    { ul: [
+      "elle examine les recours sur les litiges douaniers portant sur l'espèce tarifaire, la valeur ou l'origine des marchandises ;",
+      "elle est saisie après épuisement des voies de recours administratives internes à l'administration des douanes ;",
+      "le gouvernement la présente comme un levier d'équité : les décisions de l'administration douanière deviennent contestables devant une instance d'expertise."
+    ] },
+    "Sa composition et ses règles de fonctionnement figurent dans le décret, dont le texte intégral n'a pas encore été diffusé.",
+    { h: "Marchandises confisquées ou abandonnées" },
+    "Un second décret encadre l'aliénation, par l'administration des douanes, des objets confisqués ou abandonnés à la suite d'une transaction, notamment par adjudication et par cession amiable. Il organise aussi la destruction de certains produits.",
+    { note: "À retenir. Pour les importateurs, la CRED ouvre une voie de contestation technique des redressements fondés sur le classement tarifaire, la valeur en douane ou l'origine. Le dossier devra d'abord avoir épuisé les recours internes." }
+  ],
+  fiche: [
+    ["Autorité", "Conseil des ministres du Burkina Faso, 3 décembre 2026 (ministère de l'Économie et des Finances)"],
+    ["Textes", "Décret portant création de la Commission de recours et d'expertise douanière ; décret sur l'aliénation des objets confisqués ou abandonnés"],
+    ["Base légale", "Loi n° 003-2025/ALT du 24 mars 2025 portant Code des douanes"],
+    ["Statut", "Décrets adoptés"],
+    ["Personnes concernées", "Importateurs, exportateurs, commissionnaires en douane, administration des douanes"],
+    ["Prochaine étape", "Publication des décrets et installation de la Commission"]
+  ],
+  verif: "Compte rendu du Conseil des ministres publié par Burkina24 et par Sidwaya, quotidien d'État ; les deux sources concordent sur l'objet, la base légale et la saisine.",
+  sources: [
+    { t: "Burkina24 : compte rendu du Conseil des ministres du 3 décembre 2026", u: "https://burkina24.com/?p=463553" },
+    { t: "Sidwaya : Conseil des ministres du 3 décembre 2026, création d'une Commission de recours et d'expertise douanière", u: "https://www.sidwaya.info/2026/12/03/conseil-des-ministres-du-3-decembre-2026-creation-dune-commission-de-recours-et-dexpertise-douaniere-et-des-mesures-pour-booster-le-secteur-du-coton/" },
+    { t: "Sidwaya : compte rendu du Conseil des ministres (4 décembre 2026)", u: "https://www.sidwaya.info/2026/12/04/creation-dun-secretariat-permanent-pour-la-transparence-dans-le-secteur-extractif-sptse/" }
+  ]
+},
+
+/* ================================================================== BURKINA SPTSE / ITIE */
+{
+  id: "burkina-sptse-retrait-itie", d: "mines", art: "mine",
+  pays: "Burkina Faso", date: "3 décembre 2026",
+  kicker: "Industries extractives · Burkina Faso",
+  title: "Burkina Faso : le pays quitte l'ITIE et crée son propre Secrétariat pour la transparence extractive",
+  dek: "Membre de l'Initiative depuis 2009, Ouagadougou lui reproche de s'écarter de sa mission. Une structure nationale, le SPTSE, suivra les revenus et les obligations des sociétés minières.",
+  status: "Rapport adopté en Conseil des ministres",
+  body: [
+    "Le Conseil des ministres du 3 décembre 2026 a adopté, au titre de la Primature, un rapport portant création du Secrétariat permanent pour la transparence dans le secteur extractif (SPTSE). À l'issue du Conseil, le ministre de l'Économie et des Finances, Aboubakar Nacanabo, a annoncé le retrait du Burkina Faso de l'Initiative pour la transparence dans les industries extractives (ITIE), à laquelle le pays avait adhéré en 2009.",
+    { h: "Les raisons avancées" },
+    "Selon le ministre, l'ITIE s'écarte de sa mission depuis 2023. Le gouvernement lui reproche des allégations qu'il juge non fondées et veut mettre en place une structure nationale, présentée comme un instrument de souveraineté.",
+    { h: "Le rôle du SPTSE" },
+    { ul: [
+      "assurer une traçabilité complète des revenus issus des industries extractives ;",
+      "disposer d'un outil de veille et d'alerte ;",
+      "s'assurer que les sociétés minières respectent leurs obligations, notamment fiscales."
+    ] },
+    "Le compte rendu ne précise ni le rattachement du Secrétariat, ni son fonctionnement interne, ni le calendrier de la sortie formelle de l'ITIE.",
+    { h: "Les enjeux" },
+    "L'or est la première exportation du pays. Selon le dernier rapport ITIE cité par la presse, les industries extractives représentaient 15,1 % du PIB et 69,6 % des exportations, pour une production d'or de 60,77 tonnes en 2024.",
+    { note: "À retenir. Pour les sociétés minières, la publication des paiements à l'État cessera de suivre la norme ITIE. Elles relèveront d'un contrôle national dont les règles restent à fixer. Les engagements de transparence pris dans les conventions minières et auprès des bailleurs méritent d'être revus." }
+  ],
+  fiche: [
+    ["Autorité", "Conseil des ministres du Burkina Faso, 3 décembre 2026 (Primature ; ministère de l'Économie et des Finances)"],
+    ["Acte", "Rapport portant création du Secrétariat permanent pour la transparence dans le secteur extractif ; annonce du retrait de l'ITIE"],
+    ["Statut", "Rapport adopté ; retrait annoncé"],
+    ["Personnes concernées", "Sociétés minières, sous-traitants, collectivités, société civile, partenaires financiers"],
+    ["Prochaine étape", "Texte organique du SPTSE ; notification du retrait à l'ITIE"]
+  ],
+  verif: "Burkina24 et Sidwaya pour la création du SPTSE ; Financial Afrik, APA, Le360 Afrique, Koaci et Bénin Web TV pour le retrait de l'ITIE et les propos du ministre ; Bénin Web TV pour les données du rapport ITIE.",
+  sources: [
+    { t: "Burkina24 : compte rendu du Conseil des ministres du 3 décembre 2026", u: "https://burkina24.com/?p=463553" },
+    { t: "Financial Afrik : le Burkina Faso se retire de l'ITIE sur fond de divergences", u: "https://www.financialafrik.com/2026/12/03/mines-le-burkina-faso-se-retire-de-litie-sur-fond-de-divergences/" },
+    { t: "APA : le Burkina se retire de l'ITIE", u: "https://fr.apanews.net/governance/le-burkina-se-retire-de-litie/" },
+    { t: "Le360 Afrique : le Burkina Faso va quitter l'ITIE", u: "https://afrique.le360.ma/economie/le-burkina-faso-va-quitter-litie_Y6NKZXPEWBAJ7IQLKRQ52D2T3U/" },
+    { t: "Bénin Web TV : un nouvel organe pour surveiller les revenus miniers", u: "https://beninwebtv.bj/burkina-faso-transparence-revenus-miniers-sptse/" }
+  ]
+},
+
+/* ================================================================== BURKINA COTON */
+{
+  id: "burkina-reforme-coton", d: "secteurs", art: "leaf",
+  pays: "Burkina Faso", date: "3 décembre 2026",
+  kicker: "Agro-industrie · Burkina Faso",
+  title: "Burkina Faso : l'interprofession du coton dissoute, la SOFITEX seule acheteuse dans la zone Est",
+  dek: "Trois décrets réorganisent la filière : l'AICB et les organes de l'union des producteurs disparaissent, et la production passe sous la tutelle du ministère de l'Agriculture.",
+  status: "Décrets adoptés",
+  body: [
+    "Le Conseil des ministres du 3 décembre 2026 a adopté, au titre du ministère de l'Industrie, du Commerce et de l'Artisanat, un rapport sur la réforme économique, organisationnelle et institutionnelle de la filière coton, mis en œuvre par trois décrets. Le gouvernement veut passer d'une filière centrée sur l'exportation de fibre brute et dépendante des subventions à une filière tournée vers la transformation locale.",
+    { h: "Les trois décrets" },
+    { table: {
+      head: ["Décret", "Contenu"],
+      rows: [
+        ["Dissolution", "Association interprofessionnelle du coton du Burkina (AICB) et organes de fonctionnement de l'Union nationale des producteurs de coton du Burkina (UNPCB)"],
+        ["Transfert", "Le volet production cotonnière de la zone SOFITEX et de la zone Est passe au ministère chargé de l'Agriculture"],
+        ["Droit exclusif", "La Société burkinabè des fibres textiles (SOFITEX) reçoit le droit exclusif d'achat du coton-graine dans la zone Est"]
+      ]
+    } },
+    "La SOFITEX a été nationalisée en avril 2026. Selon Bénin Web TV, la campagne 2025-2026 a produit 314 293 tonnes de coton-graine, contre 294 507 tonnes la campagne précédente.",
+    { h: "Ce que cela change" },
+    { ul: [
+      "pour les producteurs : l'interprofession, qui fixait avec l'État les prix et les règles de la campagne, disparaît ; l'encadrement de la production relève désormais de l'administration agricole ;",
+      "pour les égreneurs privés : la zone Est est fermée à la concurrence pour l'achat du coton-graine ;",
+      "pour les fournisseurs d'intrants et les financeurs de campagne : les contreparties contractuelles et les mécanismes de remboursement des crédits sont à vérifier."
+    ] }
+  ],
+  fiche: [
+    ["Autorité", "Conseil des ministres du Burkina Faso, 3 décembre 2026"],
+    ["Textes", "Trois décrets sur la réforme de la filière coton"],
+    ["Statut", "Adoptés"],
+    ["Personnes concernées", "Producteurs, sociétés cotonnières, banques de campagne, fournisseurs d'intrants"],
+    ["Prochaine étape", "Liquidation de l'AICB ; organisation de la campagne sous l'égide du ministère de l'Agriculture"]
+  ],
+  verif: "Comptes rendus du Conseil des ministres publiés par Burkina24 et Sidwaya ; Bénin Web TV et Koaci concordent sur l'attribution du droit exclusif à la SOFITEX et sur les organes dissous.",
+  sources: [
+    { t: "Burkina24 : le gouvernement reconfigure la filière coton", u: "https://burkina24.com/?p=463640" },
+    { t: "Burkina24 : compte rendu du Conseil des ministres du 3 décembre 2026", u: "https://burkina24.com/?p=463553" },
+    { t: "Bénin Web TV : la SOFITEX obtient le droit exclusif d'acheter le coton dans l'Est", u: "https://beninwebtv.bj/burkina-faso-sofitex-reforme-coton-zone-est/" },
+    { t: "Sidwaya : Conseil des ministres du 3 décembre 2026", u: "https://www.sidwaya.info/2026/12/03/conseil-des-ministres-du-3-decembre-2026-creation-dune-commission-de-recours-et-dexpertise-douaniere-et-des-mesures-pour-booster-le-secteur-du-coton/" }
+  ]
+},
+
+/* ================================================================== FONDS SOUVERAINS */
+{
+  id: "ci-guinee-fonds-souverains", d: "invest", art: "horizon",
+  pays: "Côte d'Ivoire et Guinée", date: "2 décembre 2026",
+  kicker: "Fonds souverains · Côte d'Ivoire et Guinée",
+  title: "Fonds souverains : les députés ivoiriens valident le FSD-CI, la Guinée impose le dollar aux miniers",
+  dek: "En Côte d'Ivoire, la ratification de l'ordonnance de 2026 franchit la commission à l'unanimité. En Guinée, le fonds alimenté par Simandou s'accompagne du paiement en dollars des impôts miniers dès janvier 2027.",
+  status: "Ratification adoptée en commission",
+  body: [
+    { h: "Côte d'Ivoire : le Fonds souverain stratégique pour le développement" },
+    "La Commission des affaires économiques et financières (CAEF) de l'Assemblée nationale a adopté à l'unanimité, le 2 décembre 2026, le projet de loi portant ratification de l'ordonnance n° 2026-192 du 15 avril 2026, qui crée le Fonds souverain stratégique pour le développement de la Côte d'Ivoire (FSD-CI). Le texte a été présenté par le ministre de l'Économie, des Finances et du Budget, Adama Coulibaly.",
+    { table: {
+      head: ["Compartiment", "Part des ressources", "Objet"],
+      rows: [
+        ["Infrastructures", "50 %", "Projets structurants, prioritaires et rentables"],
+        ["Stabilisation économique", "15 %", "Amortir les chocs"],
+        ["Placement financier stratégique", "35 %", "Épargne publique de long terme"]
+      ]
+    } },
+    { ul: [
+      "statut : personnalité juridique, autonomie administrative et financière ;",
+      "ressources : revenus des industries extractives, notamment l'or, le pétrole et le gaz, selon des modalités que fixera la loi ;",
+      "contrôle : Inspection générale d'État, commissaires aux comptes indépendants, rapport annuel publié ; dispositif présenté comme conforme aux principes de Santiago et aux exigences de l'ITIE ;",
+      "les investissements du fonds sont distincts des crédits budgétaires d'investissement public."
+    ] },
+    { h: "Guinée : le Fonds souverain et le paiement en dollars" },
+    "L'Assemblée nationale guinéenne a adopté le 25 novembre 2026, à une très large majorité, la loi portant création, organisation et fonctionnement du Fonds souverain de Guinée. Le fonds prend la forme d'une société anonyme unipersonnelle de droit OHADA, détenue à 100 % par l'État, pour 99 ans renouvelables.",
+    { ul: [
+      "ressources : 30 % des recettes fiscales et non fiscales issues de Simandou, plus 5 % des recettes publiques des projets extractifs qui entreront en exploitation après l'entrée en vigueur de la loi ;",
+      "dotation initiale : un milliard de dollars, à mobiliser en cinq ans au plus ;",
+      "trois missions : stabilisation, développement, épargne pour les générations futures, cette dernière étant protégée de tout retrait au profit de l'État."
+    ] },
+    "Le lendemain, le ministre des Mines et de la Géologie, Bouna Sylla, a réuni les sociétés minières. Selon une note du ministère, à compter de janvier 2027, leurs paiements à l'État (impôts, taxes, droits administratifs et redevances) seront effectués en dollars sur le compte du Trésor.",
+    { note: "À retenir. Pour les investisseurs miniers en Guinée, le passage au dollar touche la trésorerie et la comptabilisation des impôts dès janvier 2027. En Côte d'Ivoire, la loi qui doit fixer la répartition des recettes extractives vers le FSD-CI reste à adopter." }
+  ],
+  fiche: [
+    ["Autorités", "Assemblée nationale de Côte d'Ivoire (CAEF) ; Assemblée nationale de Guinée ; ministère des Mines et de la Géologie de Guinée"],
+    ["Textes", "Projet de loi de ratification de l'ordonnance n° 2026-192 du 15 avril 2026 (FSD-CI) ; loi portant création, organisation et fonctionnement du Fonds souverain de Guinée"],
+    ["Statut", "Côte d'Ivoire : adopté en commission le 2 décembre 2026 ; Guinée : loi adoptée le 25 novembre 2026"],
+    ["Personnes concernées", "Sociétés minières et pétrolières, gestionnaires d'actifs, banques"],
+    ["Entrée en vigueur", "Guinée : paiements miniers en dollars à compter de janvier 2027"],
+    ["Prochaine étape", "Côte d'Ivoire : plénière ; Guinée : promulgation et installation des organes du fonds"]
+  ],
+  verif: "AIP pour la ratification ivoirienne. Pour la Guinée : APA, Burkina24, AIP, Afrique-sur7 et le communiqué publié par Forbes Afrique pour la loi ; Guinéenews pour la note du ministère des Mines. Les sources diffèrent sur le décompte du vote (unanimité des présents ou une abstention sur 123 votants).",
+  sources: [
+    { t: "AIP : Fonds souverain, les députés approuvent à l'unanimité le projet de ratification", u: "https://www.aip.ci/cote-divoire-aip-fonds-souverain-les-deputes-approuvent-a-lunanimite-le-projet-de-ratification/" },
+    { t: "APA : l'Assemblée nationale guinéenne adopte la loi sur le Fonds souverain", u: "https://fr.apanews.net/?p=336845" },
+    { t: "Burkina24 : Guinée, le Parlement adopte la création d'un fonds souverain prévoyant 1 milliard $", u: "https://burkina24.com/?p=462735" },
+    { t: "Afrique-sur7 : Guinée Conakry, 1 milliard de Simandou", u: "https://www.afrique-sur7.fr/guinee-conakry-fonds-souverain-simandou" },
+    { t: "Forbes Afrique : communiqué, l'Assemblée nationale adopte la loi portant création du FSG", u: "https://forbesafrique.com/?p=48371" },
+    { t: "Guinéenews : Fonds souverain, le ministre fixe de nouvelles règles financières aux compagnies minières", u: "https://guineenews.org/?p=231881" }
+  ]
+},
+
+/* ================================================================== BÉNIN TOURISME */
+{
+  id: "benin-investissement-touristique", d: "invest", art: "sun",
+  pays: "Bénin", date: "2 décembre 2026",
+  kicker: "Investissement · Bénin",
+  title: "Bénin : un régime d'investissement propre au tourisme, avec agrément unique et bail emphytéotique",
+  dek: "Le projet de loi complète le Code des investissements pour atteindre 2,5 millions de visiteurs internationaux par an d'ici 2033. Les plateformes d'hébergement auront de nouvelles obligations.",
+  status: "Projet de loi transmis à l'Assemblée nationale",
+  body: [
+    "Le Conseil des ministres du 2 décembre 2026 a décidé de transmettre à l'Assemblée nationale le projet de loi portant promotion de l'investissement privé dans le secteur touristique. Le texte complète le Code des investissements sans le remplacer. L'objectif affiché est d'accueillir 2,5 millions de visiteurs internationaux par an d'ici 2033.",
+    { h: "Les principaux outils" },
+    { ul: [
+      "un agrément touristique unique, qui admet le projet aux régimes A, B et C du Code des investissements sans seconde procédure ;",
+      "un statut de « projet touristique stratégique », réservé aux projets qui apportent des contributions mesurables (emplois qualifiés, achats auprès de fournisseurs béninois) ;",
+      "un dispositif de mise à niveau des hôtels et restaurants existants et un régime pour les petits projets ;",
+      "des zones touristiques prioritaires et une réserve foncière ;",
+      "un bail emphytéotique touristique : droit réel qui peut servir de garantie, sans transfert de la propriété du sol ;",
+      "des centrales d'achats agréées."
+    ] },
+    { h: "Hébergements et plateformes" },
+    "Le texte rend obligatoire l'enregistrement des hébergements et impose aux plateformes de nouvelles obligations, notamment la transmission de données de fréquentation et la collecte de la taxe de séjour.",
+    { note: "À retenir. Le bail emphytéotique touristique pourra être apporté en garantie à un prêteur : un point clé pour le financement bancaire des projets hôteliers. Les conditions d'éligibilité au statut stratégique seront à lire dans le texte voté." }
+  ],
+  fiche: [
+    ["Autorité", "Conseil des ministres du Bénin, 2 décembre 2026"],
+    ["Texte", "Projet de loi portant promotion de l'investissement privé dans le secteur touristique"],
+    ["Statut", "Transmis à l'Assemblée nationale"],
+    ["Articulation", "Complète le Code des investissements (régimes A, B et C)"],
+    ["Personnes concernées", "Investisseurs hôteliers, promoteurs, banques, plateformes de réservation, exploitants d'hébergements"],
+    ["Prochaine étape", "Examen et vote par l'Assemblée nationale"]
+  ],
+  verif: "Compte rendu du Conseil des ministres reproduit par Bénin Web TV et La Nouvelle Tribune ; Koaci pour la transmission du projet.",
+  sources: [
+    { t: "Bénin Web TV : compte rendu du Conseil des ministres du 2 décembre 2026", u: "https://beninwebtv.bj/benin-compte-rendu-du-conseil-des-ministres-du-02-decembre-2026/" },
+    { t: "La Nouvelle Tribune : tourisme, un cadre rénové pour libérer l'investissement privé à l'horizon 2033", u: "https://lanouvelletribune.info/2026/12/tourisme-au-benin-un-cadre-renove-pour-liberer-linvestissement-prive-a-lhorizon-2033/" },
+    { t: "Koaci : Conseil des ministres du 2 décembre 2026", u: "https://www.koaci.com/article/2026/12/03/benin/politique/benin-conseil-des-ministres-de-nombreux-changements-a-la-presidence-et-dans-les-ministeres_203313.html" }
+  ]
+},
+
+/* ================================================================== BÉNIN FONCIER */
+{
+  id: "benin-cadastre-titres-fonciers", d: "secteurs", art: "map",
+  pays: "Bénin", date: "2 décembre 2026",
+  kicker: "Foncier · Bénin",
+  title: "Bénin : un comité pour le cadastre national et quatre mois pour traiter 16 250 dossiers de titres fonciers",
+  dek: "Le gouvernement modifie aussi le décret de 2019 sur les titres fonciers des titulaires de permis d'habiter sur des immeubles de l'État.",
+  status: "Décrets adoptés",
+  body: [
+    "Le Conseil des ministres du 2 décembre 2026 a pris trois mesures foncières.",
+    { ul: [
+      "un décret crée le Comité de supervision de la réalisation du cadastre national et fixe ses attributions, son organisation et son fonctionnement ;",
+      "un décret modifie les articles 10 et 13 du décret n° 2019-131 du 30 avril 2019, relatifs à l'obtention du titre foncier par les titulaires de permis d'habiter sur des immeubles de l'État ;",
+      "l'Agence nationale du domaine et du foncier (ANDF) doit traiter en quatre mois au plus les dossiers en instance dans les régies foncières."
+    ] },
+    { h: "Les 16 250 dossiers en instance" },
+    { table: {
+      head: ["Motif du blocage", "Dossiers"],
+      rows: [
+        ["Attente de bornage contradictoire", "13 740"],
+        ["Attente d'avis de préemption (article 362 du Code foncier et domanial)", "510"],
+        ["Certificats d'enregistrement cadastral sur des immeubles couverts par des titres de l'État", "2 000"],
+        ["Total", "16 250"]
+      ]
+    } },
+    { note: "À retenir. Pour les acquéreurs et les banques qui attendent un titre foncier comme garantie, un déblocage est annoncé d'ici le printemps 2027. Les titulaires de permis d'habiter sur des terrains de l'État devront vérifier les nouvelles conditions des articles 10 et 13." }
+  ],
+  fiche: [
+    ["Autorité", "Conseil des ministres du Bénin, 2 décembre 2026"],
+    ["Textes", "Décret créant le Comité de supervision du cadastre national ; décret modifiant les articles 10 et 13 du décret n° 2019-131 du 30 avril 2019"],
+    ["Statut", "Adoptés"],
+    ["Délai", "Quatre mois au plus pour le traitement des 16 250 dossiers"],
+    ["Personnes concernées", "Propriétaires, acquéreurs, notaires, géomètres, établissements de crédit"],
+    ["Prochaine étape", "Installation du Comité ; bilan de l'apurement par l'ANDF"]
+  ],
+  verif: "Compte rendu du Conseil des ministres reproduit par Bénin Web TV et La Nouvelle Tribune. La somme des trois catégories (13 740 + 510 + 2 000) correspond au total de 16 250 dossiers.",
+  sources: [
+    { t: "Bénin Web TV : compte rendu du Conseil des ministres du 2 décembre 2026", u: "https://beninwebtv.bj/benin-compte-rendu-du-conseil-des-ministres-du-02-decembre-2026/" },
+    { t: "La Nouvelle Tribune : Conseil des ministres du 2 décembre 2026, grandes décisions", u: "https://lanouvelletribune.info/2026/12/conseil-des-ministres-du-2-decembre-2026-de-grandes-decisions-pour-les-ame-et-le-foncier-une-vague-de-nominations/" }
+  ]
+},
+
+/* ================================================================== BÉNIN DLNUF */
+{
+  id: "benin-dites-le-nous-une-fois", d: "secteurs", art: "signal",
+  pays: "Bénin", date: "2 décembre 2026",
+  kicker: "Administration · Bénin",
+  title: "Bénin : l'administration ne pourra plus redemander un document qu'elle détient déjà",
+  dek: "Un décret consacre le principe « Dites-le nous une fois ». Les services ont de 12 à 36 mois pour s'y conformer ; les textes contraires doivent être revus en 24 mois.",
+  status: "Décret adopté",
+  body: [
+    "Le Conseil des ministres du 2 décembre 2026 a adopté un décret instituant le principe de collecte unique des données, dit « Dites-le nous une fois ». Une administration ne peut plus exiger d'un usager une donnée ou un document déjà détenu par un service public.",
+    { h: "Champ et garanties" },
+    { ul: [
+      "sont concernés les administrations publiques et les organismes privés chargés d'une mission de service public, pour les seuls besoins de cette mission ;",
+      "les organismes privés habilités accèdent aux seules données strictement nécessaires, avec le consentement préalable, libre, éclairé et exprès de l'usager."
+    ] },
+    { h: "Calendrier" },
+    { ul: [
+      "mise en conformité progressive, de 12 à 36 mois après l'entrée en vigueur selon la catégorie d'organisme ;",
+      "révision des textes sectoriels incompatibles par les ministres concernés dans un délai de 24 mois au plus."
+    ] },
+    { note: "À retenir. Pour les entreprises, la mesure doit réduire les pièces à fournir dans les démarches (marchés publics, licences, formalités fiscales et sociales). Le partage des données entre services pose aussi des questions de protection des données personnelles, à suivre au regard du Code du numérique." }
+  ],
+  fiche: [
+    ["Autorité", "Conseil des ministres du Bénin, 2 décembre 2026"],
+    ["Texte", "Décret instituant le principe de collecte unique « Dites-le nous une fois »"],
+    ["Statut", "Adopté"],
+    ["Délais", "Conformité en 12 à 36 mois ; révision des textes contraires en 24 mois au plus"],
+    ["Personnes concernées", "Administrations, organismes chargés d'un service public, usagers et entreprises"],
+    ["Prochaine étape", "Publication du décret et calendrier par catégorie"]
+  ],
+  verif: "Compte rendu du Conseil des ministres reproduit par Bénin Web TV et La Nouvelle Tribune ; le numéro du décret n'est pas indiqué.",
+  sources: [
+    { t: "Bénin Web TV : compte rendu du Conseil des ministres du 2 décembre 2026", u: "https://beninwebtv.bj/benin-compte-rendu-du-conseil-des-ministres-du-02-decembre-2026/" },
+    { t: "La Nouvelle Tribune : compte rendu du Conseil des ministres du 2 décembre 2026", u: "https://lanouvelletribune.info/2026/12/conseil-des-ministres-au-benin-un-nouveau-directeur-general-a-lanpe/" }
+  ]
+},
+
+/* ================================================================== BRÈVES */
+{
+  id: "bceao-taux-directeurs", d: "banque", art: "coins", breve: true,
+  pays: "UEMOA", date: "2 décembre 2026",
+  kicker: "Politique monétaire · UEMOA",
+  title: "UEMOA : la BCEAO maintient son taux directeur à 3 % malgré la remontée de l'inflation",
+  dek: "Le Comité de politique monétaire laisse inchangés les taux en vigueur depuis le 16 mars 2026. L'inflation est passée à 1,5 % au troisième trimestre.",
+  status: "Décision du Comité de politique monétaire",
+  body: [
+    "Réuni le 2 décembre 2026 à Dakar sous la présidence du gouverneur Jean-Claude Kassi Brou, le Comité de politique monétaire de la BCEAO a maintenu le taux minimum de soumission aux appels d'offres d'injection de liquidités à 3 %, le taux du guichet de prêt marginal à 5 % et le coefficient des réserves obligatoires à 3 %. L'inflation est remontée à 1,5 % au troisième trimestre 2026, contre 0,4 % au trimestre précédent. Les crédits à l'économie progressaient de 5,8 % à fin septembre."
+  ],
+  fiche: [
+    ["Acte", "Communiqué de presse n° 04/2026 du Comité de politique monétaire"],
+    ["Taux", "3 % (principal) ; 5 % (prêt marginal) ; réserves obligatoires 3 %"],
+    ["Statut", "Inchangés depuis le 16 mars 2026"]
+  ],
+  verif: "Communiqué de la BCEAO ; Burkina24, Africa24 et Financial Afrik.",
+  sources: [
+    { t: "BCEAO : communiqué de la réunion du Comité de politique monétaire du 2 décembre 2026", u: "https://www.bceao.int/fr/communique-presse/communique-de-presse-de-la-reunion-ordinaire-du-comite-de-politique-monetaire-20" },
+    { t: "Burkina24 : les taux directeurs maintenus à 3 % malgré une inflation en hausse", u: "https://burkina24.com/?p=463721" },
+    { t: "Africa24 : le taux directeur de la BCEAO maintenu à 3 %", u: "https://africa24tv.com/?p=215572" }
+  ]
+},
+{
+  id: "ci-cdc-pouvoirs-controle", d: "banque", art: "ledger", breve: true,
+  pays: "Côte d'Ivoire", date: "2 décembre 2026",
+  kicker: "Finance publique · Côte d'Ivoire",
+  title: "Côte d'Ivoire : la CDC-CI obtient des pouvoirs de contrôle sur pièces et sur place",
+  dek: "Le projet de loi modifiant le texte de 2018 sur la Caisse des dépôts et consignations est adopté à l'unanimité en commission.",
+  status: "Adopté en commission",
+  body: [
+    "La Commission des affaires économiques et financières de l'Assemblée nationale a adopté à l'unanimité, le 2 décembre 2026, le projet de loi modifiant la loi du 13 juin 2018 portant création, organisation et fonctionnement de la Caisse des dépôts et consignations de Côte d'Ivoire (CDC-CI), adopté en Conseil des ministres le 9 septembre. Le texte donne à la Caisse des pouvoirs de contrôle sur pièces et sur place auprès des organismes tenus de lui confier des fonds, et prévoit des pénalités contre ceux qui ne s'y conforment pas. Notaires, juridictions et organismes dépositaires de consignations sont directement concernés."
+  ],
+  fiche: [
+    ["Texte", "Projet de loi modifiant la loi du 13 juin 2018 relative à la CDC-CI"],
+    ["Statut", "Adopté en Conseil des ministres le 9 septembre 2026 ; adopté en commission le 2 décembre 2026"],
+    ["Prochaine étape", "Séance plénière"]
+  ],
+  verif: "AIP pour l'adoption en commission ; Fraternité Matin via allAfrica pour l'adoption en Conseil des ministres.",
+  sources: [
+    { t: "AIP : CDC-CI, les députés approuvent à l'unanimité une réforme visant à renforcer la mobilisation des ressources", u: "https://www.aip.ci/cote-divoire-aip-cdc-ci-les-deputes-approuvent-a-lunanimite-une-reforme-visant-a-renforcer-la-mobilisation-des-ressources/" },
+    { t: "allAfrica : CDC-CI, pétrole, environnement, santé, les grandes décisions du Conseil des ministres (9 septembre 2026)", u: "https://fr.allafrica.com/stories/202609090606.html" }
+  ]
+},
+{
+  id: "maroc-plf-2027-conseillers", d: "fisc", art: "deficit", breve: true,
+  pays: "Maroc", date: "3 décembre 2026",
+  kicker: "Finances publiques · Maroc",
+  title: "Maroc : le projet de loi de finances 2027 adopté par la Chambre des conseillers",
+  dek: "Le texte n° 60.26 repart à la Chambre des représentants pour une deuxième lecture.",
+  status: "Adopté en première lecture par les deux chambres",
+  body: [
+    "La Chambre des conseillers a adopté le 3 décembre 2026 le projet de loi de finances n° 60.26 pour 2027, par 47 voix pour, 15 contre et 2 abstentions, après l'avoir amendé. Parmi les amendements retenus figure l'exonération de TVA à l'importation des matières premières entrant dans la composition des produits pharmaceutiques. Le texte, déjà voté par la Chambre des représentants, revient devant celle-ci en deuxième lecture avant son adoption définitive."
+  ],
+  fiche: [
+    ["Texte", "Projet de loi de finances n° 60.26 pour l'année budgétaire 2027"],
+    ["Vote", "47 pour, 15 contre, 2 abstentions"],
+    ["Prochaine étape", "Deuxième lecture à la Chambre des représentants"]
+  ],
+  verif: "Hespress, Le Matin et La Vie éco concordent sur la date et le vote.",
+  sources: [
+    { t: "Hespress : Chambre des conseillers, le PLF 2027 adopté à la majorité", u: "https://fr.hespress.com/499136-chambre-des-conseillers-le-projet-de-loi-de-finances-2027-adopte-a-la-majorite.html" },
+    { t: "Hespress : la première partie du PLF 2027 adoptée par la Chambre des conseillers", u: "https://fr.hespress.com/499130-chambre-des-conseillers-la-1ere-partie-du-plf-2027-adoptee-a-la-majorite.html" },
+    { t: "Le Matin : le projet de loi de finances 2027 adopté à la Chambre des conseillers", u: "https://lematin.ma/economie/chambre-des-conseillers-le-projet-de-loi-de-finances-2027-adopte/379198" },
+    { t: "La Vie éco : vote du PLF 2027 à la Chambre des conseillers", u: "https://www.lavieeco.com/?p=467154" }
+  ]
+},
+{
+  id: "tchad-loi-finances-2027", d: "fisc", art: "ledger", breve: true,
+  pays: "Tchad", date: "3 décembre 2026",
+  kicker: "Finances publiques · Tchad",
+  title: "Tchad : le Sénat adopte le budget 2027, premier à dépasser 3 000 milliards de FCFA",
+  dek: "Après l'Assemblée nationale en novembre, le vote des sénateurs ouvre la voie à la promulgation d'un budget porté par le pétrole.",
+  status: "Adopté par le Parlement",
+  body: [
+    "Le Sénat a adopté le projet de loi de finances pour 2027 par 62 voix pour, aucune contre et 4 abstentions, en séance plénière présidée par Haroun Kabadi, après avoir ouvert l'examen du texte le 3 décembre 2026. L'Assemblée nationale l'avait voté en novembre par 177 voix. Le budget prévoit environ 3 065 milliards de FCFA de ressources et 3 002 milliards de dépenses. La commission sénatoriale a relevé l'absence de l'encours de la dette dans le projet et émis des réserves sur une disposition permettant au ministre des Finances de modifier certains éléments de la fiscalité par arrêté. Prochaine étape : la promulgation."
+  ],
+  fiche: [
+    ["Texte", "Loi de finances pour l'exercice 2027"],
+    ["Vote", "Sénat : 62 pour, 0 contre, 4 abstentions ; Assemblée nationale : 177 voix pour"],
+    ["Prochaine étape", "Promulgation"]
+  ],
+  verif: "Tchadinfos pour les deux votes ; Alwihda Info pour le rapport de la commission du Sénat ; Bénin Web TV pour les montants. Les sources divergent sur la date du vote à l'Assemblée (23 ou 24 novembre) et sur le décompte des voix non favorables.",
+  sources: [
+    { t: "Tchadinfos : le Sénat adopte le projet de loi de finances 2027", u: "https://tchadinfos.com/?p=411975" },
+    { t: "Tchadinfos : l'Assemblée nationale adopte le projet de loi de finances 2027", u: "https://tchadinfos.com/?p=410583" },
+    { t: "Alwihda Info : budget 2027, les préoccupations du Sénat face aux fragilités des finances publiques", u: "https://www.alwihdainfo.com/tchad-budget-2027-les-preoccupations-du-senat-face-aux-fragilites-des-finances-publiques/" },
+    { t: "Bénin Web TV : les députés adoptent le budget 2027, avec 3 065 milliards FCFA de ressources", u: "https://beninwebtv.bj/tchad-les-deputes-adoptent-le-budget-2027-avec-3-065-milliards-fcfa-de-ressources-prevues/" }
+  ]
+},
+{
+  id: "niger-code-securite-sociale", d: "secteurs", art: "handshake", breve: true,
+  pays: "Niger", date: "2 décembre 2026",
+  kicker: "Protection sociale · Niger",
+  title: "Niger : un Code de sécurité sociale soumis au Conseil consultatif de la Refondation",
+  dek: "Le projet d'ordonnance regroupe des textes dont certains datent des années 1960 et prévoit l'indexation des pensions sur le coût de la vie.",
+  status: "Projet d'ordonnance soumis pour avis",
+  body: [
+    "La ministre de la Fonction publique, du Travail et de l'Emploi, Aissatou Abdoulaye, a présenté le 2 décembre 2026 au Conseil consultatif de la Refondation (CCR), réuni en session ordinaire depuis le 1er décembre, un projet d'ordonnance portant Code de sécurité sociale. Le texte regroupe des dispositions dispersées et adapte la législation aux engagements du Niger auprès de la CIPRES. Il prévoit notamment de revoir le départ anticipé, d'autoriser le rachat de certaines années de cotisation, d'ajuster les pensions à l'évolution du coût de la vie et de supprimer la prescription de deux ans opposable aux assurés. Un projet d'ordonnance sur les manifestations publiques est examiné lors de la même session."
+  ],
+  fiche: [
+    ["Texte", "Projet d'ordonnance portant Code de sécurité sociale"],
+    ["Statut", "Soumis à l'avis du CCR (session ouverte le 1er décembre 2026)"],
+    ["Personnes concernées", "Employeurs, salariés affiliés à la CNSS, retraités"]
+  ],
+  verif: "Deux articles de Bénin Web TV (ouverture de la session et présentation du projet) ; convocation du CCR confirmée par Alwihda Info.",
+  sources: [
+    { t: "Bénin Web TV : les manifestations publiques et la sécurité sociale au programme du CCR", u: "https://beninwebtv.bj/niger-ccr-manifestations-publiques-securite-sociale-decembre-2026/" },
+    { t: "Bénin Web TV : quatre mesures envisagées pour réformer les pensions de retraite", u: "https://beninwebtv.bj/niger-reforme-pensions-retraite-code-securite-sociale-decembre-2026/" },
+    { t: "Alwihda Info : Tiani convoque le Conseil consultatif de la refondation", u: "https://www.alwihdainfo.com/niger-tiani-convoque-un-conseil-consultatif-apres-lexpulsion-des-mahamid-et-la-protestation-du-tchad/" }
+  ]
+}
+];
+
+const STATS = [
+  { n: "500", u: " M FCFA", l: "amende maximale prévue pour les financiers de l'orpaillage illégal en Côte d'Ivoire", id: "ci-code-penal-orpaillage" },
+  { n: "9 761,7", u: " Md FCFA", l: "projet de budget 2027 du Cameroun, en hausse de 10,7 %", id: "cameroun-plf-2027" },
+  { n: "195,5", u: " M FCFA", l: "amende infligée par la COBAC à une banque d'Afrique centrale", id: "bceao-cobac-sanctions-bancaires" },
+  { n: "16 250", u: " dossiers", l: "de titres fonciers à traiter en quatre mois au Bénin", id: "benin-cadastre-titres-fonciers" }
+];
+
+const EDITO = "Cette semaine, la sanction. À Abidjan, les députés examinent un Code pénal qui vise toute la chaîne de l'orpaillage illégal, jusqu'à ses financiers, et redéfinit le viol. Les régulateurs bancaires suivent la même pente : la BCEAO refond son barème d'amendes pour 2027, la COBAC sanctionne sept établissements et plusieurs dirigeants. À Yaoundé, le projet de budget 2027 vise l'économie numérique, les fintechs et les paiements en espèces. À Cotonou, le gouvernement révise sa loi contre le blanchiment, prépare un régime d'investissement touristique et promet de débloquer 16 250 dossiers fonciers. À Ouagadougou, l'État quitte l'ITIE, reprend la main sur la filière coton et ouvre un recours contre les décisions douanières. Côté finances souveraines, la Côte d'Ivoire avance sur son fonds et la Guinée imposera le dollar à ses miniers dès janvier.";
+
+const SITE = "https://www.legomnia.com/";
+
+
+/* Illustrations originales (SVG), palette portée par les classes .f .fm .a .sf .sa */
+const ART = {
+  scales: () => `
+    <rect class="f" x="312" y="96" width="16" height="184" rx="2"/>
+    <rect class="f" x="244" y="280" width="152" height="14" rx="2"/>
+    <circle class="a" cx="320" cy="84" r="12"/>
+    <line class="sf" stroke-width="8" stroke-linecap="round" x1="170" y1="104" x2="470" y2="104"/>
+    <path class="sf" stroke-width="2.5" d="M170 104 L134 196 M170 104 L206 196 M470 104 L434 196 M470 104 L506 196"/>
+    <path class="a" d="M124 196 H216 Q170 244 124 196 Z"/>
+    <path class="f" d="M424 196 H516 Q470 244 424 196 Z"/>
+    <rect class="f" x="150" y="150" width="40" height="44" rx="3"/>
+    <path class="sf" stroke-width="3" d="M158 164 H182 M158 174 H182 M158 184 H174" style="stroke:var(--ab)"/>
+    <path class="sa" stroke-width="5" stroke-linecap="round" d="M452 170 L488 134 M452 134 L488 170"/>`,
+  columns: () => `
+    <path class="f" d="M110 150 L320 66 L530 150 Z"/>
+    <circle class="a" cx="320" cy="116" r="14"/>
+    <rect class="f" x="110" y="156" width="420" height="14" rx="2"/>
+    ${[0,1,2,3,4].map(i => `<rect class="f" x="${125 + i*90}" y="178" width="30" height="102" rx="3"/>`).join("")}
+    <rect class="f" x="100" y="280" width="440" height="14" rx="2"/>
+    <rect class="fm" x="84" y="294" width="472" height="12" rx="2"/>`,
+  budgets: () => `
+    <line class="sf" stroke-width="2" x1="60" y1="290" x2="580" y2="290"/>
+    ${[0,1,2,3,4,5].map(i => `<rect class="${i === 5 ? 'a' : 'fm'}" x="${100 + i*76}" y="${290 - (90 + [20,50,40,80,110,95][i])}" width="52" height="${90 + [20,50,40,80,110,95][i]}"/>`).join("")}
+    <path class="sf" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" d="M110 150 L200 120 L280 132 L360 96 L440 66 L520 80"/>`,
+  deficit: () => `
+    <line class="sf" stroke-width="2" x1="150" y1="290" x2="490" y2="290"/>
+    <rect class="fm" x="200" y="128" width="100" height="162"/>
+    <rect class="a" x="340" y="62" width="100" height="228"/>
+    <line class="sf" stroke-width="1.5" stroke-dasharray="6 6" x1="150" y1="128" x2="490" y2="128"/>
+    <rect class="f" x="470" y="40" width="96" height="120" rx="4"/>
+    <path class="sf" stroke-width="3" d="M484 64 H552 M484 80 H552 M484 96 H540" style="stroke:var(--ab)"/>
+    <circle class="a" cx="540" cy="134" r="14"/>`,
+  ledger: () => `
+    <rect class="f" x="190" y="50" width="260" height="260" rx="6"/>
+    ${[0,1,2,3,4,5,6].map(i => `<rect class="${i % 3 === 2 ? 'a' : 'fm'}" x="214" y="${78 + i*30}" width="${[180,150,212,120,190,160,100][i]}" height="12" rx="3" style="${i % 3 === 2 ? '' : 'fill:var(--ab);opacity:.35'}"/>`).join("")}
+    <circle class="a" cx="450" cy="300" r="40"/>
+    <path class="sf" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" d="M432 300 L446 314 L470 288" style="stroke:var(--ab)"/>`,
+  mine: () => `
+    <path class="fm" d="M0 300 L150 140 L250 230 L360 110 L520 280 L640 200 V360 H0 Z"/>
+    <path class="f" d="M0 330 L120 250 L240 310 L380 220 L520 300 L640 260 V360 H0 Z"/>
+    <path class="sa" stroke-width="10" stroke-linecap="round" d="M250 130 L370 250"/>
+    <path class="a" d="M216 150 Q262 92 316 110 Q270 120 236 168 Z"/>
+    ${[0,1,2].map(i => `<path class="a" d="M${430 + i*44} ${110 - (i%2)*16} l14 -22 l14 22 l-14 22 Z"/>`).join("")}`,
+  shield: () => {
+    const dots = Array.from({length: 24}, (_, i) => {
+      const a = (i * 15 - 90) * Math.PI / 180;
+      return `<circle class="${i % 6 === 0 ? 'f' : 'a'}" cx="${(320 + 128 * Math.cos(a)).toFixed(1)}" cy="${(180 + 128 * Math.sin(a)).toFixed(1)}" r="${i % 6 === 0 ? 8 : 6}"/>`;
+    }).join("");
+    return `<circle class="sf" stroke-width="1.5" stroke-dasharray="3 7" cx="320" cy="180" r="128"/>${dots}
+    <path class="f" d="M320 104 L384 128 V190 Q384 240 320 270 Q256 240 256 190 V128 Z"/>
+    <circle class="a" cx="320" cy="180" r="15"/><rect class="a" x="315" y="190" width="10" height="32" rx="3"/>`;
+  },
+  crates: () => `
+    <line class="sf" stroke-width="2" x1="60" y1="290" x2="580" y2="290"/>
+    <rect class="f" x="120" y="190" width="120" height="100"/><rect class="fm" x="250" y="190" width="120" height="100"/>
+    <rect class="a" x="185" y="90" width="120" height="100"/><rect class="f" x="380" y="230" width="90" height="60"/>
+    <path class="sf" stroke-width="3" d="M120 190 L240 290 M240 190 L120 290" style="stroke:var(--ab)"/>
+    <path class="sa" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M490 150 H580 M556 128 L582 150 L556 172"/>`,
+  leaf: () => `
+    <path class="fm" d="M0 290 Q160 250 320 290 T640 290 V360 H0 Z"/>
+    ${[0,1,2,3,4,5,6].map(i => `<g transform="translate(${90 + i*76} ${270 - (i%2)*10})"><line class="sf" stroke-width="4" x1="0" y1="0" x2="0" y2="-110"/><circle class="${i%2 ? 'f' : 'a'}" cx="-14" cy="-112" r="16"/><circle class="${i%2 ? 'a' : 'f'}" cx="12" cy="-126" r="18"/><circle class="f" cx="0" cy="-100" r="13"/></g>`).join("")}
+    <circle class="a" cx="560" cy="70" r="30"/>`,
+  sun: () => `
+    <circle class="a" cx="500" cy="90" r="44"/>
+    ${[0,1,2,3,4,5,6,7].map(i => { const a = i * Math.PI / 4; return `<line class="sa" stroke-width="5" stroke-linecap="round" x1="${(500 + 60*Math.cos(a)).toFixed(1)}" y1="${(90 + 60*Math.sin(a)).toFixed(1)}" x2="${(500 + 78*Math.cos(a)).toFixed(1)}" y2="${(90 + 78*Math.sin(a)).toFixed(1)}"/>`; }).join("")}
+    <path class="fm" d="M0 300 Q160 270 320 300 T640 300 V360 H0 Z"/>
+    ${[0,1,2,3].map(i => `<g transform="translate(${90 + i*90} ${300})"><line class="sf" stroke-width="5" x1="0" y1="0" x2="${8 - i*3}" y2="-130"/>${[0,1,2,3,4].map(k => `<path class="f" d="M${8 - i*3} -130 q${-40 + k*20} ${-14 + Math.abs(k-2)*8} ${-60 + k*30} ${10 + Math.abs(k-2)*14}" stroke-width="5" style="stroke:var(--af);fill:none"/>`).join("")}</g>`).join("")}`,
+  map: () => `
+    <path class="fm" d="M100 80 L260 60 L380 90 L540 70 L540 290 L380 310 L260 280 L100 300 Z"/>
+    <path class="sf" stroke-width="2" d="M260 60 V280 M380 90 V310"/>
+    ${[0,1,2,3].map(i => `<line class="sf" stroke-width="1.5" stroke-dasharray="4 6" x1="100" y1="${120 + i*45}" x2="540" y2="${110 + i*45}"/>`).join("")}
+    <path class="a" d="M320 110 Q356 110 356 146 Q356 176 320 216 Q284 176 284 146 Q284 110 320 110 Z"/>
+    <circle cx="320" cy="146" r="12" style="fill:var(--ab)"/>`,
+  signal: () => `
+    ${[0,1,2].map(i => `<rect class="${i===1 ? 'a' : 'f'}" x="${150 + i*120}" y="${110 + (i%2)*20}" width="100" height="130" rx="6"/>
+    <path class="sf" stroke-width="3" d="M${166 + i*120} ${140 + (i%2)*20} H${234 + i*120} M${166 + i*120} ${160 + (i%2)*20} H${220 + i*120}" style="stroke:var(--ab)"/>`).join("")}
+    <path class="sa" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M200 280 Q320 330 440 280 M424 266 L442 280 L424 296"/>`,
+  handshake: () => `
+    <path class="f" d="M120 200 L240 150 L320 190 L260 230 Z"/>
+    <path class="a" d="M520 200 L400 150 L320 190 L380 230 Z"/>
+    <circle class="f" cx="170" cy="100" r="22"/><circle class="a" cx="470" cy="100" r="22"/>
+    <path class="sf" stroke-width="3" stroke-dasharray="5 7" d="M120 280 H520"/>
+    ${[0,1,2,3,4].map(i => `<rect class="${i%2 ? 'a' : 'f'}" x="${180 + i*60}" y="262" width="36" height="36" rx="3"/>`).join("")}`,
+  horizon: () => `
+    <path class="fm" d="M0 300 Q320 230 640 300 V360 H0 Z"/>
+    <path class="sf" stroke-width="5" stroke-linecap="round" d="M80 290 Q300 250 560 120"/>
+    ${[[140,280],[260,262],[380,225],[490,170]].map(([x,y],i) => `<circle class="${i===3?'a':'f'}" cx="${x}" cy="${y}" r="${i===3?18:11}"/>`).join("")}
+    <circle class="a" cx="560" cy="96" r="30" style="opacity:.55"/>
+    <path class="sf" stroke-width="2" stroke-dasharray="4 6" d="M490 170 V300"/>`,
+  coins: () => `
+    <line class="sf" stroke-width="2" x1="90" y1="290" x2="550" y2="290"/>
+    ${[0,1,2,3,4].map(i => `<rect class="fm" x="150" y="${266 - i*24}" width="110" height="20" rx="10"/>`).join("")}
+    ${[0,1,2,3,4,5,6,7].map(i => `<rect class="${i===7?'a':'f'}" x="300" y="${266 - i*24}" width="110" height="20" rx="10"/>`).join("")}
+    ${[0,1,2].map(i => `<rect class="fm" x="450" y="${266 - i*24}" width="110" height="20" rx="10"/>`).join("")}
+    <path class="sa" stroke-width="4" stroke-linecap="round" d="M190 90 Q320 40 470 110 M456 92 L472 112 L448 120"/>`
+};
+function artSvg(kind, label) { return `<svg viewBox="0 0 640 360" role="img" aria-label="${label}" preserveAspectRatio="xMidYMid slice">${(ART[kind] || ART.ledger)()}</svg>`; }
+
+const $app = document.getElementById("app");
+const byId = Object.fromEntries(ARTS.map(a => [a.id, a]));
+function nb(s) {
+  return String(s)
+    .replace(/(\d) (\d{3})(?!\d)/g, "$1\u202F$2")
+    .replace(/ ([%:;?!»])/g, "\u202F$1")
+    .replace(/« /g, "«\u202F")
+    .replace(/(\d) (FCFA|milliards?|millions?|dollars|euros|Md|M|MD|ans?|tonnes|mois|heures|voix|articles?|dossiers|sujets|brèves)(?![\w])/g, "$1\u00A0$2");
+}
+const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const tx = s => nb(esc(s));
+const minutes = a => Math.max(1, Math.ceil(JSON.stringify(a.body).split(/\s+/).length / 200));
+const artBlock = a => `<div class="art" data-d="${a.d}">${artSvg(a.art, esc(a.title))}</div>`;
+
+function card(a) {
+  return `<article class="card">
+    <a class="art-link" href="#${a.id}" data-go="${a.id}" tabindex="-1" aria-hidden="true">${artBlock(a)}</a>
+    <div class="kick">${tx(a.kicker)}</div>
+    <h3><a href="#${a.id}" data-go="${a.id}">${tx(a.title)}</a></h3>
+    <p>${tx(a.dek)}</p>
+    <div class="meta"><span class="tag">${tx(a.status)}</span><span>${minutes(a)} min</span><a class="read" href="#${a.id}" data-go="${a.id}">Lire →</a></div>
+  </article>`;
+}
+function brief(a) {
+  return `<article class="brief">
+    <div class="kick">${tx(a.kicker)}</div>
+    <h3><a href="#${a.id}" data-go="${a.id}">${tx(a.title)}</a></h3>
+    <p>${tx(a.dek)}</p>
+    <div class="meta"><span class="tag">${tx(a.status)}</span><a class="read" href="#${a.id}" data-go="${a.id}">Lire →</a></div>
+  </article>`;
+}
+
+function home() {
+  const une = ARTS.find(a => a.une);
+  const secs = Object.entries(DOMAINS).map(([k, d]) => {
+    const list = ARTS.filter(a => a.d === k && !a.une && !a.breve);
+    if (!list.length) return "";
+    return `<section class="sec" id="sec-${k}">
+      <div class="sec-h"><h2>${tx(d.label)}</h2><span>${list.length} article${list.length > 1 ? "s" : ""}</span></div>
+      <div class="grid">${list.map(card).join("")}</div>
+    </section>`;
+  }).join("");
+  const breves = ARTS.filter(a => a.breve);
+  const brevesSec = breves.length ? `<section class="sec" id="sec-breves">
+      <div class="sec-h"><h2>En bref</h2><span>${breves.length} brèves</span></div>
+      <div class="briefs">${breves.map(brief).join("")}</div>
+    </section>` : "";
+  const chips = Object.entries(DOMAINS).filter(([k]) => ARTS.some(a => a.d === k && !a.une && !a.breve)).map(([k, d]) => `<button type="button" data-scroll="sec-${k}">${tx(d.short)}</button>`).join("") + (breves.length ? `<button type="button" data-scroll="sec-breves">En bref</button>` : "");
+  return `
+  <div class="wrap">
+    <header class="mast">
+      <div class="eyebrow">Édition hebdomadaire</div>
+      <h1>La Revue de Presse Juridique d'Afrique Francophone</h1>
+      <div class="par">par LegOmnia</div>
+      <div class="date">Numéro ${NUMERO} · ${SEMAINE} · ${ARTS.length} sujets</div>
+      <div class="dbl"></div>
+    </header>
+    <nav class="chips" aria-label="Rubriques">${chips}</nav>
+    <div class="stats">${STATS.map(s => `<button type="button" class="stat" data-go="${s.id}"><b>${tx(s.n)}<small>${tx(s.u)}</small></b><span>${tx(s.l)}</span></button>`).join("")}</div>
+    <section class="edito"><div class="label">Éditorial</div><p>${tx(EDITO)}</p></section>
+    <section class="une" aria-label="À la une">
+      <div>
+        <div class="label">À la une · ${tx(une.pays)}</div>
+        <h2><a href="#${une.id}" data-go="${une.id}">${tx(une.title)}</a></h2>
+        <p class="dek">${tx(une.dek)}</p>
+        <div class="meta"><span class="tag">${tx(une.status)}</span><span>${minutes(une)} min de lecture</span><a class="read" href="#${une.id}" data-go="${une.id}">Lire l'article →</a></div>
+      </div>
+      <a class="art-link" href="#${une.id}" data-go="${une.id}" tabindex="-1" aria-hidden="true">${artBlock(une)}</a>
+    </section>
+    ${secs}
+    ${brevesSec}
+    <p class="cta-site"><a class="btn btn-2" href="${SITE}" target="_blank" rel="noopener noreferrer">Découvrir LegOmnia</a></p>
+    <footer class="foot">
+      <b>LegOmnia</b> · Infrastructure juridique de l'Afrique francophone. Cette newsletter informe et ne constitue pas un conseil juridique. Les faits sont tirés des sources citées en fin de chaque article, consultées le ${MOIS}. Les illustrations sont originales.
+      <p class="ia">Préparée avec l'appui d'outils d'IA, relue et validée par l'équipe LegOmnia</p>
+    </footer>
+  </div>`;
+}
+
+function body(items) {
+  return items.map(b => {
+    if (typeof b === "string") return `<p>${tx(b)}</p>`;
+    if (b.h) return `<h2>${tx(b.h)}</h2>`;
+    if (b.ul) return `<ul>${b.ul.map(li => `<li>${tx(li)}</li>`).join("")}</ul>`;
+    if (b.note) { const i = b.note.indexOf("."); return `<div class="note"><b>${tx(b.note.slice(0, i + 1))}</b>${tx(b.note.slice(i + 1))}</div>`; }
+    if (b.table) return `<div class="tablewrap"><table><thead><tr>${b.table.head.map(h => `<th>${tx(h)}</th>`).join("")}</tr></thead><tbody>${b.table.rows.map(r => `<tr>${r.map(c => `<td>${tx(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+    return "";
+  }).join("");
+}
+
+function reader(a) {
+  const i = ARTS.indexOf(a);
+  const prev = ARTS[(i + ARTS.length - 1) % ARTS.length];
+  const next = ARTS[(i + 1) % ARTS.length];
+  return `
+  <div class="wrap">
+    <article class="reader">
+      <button type="button" class="back" data-go="">← Retour à la newsletter</button>
+      <div class="label kick">${tx(a.kicker)}</div>
+      <h1>${tx(a.title)}</h1>
+      <p class="dek">${tx(a.dek)}</p>
+      <div class="byline meta"><span>Rédaction LegOmnia · veille juridique</span><span>${tx(a.date)}</span><span>${minutes(a)} min de lecture</span><span class="tag">${tx(DOMAINS[a.d].short)}</span></div>
+      ${artBlock(a)}
+      <div class="prose">${body(a.body)}</div>
+      <section class="fiche" aria-label="Fiche juridique">
+        <div class="fiche-h"><strong>Fiche juridique</strong><span>${tx(a.status)}</span></div>
+        <dl>${a.fiche.map(([k, v]) => `<div class="row"><dt>${tx(k)}</dt><dd>${tx(v)}</dd></div>`).join("")}</dl>
+        <div class="verif"><b>Vérification.</b> ${tx(a.verif)}</div>
+      </section>
+      <section class="src"><h2>Sources</h2><ul>${a.sources.map(s => `<li><a href="${s.u}" target="_blank" rel="noopener noreferrer">${tx(s.t)}</a></li>`).join("")}</ul></section>
+      <nav class="pn" aria-label="Autres articles">
+        <a href="#${prev.id}" data-go="${prev.id}"><small>← Précédent</small><span>${tx(prev.title)}</span></a>
+        <a class="next" href="#${next.id}" data-go="${next.id}"><small>Suivant →</small><span>${tx(next.title)}</span></a>
+      </nav>
+    </article>
+  </div>`;
+}
+
+let current;
+function show(id) {
+  const a = id && byId[id];
+  if (current === (a ? a.id : "") && $app.firstChild) return;
+  current = a ? a.id : "";
+  $app.innerHTML = a ? reader(a) : home();
+  document.title = a ? a.title + " · LegOmnia" : "La Revue de Presse Juridique d'Afrique Francophone · numéro " + NUMERO;
+  window.scrollTo(0, 0);
+}
+function go(id) {
+  show(id || "");
+  try { if (location.hash.slice(1) !== (id || "")) location.hash = id || ""; } catch (e) { /* navigation interne seule */ }
+}
+document.addEventListener("click", e => {
+  const g = e.target.closest("[data-go]");
+  if (g) { e.preventDefault(); go(g.getAttribute("data-go")); return; }
+  const s = e.target.closest("[data-scroll]");
+  if (s) { const el = document.getElementById(s.getAttribute("data-scroll")); if (el) el.scrollIntoView({ behavior: "smooth", block: "start" }); }
+});
+window.addEventListener("hashchange", () => show(location.hash.slice(1)));
+show(location.hash.slice(1));
+</script>
+</body>
+</html>

@@ -15,6 +15,20 @@ const SUBSCRIBE_URL = "https://4e427ef9.sibforms.com/serve/MUIFAPDN2gwe8jwDZl0aG
 // Éditions de la newsletter : la page de chaque édition est une page statique (public/newsletter/...)
 const EDITIONS = [
     {
+        id: 'numero-6',
+        number: '6',
+        href: '/newsletter/numero-6/',
+        date: { fr: 'Semaine du 29 novembre au 6 décembre 2026', en: 'Week of 29 November to 6 December 2026' },
+        title: {
+            fr: "La Revue de Presse Juridique d'Afrique Francophone",
+            en: "The Legal Press Review of French-speaking Africa",
+        },
+        intro: {
+            fr: "Code pénal ivoirien, budget 2027 du Cameroun, sanctions bancaires et fonds souverains : Abidjan, Cotonou, Ouagadougou, Yaoundé, Rabat, Niamey et N'Djamena. Seize sujets de la semaine, sourcés.",
+            en: "Criminal code, 2027 budget, banking sanctions and sovereign funds: Abidjan, Cotonou, Ouagadougou, Yaoundé, Rabat, Niamey and N'Djamena. Sixteen stories of the week, sourced.",
+        },
+    },
+    {
         id: 'numero-5',
         number: '5',
         href: '/newsletter/numero-5/',
