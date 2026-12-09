@@ -9,7 +9,7 @@ export default {
     mainLabel: 'LegOmnia home',
     hero: {
         kicker: 'Legal AI for French-speaking Africa',
-        title: <>African law enters <span className='break'>a <em className='highlight'>new era</em></span></>,
+        title: <>African law enters <span className='break'>a <span className='highlight'>new era</span></span></>,
         subtitle: <>Discover <span className='highlight'>Omnia</span>, our legal research application for French-speaking Africa</>,
         searchPlaceholder: 'Start your search here...',
         searchLabel: 'Search',
