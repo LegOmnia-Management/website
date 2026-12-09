@@ -89,7 +89,7 @@ button{font:inherit;cursor:pointer}:focus-visible{outline:2px solid var(--vi);ou
 .hd{text-align:center;font-weight:700;letter-spacing:.3px}
 .blk{position:relative;margin:14px 0;padding-left:0;transition:padding .5s}
 .lab{position:absolute;left:-4px;top:2px;font-family:Inter,sans-serif;font-size:11px;font-weight:700;color:#fff;background:var(--vi);padding:2px 7px;border-radius:5px;opacity:0;transform:translateX(-8px);transition:.5s}
-.paper.s2 .blk,.paper.sX .blk{padding-left:92px}
+.paper.s4 .blk,.paper.sX .blk{padding-left:92px}
 .paper.sX .lab{opacity:1;transform:none}
 .err{border-radius:3px;transition:.4s}
 .paper.s1 .err{background:rgba(192,53,43,.18);box-shadow:inset 0 -2px #C0352B}
@@ -124,7 +124,7 @@ button{font:inherit;cursor:pointer}:focus-visible{outline:2px solid var(--vi);ou
 .fmt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 .fmt div{border:1px dashed var(--line);border-radius:10px;padding:10px;text-align:center;font-size:14px;font-weight:600}
 @media(max-width:900px){.hero1,.stage{grid-template-columns:minmax(0,1fr)}.priv{justify-content:flex-start}.side{position:static}.steps{grid-template-columns:repeat(4,minmax(0,1fr))}}
-@media(max-width:600px){.paper.s2 .blk,.paper.sX .blk{padding-left:0;padding-top:20px}.lab{top:0;left:0}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.paper{font-size:15px;min-height:0}}
+@media(max-width:600px){.paper.s4 .blk,.paper.sX .blk{padding-left:0;padding-top:20px}.lab{top:0;left:0}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.paper{font-size:15px;min-height:0}}
 </style>
   <div class="stage">
     <article class="paper s0" id="paper" aria-live="polite">
@@ -223,9 +223,9 @@ addEventListener('hashchange',()=>{route();scrollTo({top:0})});
 const STEPS=[
  {n:'Réception',s:'papier ou PDF',k:'Étape 1 · Réception',t:'Le dossier entre dans la chaîne',p:'Les décisions arrivent sous forme de papier numérisé, de PDF ou de photos. Chaque fichier reçoit une empreinte qui permet de prouver qu\'il n\'a pas été altéré.',w:'<b>Traçabilité :</b> chaque document garde un lien vers l\'original, consultable à tout moment.'},
  {n:'OCR',s:'lecture du texte',k:'Étape 2 · Reconnaissance de caractères',t:'L\'image devient du texte',p:'Le moteur de lecture transforme l\'image en texte. Il signale les mots dont il est moins sûr, souvent à cause d\'un tampon, d\'un pli ou d\'une encre pâle.',w:'<b>Ici :</b> deux mots mal lus apparaissent en rouge, « unif0rme » et « signiflcation ».'},
- {n:'Structuration',s:'parties, motifs…',k:'Étape 3 · Nettoyage et structuration',t:'Le texte est corrigé et découpé',p:'Les erreurs de lecture sont corrigées à l\'aide du vocabulaire juridique OHADA, puis la décision est découpée en parties : en-tête, parties, faits, motifs, dispositif.',w:'<b>Pourquoi c\'est utile :</b> on peut ensuite chercher uniquement dans les motifs, ou uniquement dans le dispositif.'},
- {n:'Pseudonymisation',s:'des personnes',k:'Étape 4 · Pseudonymisation',t:'Les noms des personnes sont remplacés',p:'Chaque personne reçoit un pseudonyme fait de deux lettres et d\'une initiale, toujours le même dans toute la décision : la lecture reste fluide et le raisonnement intact. La politique est réglable par la juridiction.',w:'<b>Pseudonymiser n\'est pas effacer :</b> la table de correspondance reste sur le serveur de la juridiction, chiffrée, accessible aux seules personnes habilitées.'},
- {n:'Anonymisation',s:'adresses, numéros',k:'Étape 5 · Anonymisation',t:'Les éléments identifiants sont supprimés',p:'Adresses, téléphones, dates et lieux de naissance sont remplacés par leur catégorie. Contrairement aux noms, ces éléments ne sont pas conservés : l\'opération est irréversible.',w:'<b>Objectif :</b> qu\'on ne puisse pas retrouver une personne en croisant plusieurs indices.'},
+ {n:'Pseudonymisation',s:'des personnes',k:'Étape 3 · Pseudonymisation',t:'Les noms des personnes sont remplacés',p:'Chaque personne reçoit un pseudonyme fait de deux lettres et d\'une initiale, toujours le même dans toute la décision : la lecture reste fluide et le raisonnement intact. La politique est réglable par la juridiction.',w:'<b>Pseudonymiser n\'est pas effacer :</b> la table de correspondance reste sur le serveur de la juridiction, chiffrée, accessible aux seules personnes habilitées.'},
+ {n:'Anonymisation',s:'adresses, numéros',k:'Étape 4 · Anonymisation',t:'Les éléments identifiants sont supprimés',p:'Adresses, téléphones, dates et lieux de naissance sont remplacés par leur catégorie. Contrairement aux noms, ces éléments ne sont pas conservés : l\'opération est irréversible.',w:'<b>Objectif :</b> qu\'on ne puisse pas retrouver une personne en croisant plusieurs indices.'},
+ {n:'Structuration',s:'parties, motifs…',k:'Étape 5 · Nettoyage et structuration',t:'Le texte est corrigé et découpé',p:'Les erreurs de lecture sont corrigées à l\'aide du vocabulaire juridique OHADA, puis la décision est découpée en parties : en-tête, parties, faits, motifs, dispositif.',w:'<b>Pourquoi c\'est utile :</b> on peut ensuite chercher uniquement dans les motifs, ou uniquement dans le dispositif.'},
  {n:'Métadonnées',s:'fiche d\'identité',k:'Étape 6 · Enrichissement',t:'La décision reçoit sa fiche d\'identité',p:'Juridiction, date, matière, textes appliqués, solution : ces informations sont extraites automatiquement pour permettre des filtres précis.',w:'<b>Résultat :</b> « tous les arrêts d\'appel sur l\'article 10 de l\'AUPSRVE en 2024 » devient une recherche de deux secondes.'},
  {n:'Validation',s:'contrôle humain',k:'Étape 7 · Validation et publication',t:'Un humain garde le dernier mot',p:'Une personne habilitée relit la décision traitée et vérifie la pseudonymisation avant sa mise en ligne. Elle est ensuite reliée aux textes qu\'elle applique et aux décisions qui la citent.',w:'<b>Principe :</b> l\'IA prépare, un humain valide ce qui est publié.'}
 ];
@@ -241,24 +241,24 @@ let pol={pp:true,an:true,pro:true,pm:false},cur=0,timer=null;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const stepsEl=document.getElementById('steps'),paper=document.getElementById('paper'),txt=document.getElementById('txt'),side=document.getElementById('side');
 stepsEl.innerHTML=STEPS.map((s,i)=>`<button class="st" role="tab" data-i="${i}"><div class="bar"><span></span></div><b>${s.n}</b><small>${s.s}</small></button>`).join('');
-const shown=(c,st)=>{if(c==='e')return false;if(!pol[c==='an'?'an':c])return false;return c==='an'?st>=4:st>=3};
+const shown=(c,st)=>{if(c==='e')return false;if(!pol[c==='an'?'an':c])return false;return c==='an'?st>=3:st>=2};
 const renderDoc=(st,prev)=>{
   txt.innerHTML=DOC.map(b=>`<div class="blk${b.h?' hd':''}"><span class="lab">${b.l}</span>${b.x.map(([t,c,r])=>{
     if(!c)return esc(t).replace(/\n/g,'<br>');
-    if(c==='e')return `<span class="err">${esc(st>=2?r:t)}</span>`;
-    if(shown(c,st)){const cls=c==='an'?'an':'pp';const fresh=(c==='an'?prev<4:prev<3)?' pop':'';return `<span class="ent ${cls}${fresh}">${esc(r)}</span>`}
+    if(c==='e')return `<span class="err">${esc(st>=4?r:t)}</span>`;
+    if(shown(c,st)){const cls=c==='an'?'an':'pp';const fresh=(c==='an'?prev<3:prev<2)?' pop':'';return `<span class="ent ${cls}${fresh}">${esc(r)}</span>`}
     return `<span class="ent">${esc(t)}</span>`}).join('')}</div>`).join('');
 };
 const sideExtra=i=>{
   if(i===0)return `<div class="fmt"><div>Papier numérisé</div><div>PDF</div><div>Photo</div></div>`;
   if(i===1)return `<div class="small mute">Confiance moyenne de lecture</div><div class="meter"><span id="mt" style="width:0"></span></div><div class="small mute">2 mots à vérifier sur 142</div>`;
-  if(i===2)return `<div class="chips">${DOC.map(b=>`<span class="chip">${b.l}</span>`).join('')}</div>`;
-  if(i===3)return `<div class="small mute" style="margin-bottom:6px">Politique de la juridiction (cliquez pour tester)</div><div class="tog">
+  if(i===4)return `<div class="chips">${DOC.map(b=>`<span class="chip">${b.l}</span>`).join('')}</div>`;
+  if(i===2)return `<div class="small mute" style="margin-bottom:6px">Politique de la juridiction (cliquez pour tester)</div><div class="tog">
     <label><input type="checkbox" data-p="pp" ${pol.pp?'checked':''}>Personnes physiques (parties, témoins)</label>
     <label><input type="checkbox" data-p="pro" ${pol.pro?'checked':''}>Magistrats, greffiers et avocats</label>
     <label><input type="checkbox" data-p="pm" ${pol.pm?'checked':''}>Personnes morales (sociétés)</label></div>
     <table class="tbl" style="margin-top:14px"><tr><td>Kb A...</td><td class="blur">K. J.-B. ATTA</td></tr><tr><td>Rm B...</td><td class="blur">A. KONÉ</td></tr><tr><td>Gn E...</td><td class="blur">M. OUATTARA</td></tr></table><div class="small mute" style="margin-top:6px">Table de correspondance, chiffrée, conservée en local</div>`;
-  if(i===4)return `<table class="tbl"><tr><td>Adresses</td><td>1</td></tr><tr><td>Téléphones</td><td>1</td></tr><tr><td>Dates et lieux de naissance</td><td>2</td></tr><tr><td><b>Total supprimé</b></td><td><b>4</b></td></tr></table>`;
+  if(i===3)return `<table class="tbl"><tr><td>Adresses</td><td>1</td></tr><tr><td>Téléphones</td><td>1</td></tr><tr><td>Dates et lieux de naissance</td><td>2</td></tr><tr><td><b>Total supprimé</b></td><td><b>4</b></td></tr></table>`;
   if(i===5){const m=[['Juridiction','Cour d\'appel d\'Abidjan'],['Pays','Côte d\'Ivoire · OHADA'],['Date','12 mars 2024'],['Numéro','214/2024'],['Matière','Recouvrement de créances'],['Procédure','Injonction de payer, opposition'],['Texte appliqué','AUPSRVE, art. 10'],['Solution','Confirmation']];
     return `<dl class="meta">${m.map(([a,b],j)=>`<dt style="animation-delay:${j*.12}s">${a}</dt><dd style="animation-delay:${j*.12}s">${b}</dd>`).join('')}</dl><div class="chips" style="margin-top:12px"><span class="chip">délai d'opposition</span><span class="chip">signification</span><span class="chip">irrecevabilité</span></div>`}
   return `<svg viewBox="0 0 320 170" width="100%" style="max-height:200px" role="img" aria-label="La décision reliée à un texte et à d'autres décisions">
@@ -269,7 +269,7 @@ const sideExtra=i=>{
 const go=i=>{
   const prev=cur;cur=Math.max(0,Math.min(6,i));
   [...stepsEl.children].forEach((b,j)=>{b.classList.toggle('on',j===cur);b.classList.toggle('done',j<cur);b.setAttribute('aria-selected',j===cur)});
-  paper.className='paper s'+cur+(cur>=2?' sX':'');
+  paper.className='paper s'+cur+(cur>=4?' sX':'');
   renderDoc(cur,prev===cur?cur:prev);
   const s=STEPS[cur];
   side.innerHTML=`<div class="fade"><div class="k">${s.k}</div><h3>${s.t}</h3><p>${s.p}</p>${sideExtra(cur)}<div class="why">${s.w}</div></div>`;
