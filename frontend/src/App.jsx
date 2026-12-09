@@ -14,7 +14,6 @@ import Juridictions from './pages/Juridictions';
 import Jurisprudence from './pages/Jurisprudence';
 import CountryPage from './pages/CountryPage';
 import NotFound from './pages/NotFound';
-import KitMarque from './pages/KitMarque';
 import Home from './pages/Home';
 import MentionsLegales from './pages/MentionsLegales';
 import Omnia from './pages/Omnia';
@@ -90,9 +89,6 @@ function App() {
                         <Route key={route[lang]} path={route[lang]} element={element}></Route>
                     ))
                 )}
-                {/* Page non listée (hors menu, footer et sitemap) : noindex */}
-                <Route path="/kit-marque-9x4q" element={<KitMarque/>} />
-                <Route path="/en/kit-marque-9x4q" element={<KitMarque/>} />
                 {/* Toute autre URL : page 404 en noindex (évite les « soft 404 » indexées) */}
                 <Route path="*" element={<NotFound/>} />
             </Routes>
