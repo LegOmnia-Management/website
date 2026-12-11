@@ -81,7 +81,7 @@ const ArticleDetail = () => {
                         ...(article.keywords && { "keywords": article.keywords }),
                         "inLanguage": article.lang,
                         "author": {
-                            "@type": "Organization",
+                            "@type": article.author === 'LegOmnia' ? "Organization" : "Person",
                             "name": article.author
                         },
                         "publisher": {
