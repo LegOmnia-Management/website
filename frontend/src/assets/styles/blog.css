@@ -450,3 +450,25 @@
         }
     }
 }
+/* Chronologie illustrée (article robotique) */
+.detail__chrono {
+    margin: 2rem 0;
+}
+.detail__chrono svg {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.detail__chrono a .card {
+    cursor: pointer;
+    transition: opacity .15s;
+}
+.detail__chrono a:hover .card {
+    opacity: .8;
+}
+.detail__chrono figcaption {
+    font-size: .85rem;
+    text-align: center;
+    margin-top: .5rem;
+    opacity: .8;
+}
