@@ -241,7 +241,7 @@ export const articlesContent = [
                 <li>anticiper la transition des métiers automatisés.</li>
                 </ul></li>
                 <li><strong>Contrôler le double usage.</strong> Évaluer les robots civils sur toute leur durée de vie et soutenir, à Genève, un instrument contraignant sur les armes autonomes.</li>
-                <li><strong>Encadrer la mise sur le marché.</strong> Adopter, à l’échelle régionale, une réglementation des machines et des robots fixant des exigences essentielles de sécurité et une procédure de conformité, en s’inspirant de l’article 107 de la directive CEMAC et du règlement européen de 2023.</li>
+                <li><strong>Encadrer la mise sur le marché.</strong> Adopter, à l’échelle régionale, une réglementation des machines et des robots fixant des exigences essentielles de sécurité et une procédure de conformité, en s’inspirant de l’<a href="https://app.beta.legomnia.com/document/69db5a759e5373089fda2483" target="_blank" rel="noopener noreferrer">article 107 de la directive CEMAC du 22 mars 2019 sur la protection des consommateurs</a> et du <a href="https://eur-lex.europa.eu/eli/reg/2023/1230/oj" target="_blank" rel="noopener noreferrer">règlement européen de 2023</a>.</li>
                 </ol>
                 <p>Sans ces ajustements, l’Afrique importera les robots et, avec eux, les règles écrites ailleurs.</p>
                 <h2>Conclusion : écrire le droit des robots, puis le rendre accessible</h2>
