@@ -12,6 +12,8 @@ import { chronoRobotiqueSvg } from './chronoRobotique';
 export const articles = [
     {
         id: 6,
+        series: 'Série « Nouvelles frontières du droit » · Volet 1/4 : robotique',
+        seriesIntro: 'Cet article ouvre notre série « Nouvelles frontières du droit » : quatre articles, un par technologie (robotique, New Space, intelligence artificielle, cybersécurité).',
         img: Art6,
         imgPosition: 'center 45%',
         ogImage: '/og/robotique-afrique.jpg',
