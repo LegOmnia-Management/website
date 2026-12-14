@@ -1,0 +1,1005 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La Revue de Presse Juridique d'Afrique Francophone · numéro 7</title>
+<meta name="claude:search" content="Newsletter hebdomadaire de veille juridique sur l'Afrique francophone, numéro 7. Le lecteur parcourt un sommaire façon journal (édito, chiffres clés, article à la une, rubriques) et ouvre chaque article avec sa fiche juridique et ses sources. Mise en page éditoriale sur fond ivoire, titres en serif. Revue de presse, bulletin d'information juridique.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ibarra+Real+Nova:ital,wght@0,400;0,700;1,400&family=Lato:wght@400;700&display=swap">
+<style>
+:root {
+  --paper: #fff1e5; --paper-2: #f7e4d3; --ink: #1a1a1a; --muted: #66605c; --rule: #1a1a1a; --rule-soft: #d9cfc4;
+  --violet: #6b63d0; --link: #4a0f9d; --turq: #5ce1e6; --on-ink: #fff1e5;
+  --f-display: "Ibarra Real Nova", Georgia, "Times New Roman", serif;
+  --f-ui: Lato, "Helvetica Neue", Arial, sans-serif;
+  --gutter: clamp(16px, 4vw, 32px);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #1d1916; --paper-2: #26211d; --ink: #f4ebe2; --muted: #b5aaa0; --rule: #f4ebe2; --rule-soft: #3b342e;
+    --violet: #a9a3ff; --link: #c4bfff; --on-ink: #1d1916; color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--f-display); font-size: 18px; line-height: 1.6; padding-inline: var(--gutter); padding-block: 0 56px; }
+a { color: var(--link); }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--violet); outline-offset: 3px; }
+.wrap { max-width: 1040px; margin-inline: auto; }
+
+.mast { border-top: 4px solid var(--rule); margin-top: 18px; padding-top: 14px; text-align: center; }
+.mast .eyebrow { font: 700 11px var(--f-ui); letter-spacing: .22em; text-transform: uppercase; color: var(--link); }
+.mast h1 { font-size: clamp(30px, 7vw, 52px); line-height: 1.05; font-weight: 700; margin: 6px 0 4px; letter-spacing: -.01em; text-wrap: balance; }
+.par { font: 700 12px var(--f-ui); letter-spacing: .08em; color: var(--link); margin: -2px 0 6px; text-align: center; }
+.mast h1.hero { margin: 0 0 12px; line-height: 0; }
+.mast h1.hero img { width: 100%; height: auto; display: block; }
+.mast .date { font: 13px var(--f-ui); color: var(--muted); }
+.dbl { border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule-soft); height: 5px; margin-top: 14px; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 8px 10px; justify-content: center; padding: 16px 0 4px; }
+.chips button { font: 700 12px var(--f-ui); letter-spacing: .06em; text-transform: uppercase; background: transparent; color: var(--ink); border: 1px solid var(--rule); padding: 7px 12px; cursor: pointer; }
+.chips button:hover { background: var(--ink); color: var(--on-ink); }
+
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin-top: 22px; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+.stat { padding: 14px 16px 14px 0; background: none; border: 0; border-right: 1px solid var(--rule-soft); text-align: left; cursor: pointer; font: inherit; color: inherit; min-width: 0; }
+.stat:last-child { border-right: 0; }
+.stat + .stat { padding-left: 16px; }
+.stat b { display: block; font-size: 36px; line-height: 1.05; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.stat b small { font: 700 12px var(--f-ui); letter-spacing: .04em; margin-left: 4px; color: var(--link); text-transform: uppercase; }
+.stat span { display: block; font: 13px/1.4 var(--f-ui); color: var(--muted); margin-top: 4px; }
+.stat:hover b { color: var(--link); }
+@media (max-width: 600px) { .stat, .stat + .stat { padding-left: 0; border-right: 0; border-bottom: 1px solid var(--rule-soft); } .stat:last-child { border-bottom: 0; } }
+
+.label { font: 700 11px var(--f-ui); letter-spacing: .2em; text-transform: uppercase; color: var(--link); }
+.edito { max-width: 760px; margin: 30px auto 0; }
+.edito p { font-size: 21px; line-height: 1.55; font-style: italic; margin: 8px 0 0; text-wrap: pretty; }
+
+.art { background: var(--ab); aspect-ratio: 16 / 9; width: 100%; overflow: hidden; display: block; }
+.art svg { display: block; width: 100%; height: 100%; }
+.art[data-d="penal"]    { --ab: #1f1a17; --af: #fff1e5; --aa: #5ce1e6; }
+.art[data-d="fisc"]     { --ab: #1f1a17; --af: #fff1e5; --aa: #e896f6; }
+.art[data-d="banque"]   { --ab: #12384a; --af: #fff1e5; --aa: #5ce1e6; }
+.art[data-d="invest"]   { --ab: #7a3b12; --af: #fff1e5; --aa: #5ce1e6; }
+.art[data-d="mines"]    { --ab: #5b2a52; --af: #fff1e5; --aa: #5ce1e6; }
+.art[data-d="infra"]    { --ab: #2f3b2a; --af: #fff1e5; --aa: #5ce1e6; }
+.art[data-d="num"]      { --ab: #4a0f9d; --af: #fff1e5; --aa: #5ce1e6; }
+.art[data-d="affaires"] { --ab: #6b63d0; --af: #fff1e5; --aa: #1a1a1a; }
+.art[data-d="juris"]    { --ab: #1f1a2e; --af: #fff1e5; --aa: #6b63d0; }
+.art .f  { fill: var(--af); }
+.art .fm { fill: var(--af); opacity: .45; }
+.art .a  { fill: var(--aa); }
+.art .sf { stroke: var(--af); fill: none; }
+.art .sa { stroke: var(--aa); fill: none; }
+
+.une { margin-top: 34px; border-top: 1px solid var(--rule); padding-top: 14px; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 28px; align-items: start; }
+.une h2 { font-size: clamp(28px, 4.4vw, 42px); line-height: 1.1; font-weight: 700; margin: 8px 0 12px; text-wrap: balance; }
+.une h2 a, .card h3 a, .brief h3 a { color: inherit; text-decoration: none; }
+.une h2 a:hover, .card h3 a:hover, .brief h3 a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.une .dek { font-size: 19px; margin: 0 0 14px; }
+.meta { font: 12px var(--f-ui); color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: center; }
+.tag { font: 700 10.5px var(--f-ui); letter-spacing: .08em; text-transform: uppercase; border: 1px solid var(--rule); padding: 3px 7px; color: var(--ink); }
+.read { font: 700 13px var(--f-ui); letter-spacing: .04em; text-transform: uppercase; color: var(--link); text-decoration: none; }
+.read:hover { text-decoration: underline; }
+@media (max-width: 760px) { .une { grid-template-columns: minmax(0, 1fr); } .une .art-link { order: -1; } }
+
+.sec { margin-top: 44px; scroll-margin-top: 12px; }
+.sec-h { border-top: 2px solid var(--rule); padding-top: 8px; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.sec-h h2 { font: 700 13px var(--f-ui); letter-spacing: .18em; text-transform: uppercase; margin: 0; }
+.sec-h span { font: 12px var(--f-ui); color: var(--muted); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 30px 28px; margin-top: 18px; }
+.card { min-width: 0; display: flex; flex-direction: column; gap: 10px; }
+.card .kick, .brief .kick { font: 700 11px var(--f-ui); letter-spacing: .14em; text-transform: uppercase; color: var(--link); }
+.card h3 { font-size: 24px; line-height: 1.18; font-weight: 700; margin: 0; text-wrap: balance; }
+.card p { font-size: 17px; line-height: 1.5; margin: 0; }
+.card .art-link { display: block; }
+
+.actu { margin-top: 34px; background: var(--paper-2); border-top: 1px solid var(--rule-soft); padding: 20px 22px; display: grid; gap: 8px; }
+.actu h3 { font-size: 26px; line-height: 1.15; margin: 0; font-weight: 700; text-wrap: balance; }
+.actu h3 a { color: inherit; text-decoration: none; }
+.actu h3 a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.actu p { margin: 0; font-size: 17px; }
+.actu .series { font: italic 15px var(--f-display); color: var(--muted); margin-top: -2px; }
+
+.cta-site { margin: 18px 0 0; }
+.btn { display: inline-block; background: var(--link); color: var(--paper); font: 700 13px var(--f-ui); padding: 10px 16px; text-decoration: none; }
+.btn-2 { background: transparent; color: var(--link); border: 2px solid var(--link); }
+
+.foot { margin-top: 56px; border-top: 4px solid var(--rule); padding-top: 14px; font: 12px/1.65 var(--f-ui); color: var(--muted); max-width: 760px; }
+.foot b { color: var(--link); }
+.foot .ia { margin: 10px 0 0; font: 700 12px var(--f-ui); color: var(--ink); }
+
+.reader { max-width: 700px; margin-inline: auto; padding-top: 22px; }
+.back { font: 700 12px var(--f-ui); letter-spacing: .08em; text-transform: uppercase; background: none; border: 0; color: var(--link); cursor: pointer; padding: 6px 0; }
+.back:hover { text-decoration: underline; }
+.reader .kick { margin-top: 18px; }
+.reader h1 { font-size: clamp(30px, 6vw, 46px); line-height: 1.1; font-weight: 700; margin: 8px 0 14px; text-wrap: balance; }
+.reader .dek { font-size: 21px; line-height: 1.45; font-style: italic; margin: 0 0 18px; text-wrap: pretty; }
+.byline { border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule-soft); padding: 10px 0; margin-bottom: 20px; }
+.reader .art { margin-bottom: 26px; }
+.prose p { margin: 0 0 1.05em; text-wrap: pretty; }
+.prose h2 { font-size: 25px; line-height: 1.2; margin: 1.6em 0 .5em; font-weight: 700; }
+.prose ul { margin: 0 0 1.2em; padding-left: 1.2em; }
+.prose li { margin-bottom: .45em; }
+.note { font: 15px/1.6 var(--f-ui); background: var(--paper-2); border-top: 2px solid var(--violet); padding: 12px 16px; margin: 1.6em 0; }
+.note b { color: var(--link); }
+.tablewrap { overflow-x: auto; margin: 0 0 1.4em; }
+table { border-collapse: collapse; width: 100%; font: 15px/1.45 var(--f-ui); min-width: 460px; }
+th { text-align: left; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; border-bottom: 2px solid var(--rule); padding: 8px 10px 8px 0; }
+td { border-bottom: 1px solid var(--rule-soft); padding: 9px 10px 9px 0; vertical-align: top; }
+td:first-child { font-weight: 700; }
+
+.fiche { border: 2px solid var(--rule); margin: 34px 0 28px; }
+.fiche-h { background: var(--ink); color: var(--on-ink); padding: 10px 16px; display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+.fiche-h strong { font: 700 12px var(--f-ui); letter-spacing: .2em; text-transform: uppercase; }
+.fiche-h span { font: 700 10.5px var(--f-ui); letter-spacing: .08em; text-transform: uppercase; border: 1px solid var(--on-ink); padding: 3px 8px; }
+.fiche dl { margin: 0; font: 15px/1.5 var(--f-ui); }
+.fiche .row { display: grid; grid-template-columns: 168px minmax(0, 1fr); gap: 4px 16px; padding: 10px 16px; border-top: 1px solid var(--rule-soft); }
+.fiche .row:first-child { border-top: 0; }
+.fiche dt { font-weight: 700; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); padding-top: 2px; }
+.fiche dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.fiche .verif { background: var(--paper-2); font: 13px/1.5 var(--f-ui); color: var(--muted); padding: 10px 16px; border-top: 1px solid var(--rule); }
+@media (max-width: 560px) { .fiche .row { grid-template-columns: minmax(0, 1fr); } }
+.src h2 { font: 700 12px var(--f-ui); letter-spacing: .2em; text-transform: uppercase; border-top: 2px solid var(--rule); padding-top: 8px; margin: 0 0 8px; }
+.src ul { font: 15px/1.5 var(--f-ui); margin: 0; padding-left: 1.1em; }
+.src li { margin-bottom: 6px; overflow-wrap: anywhere; }
+.src + .src { margin-top: 22px; }
+a.ref { color: var(--link); text-decoration: underline; text-decoration-color: var(--violet); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a.ref:hover { text-decoration-thickness: 2px; }
+.pn { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; margin-top: 36px; border-top: 1px solid var(--rule); padding-top: 16px; }
+.pn a { text-decoration: none; color: inherit; display: block; }
+.pn small { display: block; font: 700 11px var(--f-ui); letter-spacing: .14em; text-transform: uppercase; color: var(--link); margin-bottom: 4px; }
+.pn span { font-size: 18px; line-height: 1.25; font-weight: 700; }
+.pn a:hover span { text-decoration: underline; }
+.pn .next { text-align: right; }
+@media (max-width: 560px) { .pn { grid-template-columns: minmax(0, 1fr); } .pn .next { text-align: left; } }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+/* Numéro 7 · semaine du 6 au 13 décembre 2026. Faits tirés des sources citées (consultées le 13/12/2026). */
+const NUMERO = 7;
+const SEMAINE = "semaine du 6 au 13 décembre 2026";
+const MOIS = "13 décembre 2026";
+
+const DOMAINS = {
+  fisc:     { label: "Finances publiques et fiscalité", short: "Fiscalité" },
+  invest:   { label: "Investissement et zones économiques", short: "Investissement" },
+  mines:    { label: "Mines et hydrocarbures", short: "Mines et énergie" },
+  infra:    { label: "Infrastructures", short: "Infrastructures" },
+  banque:   { label: "Banque, fintech et paiements", short: "Fintech" },
+  num:      { label: "Numérique et cybersécurité", short: "Numérique" },
+  penal:    { label: "Justice et coopération judiciaire", short: "Justice" },
+  affaires: { label: "Droit des affaires OHADA", short: "OHADA" },
+  juris:    { label: "Décision commentée", short: "Décision commentée" }
+};
+
+const ARTS = [
+/* ================================================================== À LA UNE */
+{
+  id: "senegal-nouveau-cgi", d: "fisc", art: "ledger", une: true,
+  refs: [{ m: "loi n° 2012-31 du 31 décembre 2012", u: "https://app.beta.legomnia.com/document/6b19ab6d9d052becc65eb3c1", t: "Sénégal : loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts" }],
+  pays: "Sénégal", date: "10 décembre 2026",
+  kicker: "Fiscalité · Sénégal",
+  title: "Sénégal : un nouveau Code général des impôts, qui fusionne onze textes et élargit l'assiette au numérique",
+  dek: "Adopté en Conseil des ministres le 10 décembre, le projet refond l'architecture fiscale du pays : code unique en cinq livres, imposition des acteurs numériques non résidents, retenues à la source renforcées et nouvelles incitations à l'investissement.",
+  status: "Projet de loi adopté en Conseil des ministres",
+  body: [
+    "Le Conseil des ministres, exceptionnellement réuni le jeudi 10 décembre 2026 sous la présidence du président Bassirou Diomaye Faye, a examiné et adopté le projet de loi portant Code général des impôts. C'est le seul texte inscrit au titre des mesures législatives et réglementaires de cette séance. La réforme avait été lancée en mai 2025 avec l'installation d'un comité de pilotage à la Primature ; près de 80 structures publiques et privées ont été consultées pendant près de vingt mois.",
+    "Le texte remplace le Code de 2012 (loi n° 2012-31 du 31 décembre 2012), modifié à plusieurs reprises, notamment par la loi adoptée le 18 septembre 2025.",
+    { h: "Un code unique" },
+    { ul: [
+      "le CGI devient le texte de référence unique : il reprend les dispositions fiscales de onze textes aujourd'hui dispersés ;",
+      "il est organisé en cinq livres, dont un livre nouveau consacré aux taxes parafiscales et aux régimes spécifiques ;",
+      "selon la présentation du ministère, toute disposition fiscale prise en dehors du code serait nulle."
+    ] },
+    { h: "Une assiette élargie" },
+    "Le ministère de l'Économie, des Finances et du Plan rappelle que la pression fiscale du pays avoisine 18 % du PIB, contre une norme communautaire de 20 %. Le projet vise des secteurs jusqu'ici peu imposés.",
+    { table: {
+      head: ["Domaine", "Mesure annoncée"],
+      rows: [
+        ["Économie numérique", "Imposition des entreprises numériques non résidentes ayant une présence significative au Sénégal"],
+        ["Monnaie électronique", "Adaptation de la fiscalité des paiements par monnaie électronique"],
+        ["Jeux de hasard", "Imposition étendue, y compris aux jeux en ligne"],
+        ["Autres activités", "Droits d'auteur, professions libérales, activités agricoles (contribution globale agricole), patrimoine foncier"],
+        ["Recouvrement", "Retenues à la source et précompte de TVA renforcés ; obligations de communication d'informations"]
+      ]
+    } },
+    { h: "Incitations et mesures sociales" },
+    { ul: [
+      "avantages ciblés pour les investissements productifs, les secteurs stratégiques, l'industrie pharmaceutique et les entreprises de presse ;",
+      "crédit d'impôt recherche et développement et régime de recyclage d'actifs ;",
+      "salaires des moins de 30 ans exclus de la base de la contribution forfaitaire à la charge de l'employeur ;",
+      "suppression du timbre sur les quittances jusqu'à 100 000 FCFA ; mesures sur la résidence principale et la promotion immobilière ;",
+      "taxe sur la pollution automobile, exonération des véhicules électriques, neutralité de la TVA sur les aliments du bétail ;",
+      "dématérialisation des actes, signature électronique et digitalisation de l'enregistrement."
+    ] },
+    { h: "Ce que cela change en pratique" },
+    { ul: [
+      "pour les plateformes et prestataires numériques étrangers : un risque d'imposition directe au Sénégal, à évaluer dès la publication du texte ;",
+      "pour les établissements de monnaie électronique et les opérateurs de jeux : un nouveau régime à intégrer dans les systèmes de facturation et de retenue ;",
+      "pour les entreprises qui recrutent des jeunes : un allègement de charges sur les salaires des moins de 30 ans ;",
+      "pour tous les contribuables : un code consolidé, mais une période de transition entre l'ancien et le nouveau texte."
+    ] },
+    { note: "À retenir. Le texte n'est pas en vigueur : il doit être examiné et voté par l'Assemblée nationale. Les taux, seuils et la date d'application ne sont pas encore publiés ; ils figureront dans le projet de loi transmis aux députés." },
+    { h: "Calendrier" },
+    "Le projet doit être transmis à l'Assemblée nationale. Son examen intervient dans un contexte budgétaire tendu : la première partie du projet de loi de finances 2027 a été rejetée par les députés le 18 novembre, et le délai constitutionnel de soixante jours pour son vote a expiré le 11 décembre."
+  ],
+  fiche: [
+    ["Autorité", "Gouvernement du Sénégal (ministère de l'Économie, des Finances et du Plan)"],
+    ["Texte", "Projet de loi portant Code général des impôts"],
+    ["Remplace", "Loi n° 2012-31 du 31 décembre 2012 portant Code général des impôts, modifiée"],
+    ["Statut", "Adopté en Conseil des ministres le 10 décembre 2026"],
+    ["Structure", "Cinq livres ; reprise des dispositions fiscales de onze textes"],
+    ["Personnes concernées", "Toutes les entreprises ; en particulier acteurs du numérique, de la monnaie électronique, des jeux, de l'agriculture et de l'immobilier"],
+    ["Entrée en vigueur", "Après vote de l'Assemblée nationale, promulgation et publication au Journal officiel"],
+    ["Prochaine étape", "Dépôt et examen à l'Assemblée nationale"]
+  ],
+  verif: "Communiqué officiel du Conseil des ministres publié par la Primature ; Le Soleil (deux articles), Dakaractu, APA et Senego pour le contenu de la réforme, d'après le document de présentation du ministère « Nouveau Code général des impôts : ce qu'il faut retenir ». Les sources concordent sur la structure du code et la liste des mesures ; aucune ne publie encore les taux.",
+  sources: [
+    { t: "Primature du Sénégal : communiqué du Conseil des ministres du 10 décembre 2026", u: "https://primature.sn/publications/conseil-des-ministres/conseil-des-ministres-du-10-decembre-2026" },
+    { t: "Le Soleil : nouveau Code général des impôts, l'essentiel des points à retenir", u: "https://lesoleil.sn/actualites/economie/nouveau-code-general-des-impots-lessentiel-des-points-a-retenir/" },
+    { t: "Le Soleil : réforme fiscale, le nouveau code des impôts adopté en Conseil des ministres", u: "https://lesoleil.sn/actualites/economie/reforme-fiscale-le-nouveau-code-des-impots-adopte-en-conseil-des-ministres/" },
+    { t: "Dakaractu : ce qu'il faut retenir du projet de nouveau Code général des impôts", u: "https://www.dakaractu.com/Systeme-fiscal-senegalais-ce-qu-il-faut-retenir-du-projet-de-nouveau-Code-general-des-impots_a279045.html" },
+    { t: "APA : mouvement à la tête des impôts et adoption d'un nouveau code fiscal", u: "https://fr.apanews.net/news/senegal-mouvement-a-la-tete-des-impots-et-adoption-dun-nouveau-code-fiscal/" },
+    { t: "Senego : nouveau Code général des impôts, les principales innovations", u: "https://senego.com/nouveau-code-general-des-impots-les-principales-innovations-de-la-reforme-fiscale_2033929.html" }
+  ]
+},
+
+/* ================================================================== CAMEROUN */
+{
+  id: "cameroun-loi-finances-2027", d: "fisc", art: "budgets",
+  pays: "Cameroun", date: "7 décembre 2026",
+  kicker: "Finances publiques · Cameroun",
+  title: "Cameroun : la loi de finances 2027 votée à 9 732,2 milliards de FCFA, avec de nouvelles taxes sur les télécoms, les boissons et les espèces",
+  dek: "Adopté par l'Assemblée nationale dans la nuit du 6 au 7 décembre puis par le Sénat, le budget progresse de 10,4 %. Le texte alourdit plusieurs accises et donne au fisc un accès au fichier des comptes bancaires et de mobile money.",
+  status: "Adoptée par le Parlement",
+  body: [
+    "L'Assemblée nationale a adopté le projet de loi de finances pour l'exercice 2027 au terme d'une séance plénière de plus de dix heures, présidée par Théodore Datouo, dans la nuit du dimanche 6 au lundi 7 décembre 2026. Le texte a ensuite été transmis au Sénat, qui l'a adopté avant la clôture de la session parlementaire, le 9 décembre.",
+    { h: "Les grands chiffres" },
+    { table: {
+      head: ["Indicateur", "Valeur"],
+      rows: [
+        ["Budget de l'État 2027", "9 732,2 Md FCFA, équilibré en ressources et en emplois"],
+        ["Budget 2026 (loi initiale)", "8 816,4 Md FCFA"],
+        ["Progression", "+10,4 %"],
+        ["Croissance prévue", "3,6 % (contre 3,5 % en 2026)"],
+        ["Inflation prévue", "3 % (contre 3,1 % en 2026)"]
+      ]
+    } },
+    { h: "Les mesures qui touchent les entreprises" },
+    { ul: [
+      "télécoms : hausse de la taxe assise sur le chiffre d'affaires des opérateurs ;",
+      "boissons et tabac : droit de timbre de 5 FCFA par bouteille ou paquet (bière, sodas, eau minérale, cigarettes) ;",
+      "produits importés : droits d'accises de 12,5 % sur le riz étuvé, le sel raffiné, la margarine et le fromage ;",
+      "paiements en espèces : une dépense professionnelle de 100 000 FCFA ou plus réglée en espèces ne serait plus déductible, la TVA correspondante ne serait plus récupérable, et un timbre de 1 % s'appliquerait ;",
+      "BTP : taxe environnementale sur le ciment, le fer et les tôles ;",
+      "contrôle fiscal : accès de l'administration à un fichier des comptes bancaires et de mobile money et exploitation des informations publiées sur les réseaux sociaux."
+    ] },
+    { h: "Allègements" },
+    { ul: [
+      "suppression de la TVA sur les serviettes hygiéniques et sur plusieurs intrants du pain ;",
+      "avantages fiscaux pour les entreprises qui recrutent des jeunes."
+    ] },
+    { note: "À retenir. Le taux exact de la taxe sur les télécoms diffère selon les sources : 3,5 % du chiffre d'affaires dans le texte adopté selon Cameroun24, contre un passage de 2 à 5 % annoncé lors de la présentation du projet. Le montant voté (9 732,2 milliards de FCFA) diffère aussi du chiffre de 9 761,7 milliards qui figurait dans le projet de loi. Seul le texte promulgué fera foi." },
+    { h: "Calendrier" },
+    "La loi doit être promulguée par le président de la République pour s'appliquer au 1er janvier 2027. La loi de finances 2026 avait été promulguée le 17 décembre 2025."
+  ],
+  fiche: [
+    ["Autorité", "Assemblée nationale et Sénat du Cameroun"],
+    ["Texte", "Loi de finances de la République du Cameroun pour l'exercice 2027"],
+    ["Statut", "Adoptée par l'Assemblée nationale (nuit du 6 au 7 décembre 2026) puis par le Sénat"],
+    ["Montant", "9 732,2 Md FCFA (+10,4 %)"],
+    ["Personnes concernées", "Opérateurs télécoms, brasseurs et embouteilleurs, importateurs alimentaires, BTP, toutes entreprises (paiements en espèces)"],
+    ["Entrée en vigueur", "1er janvier 2027, après promulgation"],
+    ["Prochaine étape", "Promulgation et publication"]
+  ],
+  verif: "Koaci et Tchadinfos pour le vote de l'Assemblée et les montants ; Cameroon Tribune pour la séance plénière et l'adoption par le Sénat ; Cameroun24 pour le détail des mesures ; 237online pour la clôture de la session le 9 décembre. Écarts signalés dans l'encadré.",
+  sources: [
+    { t: "Koaci : loi de finances 2027, 9 732,2 milliards FCFA votés, ce qui va changer", u: "https://www.koaci.com/article/2026/12/07/cameroun/economie/cameroun-loi-de-finances-2027-9-7322-milliards-fcfa-votes-quest-ce-qui-va-changer-pour-votre-argent-commerce-et-patrimoine_203410.html" },
+    { t: "Cameroon Tribune : projet de loi de finances 2027, débats animés à l'Assemblée nationale", u: "https://cameroon-tribune.cm/articles/12311/fr/details_2" },
+    { t: "Cameroon Tribune : Senate, Finance Bill Adopted", u: "https://cameroon-tribune.cm/article.html/83393/fr.html/details_2" },
+    { t: "Tchadinfos : Cameroun, le budget de l'État pour 2027 s'élève à 9 732,2 milliards", u: "https://tchadinfos.com/2026/12/08/cameroun-le-budget-de-letat-pour-2027-seleve-a-9-7322-milliards/" },
+    { t: "Cameroun24 : budget 2027 adopté, internet, bière, ciment, mobile money", u: "https://cameroun24.net/article/77270-budget-2027-adopte-internet-biere-ciment-mobile-money-ce-qui-va-vous-couter-plus-cher.html" },
+    { t: "237online : session parlementaire de novembre 2026, le Cameroun fait ses comptes", u: "https://www.237online.com/session-parlementaire-novembre-2026-cameroun/" }
+  ]
+},
+
+/* ================================================================== RDC */
+{
+  id: "rdc-budget-2027-zes", d: "invest", art: "map",
+  pays: "RDC", date: "7 décembre 2026",
+  kicker: "Investissement · RDC",
+  title: "RDC : le Sénat vote la réforme des zones économiques spéciales et examine un budget 2027 en hausse",
+  dek: "Le régime des ZES de 2014 est modifié pour mieux articuler leur implantation avec l'aménagement du territoire. Le budget 2027, adopté à l'Assemblée, doit être voté avant le 15 décembre.",
+  status: "Loi ZES votée par le Sénat ; budget en seconde lecture",
+  body: [
+    "Réuni en plénière le lundi 7 décembre 2026, à huit jours de la clôture de la session ordinaire, le Sénat de la République démocratique du Congo a voté le projet de loi modifiant le régime des zones économiques spéciales et ouvert l'examen du budget 2027.",
+    { h: "Zones économiques spéciales" },
+    "Le texte modifie et complète la loi du 7 juillet 2014 fixant le régime des zones économiques spéciales, déjà modifiée en septembre 2023. Sur 109 sénateurs, 78 ont pris part au vote, et tous ont voté pour.",
+    { ul: [
+      "la réforme s'inscrit dans la politique nationale d'industrialisation et clarifie les responsabilités entre institutions ;",
+      "des amendements portant sur 31 articles ont été examinés en commission Ecofin ;",
+      "ils prévoient que l'implantation et la vocation industrielle des ZES ne reposent plus sur les seules études d'opportunité, mais sur une programmation nationale fondée sur les schémas d'aménagement et tenant compte des compétences provinciales."
+    ] },
+    { h: "Budget 2027" },
+    "L'Assemblée nationale a adopté le projet de loi de finances 2027 dans la nuit du 4 au 5 décembre 2026, par appel nominal : les 380 députés ayant pris part au vote se sont prononcés pour. Le texte est en seconde lecture au Sénat, qui doit se prononcer avant le 15 décembre, date de clôture de la session.",
+    { table: {
+      head: ["Source", "Montant présenté", "Hypothèses"],
+      rows: [
+        ["Assemblée nationale (texte adopté)", "58 722,7 Md FC, +15,4 % par rapport à la loi rectificative 2026", "—"],
+        ["Gouvernement devant le Sénat", "56 929 Md FC, soit 24,8 Md USD, +12 %", "Croissance 5,8 % ; inflation 6,4 % ; 2 300 FC pour 1 dollar"]
+      ]
+    } },
+    { note: "À retenir. Les deux montants du budget 2027 ne concordent pas : 58 722,7 milliards de FC pour le texte voté par les députés, 56 929 milliards de FC dans la présentation du vice-ministre du Budget au Sénat. Le chiffre définitif sera celui de la loi promulguée. Pour les investisseurs, la loi ZES modifiée doit être lue dès sa promulgation : les conditions d'implantation et d'agrément pourraient évoluer." }
+  ],
+  fiche: [
+    ["Autorités", "Sénat et Assemblée nationale de la RDC"],
+    ["Textes", "Projet de loi modifiant et complétant la loi du 7 juillet 2014 fixant le régime des zones économiques spéciales ; projet de loi de finances pour l'exercice 2027"],
+    ["Statut", "ZES : voté par le Sénat le 7 décembre 2026 (78 voix sur 78 votants). Budget : adopté par l'Assemblée nationale le 5 décembre ; en seconde lecture au Sénat"],
+    ["Personnes concernées", "Investisseurs industriels, aménageurs et opérateurs de ZES, provinces"],
+    ["Prochaine étape", "Vote du budget au Sénat avant le 15 décembre ; promulgation"]
+  ],
+  verif: "Agence congolaise de presse (ACP) pour le vote de la loi ZES et les agrégats présentés au Sénat ; Actualite.cd pour le vote de l'Assemblée nationale et le montant adopté. L'écart entre les deux montants est signalé.",
+  sources: [
+    { t: "ACP : Sénat, les agrégats budgétaires pour 2027 en équilibre", u: "https://acp.cd/nation/senat-les-agregats-budgetaires-pour-2027-en-equilibre/" },
+    { t: "ACP : Sénat, début de l'examen du projet de loi de finances 2027", u: "https://acp.cd/nation/senat-debut-lundi-de-lexamen-du-projet-de-loi-de-finances-exercice-2027/" },
+    { t: "Actualite.cd : Assemblée nationale, le projet de loi de finances 2027 adopté", u: "https://actualite.cd/2026/12/05/assemblee-nationale-le-projet-de-loi-de-finances-2027-adopte" },
+    { t: "Actualite.cd : à 8 jours de la clôture, le Sénat examine les projets de loi", u: "https://actualite.cd/2026/12/07/rdc-8-jours-de-la-cloture-de-la-session-de-septembre-le-senat-examine-les-projets-de-loi" }
+  ]
+},
+
+/* ================================================================== CONGO */
+{
+  id: "congo-snmc-permis", d: "mines", art: "mine",
+  pays: "Congo", date: "9 décembre 2026",
+  kicker: "Mines et hydrocarbures · Congo",
+  title: "Congo : l'État crée sa Société nationale des mines et retire le permis de phosphates Hinda",
+  dek: "Le Conseil des ministres du 9 décembre a adopté un projet de loi et huit décrets : création de la SNMC, retrait d'un permis d'exploitation, cessions et renouvellements de permis, prolongation d'un permis pétrolier.",
+  status: "Décrets adoptés ; projet de loi transmis au Parlement",
+  body: [
+    "Réuni le mercredi 9 décembre 2026 sous la présidence de Denis Sassou N'Guesso, le Conseil des ministres de la République du Congo a consacré l'essentiel de sa séance aux industries extractives.",
+    { h: "Une société d'État pour les mines" },
+    "Un décret autorise la création de la Société nationale des mines du Congo (SNMC), société anonyme régie par le droit OHADA, sur le fondement de l'article 21 du code minier du 18 avril 2026. Son objet couvre toute la chaîne : recherche, exploitation, transformation, transport et commercialisation des ressources minérales, ainsi que la formation.",
+    { h: "Les décisions sur les titres miniers" },
+    { table: {
+      head: ["Décision", "Titre", "Bénéficiaire ou titulaire"],
+      rows: [
+        ["Retrait", "Permis d'exploitation de phosphates « Hinda » (Kouilou)", "Cominco SA : aucun travaux réalisés malgré une mise en demeure du 21 juillet 2026"],
+        ["Cession totale", "Permis d'exploration de potasse « Manza » (Kouilou)", "D'Ominis Sarlu à une filiale de Qing Hai Salt Lake Mining"],
+        ["Cession totale", "Permis d'exploration de potasse « Mboubissi » (Kouilou)", "D'Ominis Sarlu à une filiale de Salt Lake Mining"],
+        ["Premier renouvellement", "Permis d'exploration « Vounda I » et « Vounda II » (polymétaux, Niari)", "Chakir Cuivre Congo SARL ; budget estimé à 23 millions de dollars"],
+        ["Deuxième renouvellement", "Permis d'exploration de potasse « Loango » (Kouilou)", "Origin'S Exploration Congo SA ; budget estimé à 6,08 millions de dollars"]
+      ]
+    } },
+    { h: "Hydrocarbures" },
+    { ul: [
+      "un projet de loi approuve l'avenant n° 7 au contrat de partage de production Kouilou (permis Mboundi). Il tient compte d'une prorogation de cinq ans à compter du 15 juillet 2022 et de la reprise des intérêts d'ENI Congo, Burren Energy et Zetah par Kouilou Exploration & Production ; il est transmis au Parlement ;",
+      "un décret proroge à titre exceptionnel la troisième période de validité du permis d'exploration « Marine III », attribué à la SNPC, après une découverte de gaz."
+    ] },
+    { note: "À retenir. Le retrait du permis Hinda rappelle que l'inexécution des programmes de travaux expose les titulaires à la déchéance après mise en demeure. L'arrivée d'une société d'État dotée d'un objet complet pourrait modifier l'accès aux nouveaux titres et la négociation des participations publiques." }
+  ],
+  fiche: [
+    ["Autorité", "Conseil des ministres de la République du Congo, 9 décembre 2026"],
+    ["Textes", "Décret autorisant la création de la SNMC ; sept décrets sur des titres miniers et pétroliers ; projet de loi approuvant l'avenant n° 7 au CPP Kouilou"],
+    ["Base légale", "Code minier du 18 avril 2026 (article 21) ; code des hydrocarbures"],
+    ["Statut", "Décrets adoptés ; projet de loi transmis au Parlement"],
+    ["Personnes concernées", "Sociétés minières et pétrolières, sous-traitants, investisseurs"],
+    ["Prochaine étape", "Publication des décrets au Journal officiel ; examen de l'avenant par le Parlement"]
+  ],
+  verif: "Compte rendu officiel du Conseil des ministres reproduit par allAfrica ; Africactu pour la création de la SNMC et le retrait du permis Hinda. Le compte rendu désigne les cessionnaires des permis Manza et Mboubissi sous deux dénominations proches.",
+  sources: [
+    { t: "allAfrica : compte rendu du Conseil des ministres du mercredi 9 décembre 2026", u: "https://fr.allafrica.com/stories/202612100387.html" },
+    { t: "Africactu : Congo, le décret créant la Société nationale des mines adopté", u: "https://www.africactu.com/economie/congo-societe-nationale-des-mines/" }
+  ]
+},
+
+/* ================================================================== GABON */
+{
+  id: "gabon-mounda-gaz", d: "mines", art: "flame",
+  pays: "Gabon", date: "7 décembre 2026",
+  kicker: "Hydrocarbures · Gabon",
+  title: "Gabon : un contrat de partage de production gazier pour alimenter les centrales électriques",
+  dek: "L'État a signé avec Frazoil Gabon, filiale d'OilServ, un contrat d'exploration et de partage de production sur le bloc Mounda. Objectif : couvrir jusqu'à la moitié des besoins en gaz de la SEEG.",
+  status: "Contrat signé",
+  body: [
+    "Le ministre du Pétrole et du Gaz, Clotaire Kondja, a signé au nom de l'État un contrat d'exploration et de partage de production (CEPP) avec Frazoil Gabon SA, filiale du groupe OilServ, portant sur le bloc gazier Mounda G4-274, anciennement DEF-3. Ce bloc était inactif en exploration depuis 2013 ; les découvertes historiques de Coniquet (1965) et d'Ozoumbélé (1989) attestent de son potentiel.",
+    { h: "Les termes connus du contrat" },
+    { table: {
+      head: ["Élément", "Contenu"],
+      rows: [
+        ["Engagement minimum", "15 millions de dollars"],
+        ["Programme", "Exploration et développement sur huit ans, en trois phases"],
+        ["Production visée", "80 millions de pieds cubes standard de gaz humide par jour, soit 75 millions après traitement"],
+        ["Évacuation", "Gazoduc d'environ 20 km vers les centres de consommation"],
+        ["Débouché", "Six centrales de la SEEG (795 MW cumulés) ; environ 50 % de ses besoins en gaz dans l'hypothèse haute à fin 2028"],
+        ["Première production", "Envisagée fin 2028, sous réserve des autorisations et de la décision finale d'investissement"]
+      ]
+    } },
+    "C'est le deuxième projet gazier destiné au marché intérieur, après celui conclu avec Perenco en 2024. Un second contrat est envisagé avec le même groupe sur le bloc D4-5 ; l'exportation ne serait envisagée qu'une fois les besoins nationaux satisfaits.",
+    { note: "À retenir. Le contrat illustre la priorité donnée au marché domestique du gaz pour la production d'électricité. La part de l'État et les conditions fiscales n'ont pas été rendues publiques." }
+  ],
+  fiche: [
+    ["Autorité", "Ministère du Pétrole et du Gaz du Gabon"],
+    ["Acte", "Contrat d'exploration et de partage de production (CEPP), bloc Mounda G4-274 (ex-DEF-3)"],
+    ["Parties", "République gabonaise ; Frazoil Gabon SA (groupe OilServ)"],
+    ["Statut", "Signé"],
+    ["Engagement", "15 millions de dollars au minimum sur huit ans"],
+    ["Prochaine étape", "Travaux d'exploration ; autorisations environnementales ; décision finale d'investissement"]
+  ],
+  verif: "Gabonreview, Gabonactu et Gabon Media Time concordent sur les parties, le bloc et l'engagement financier. La date de signature diffère : le 7 décembre selon Gabonreview et Gabonactu, le 8 décembre selon Gabon Media Time.",
+  sources: [
+    { t: "Gabonreview : relance du bloc gazier Mounda, contrat de 15 millions de dollars avec Frazoil", u: "https://www.gabonreview.com/relance-du-bloc-gazier-mounda-le-gabon-signe-un-contrat-de-15-millions-de-dollars-dinvestissement-avec-oilserv/" },
+    { t: "Gabonactu : le Gabon confie l'exploration du bloc Mounda à Frazoil", u: "https://gabonactu.com/blog/2026/12/09/gaz-naturel-le-gabon-confie-lexploration-du-bloc-mounda-a-frazoil/" },
+    { t: "Gabon Media Time : le Gabon signe un contrat avec Frazoil pour alimenter six centrales électriques", u: "https://gabonmediatime.com/gaz-naturel-le-gabon-signe-un-contrat-avec-frazoil-pour-alimenter-six-centrales-electriques/" }
+  ]
+},
+
+/* ================================================================== RAIL CAMEROUN-RCA */
+{
+  id: "cameroun-rca-corridor-ferroviaire", d: "infra", art: "rail",
+  pays: "Cameroun et Centrafrique", date: "2 décembre 2026",
+  kicker: "Infrastructures · Cameroun et Centrafrique",
+  title: "Corridor ferroviaire Centrafrique–Kribi : un contrat d'études attribué à une filiale de China Railway",
+  dek: "La ligne de 1 350 km doit évacuer le minerai de fer centrafricain vers le port de Kribi. Le contrat porte sur la faisabilité et la conception ; le montage juridique et financier reste largement inconnu.",
+  status: "Contrat d'études attribué",
+  body: [
+    "Trans Africa Railway Systems (TARS), filiale de la société minière A&S Resources, a attribué à China Railway Fifth Survey and Design Institute Group, filiale de China Railway Construction Corporation (CRCC), un contrat portant sur la poursuite des études de faisabilité, la définition du tracé et la conception technique d'une ligne ferroviaire lourde d'environ 1 350 km. L'information a été révélée le 30 novembre 2026 par l'International Railway Journal.",
+    "La ligne doit relier les gisements de fer de Bakala-Topa (centre-est de la Centrafrique) et de Bogoin (centre-ouest) au port en eau profonde de Kribi.",
+    { h: "Ce que l'on sait" },
+    { ul: [
+      "le promoteur a annoncé le 4 septembre 2026 un financement de 6 milliards de dollars, soit environ 3 386 milliards de FCFA, avec India Exim Bank comme financeur ;",
+      "la mise en œuvre est présentée comme un partenariat public-privé entre l'État centrafricain et des investisseurs britanniques ;",
+      "selon China Daily, les interventions de l'entreprise chinoise devraient débuter en décembre 2026."
+    ] },
+    { h: "Ce qui reste à préciser" },
+    { ul: [
+      "le montant du contrat, son périmètre exact et le calendrier des travaux de construction n'ont pas été rendus publics ;",
+      "la longueur du tronçon camerounais et le cadre contractuel avec l'État du Cameroun ne sont pas connus ;",
+      "le communiqué de septembre citait China Railway Sixth Group comme partenaire de construction : la répartition des rôles avec CRCC n'est pas expliquée ;",
+      "la capacité initiale annoncée diffère : 50 000 tonnes par jour selon l'International Railway Journal, contre 250 000 tonnes dans le communiqué de septembre ;",
+      "aucune étude d'impact environnemental et social n'a été publiée."
+    ] },
+    { h: "Le contexte à Kribi" },
+    "D'autres projets concurrents ou complémentaires visent le même port : le contrat ferroviaire Mbalam–Kribi (540 km, 4,78 milliards de dollars), signé le 24 février 2022 avec le consortium Bestway/AustSino, ne peut entrer en vigueur qu'après bouclage de son financement ; un protocole d'accord du 4 novembre 2025 prévoit un terminal minéralier de 330 hectares, toujours attendu.",
+    { note: "À retenir. À ce stade, il s'agit d'un contrat d'études et non de construction. Pour les acteurs du Cameroun, les points juridiques clés seront l'accord avec l'État camerounais sur le tronçon national, le régime d'accès au port de Kribi et l'articulation avec les projets ferroviaires déjà contractés." }
+  ],
+  fiche: [
+    ["Maître d'ouvrage", "Trans Africa Railway Systems (filiale d'A&S Resources)"],
+    ["Prestataire", "China Railway Fifth Survey and Design Institute Group (groupe CRCC)"],
+    ["Objet", "Études de faisabilité, tracé et conception technique d'une ligne lourde de 1 350 km"],
+    ["Statut", "Contrat d'études attribué (révélé le 30 novembre 2026)"],
+    ["Financement annoncé", "6 milliards de dollars (India Exim Bank), selon le promoteur"],
+    ["Prochaine étape", "Études ; accord avec l'État du Cameroun sur le tronçon national"]
+  ],
+  verif: "Investir au Cameroun, Capmad, Sikafinance et Camer.be concordent sur la nature d'études du contrat et sur les parties ; Cameroun24 et EcoMatin pour l'annonce de financement de septembre. Les écarts sur le partenaire de construction et la capacité initiale sont signalés.",
+  sources: [
+    { t: "Investir au Cameroun : China Railway Construction Corporation décroche le contrat du chemin de fer Cameroun-RCA", u: "https://www.investiraucameroun.com/travaux-publics/0212-24225-china-railway-construction-corporation-decroche-le-contrat-de-construction-du-chemin-de-fer-cameroun-rca-1350-km" },
+    { t: "Agence Ecofin : un projet ferroviaire de 1 350 km évoqué pour acheminer le fer centrafricain à Kribi", u: "https://www.agenceecofin.com/actualites-infrastructures/0212-143977-cameroun-un-projet-ferroviaire-de-1-350-km-evoque-pour-acheminer-le-fer-centrafricain-a-kribi" },
+    { t: "Capmad : China Railway retenu le 30 novembre pour les études d'une nouvelle ligne de 1 350 km", u: "https://www.capmad.com/article/camerouncentrafrique-china-railway-retenu-le-30-novembre-pour-les-etudes-dune-nouvelle-ligne-ferroviaire-de-1-350-km" },
+    { t: "Sikafinance : China Railway choisi pour réaliser les études techniques", u: "https://www.sikafinance.com/marches/cameroun-rca-le-chinois-china-railway-choisi-pour-realiser-les-etudes-techniques-dune-ligne-ferroviaire-de-1-350-km_66098" },
+    { t: "Camer.be : un chemin de fer de 1 350 km pour relier la RCA au port de Kribi", u: "https://camer.be/actualites/economie/cameroun-un-chemin-de-fer-de-1-350-km-pour-relier-la-rca-au-port-de-kribi" },
+    { t: "Cameroun24 : A&S Resources annonce 6 milliards de dollars pour son chemin de fer", u: "https://cameroun24.net/article/75997-rcakribi-as-resources-annonce-6-milliards-de-dollars-pour-son-chemin-de-fer-mais-tait-l-essentiel-sur-le-cameroun.html" }
+  ]
+},
+
+/* ================================================================== BCEAO PI-SPI */
+{
+  id: "bceao-pi-spi-mobile-money", d: "banque", art: "coins",
+  refs: [{ m: "instruction n° 008-05-2015 du 21 mai 2015", u: "https://app.beta.legomnia.com/document/69daaf8f9e5373089fda1eec", t: "BCEAO : instruction n° 008-05-2015 du 21 mai 2015 régissant les émetteurs de monnaie électronique dans l'UMOA" }],
+  pays: "UEMOA", date: "4 décembre 2026",
+  kicker: "Paiements · UEMOA",
+  title: "Mobile money : un mois après l'obligation de passer par PI-SPI, 250 000 transactions interopérables par jour",
+  dek: "Depuis le 2 novembre, les transferts de monnaie électronique entre opérateurs de l'UEMOA doivent transiter par la plateforme de la BCEAO. Le premier bilan officiel compte 175 participants et plus de 13 milliards de FCFA échangés chaque jour.",
+  status: "Avis et instruction en vigueur",
+  body: [
+    "Dans un communiqué du 4 décembre 2026, la BCEAO dresse le premier bilan de l'avis n° 19 relatif aux transactions de monnaie électronique entre personnes physiques, entré en vigueur le 2 novembre 2026. Cet avis rend obligatoire le passage par la Plateforme interopérable du système de paiement instantané (PI-SPI) pour les transactions de monnaie électronique interopérables au sein de l'Union.",
+    { h: "Le bilan au 2 décembre" },
+    { table: {
+      head: ["Indicateur", "Valeur"],
+      rows: [
+        ["Transactions interopérables", "Environ 250 000 par jour"],
+        ["Valeur quotidienne", "Plus de 13 milliards de FCFA"],
+        ["Participants", "175 (banques, établissements de monnaie électronique, établissements de paiement, institutions de microfinance)"],
+        ["Participants en juin 2026", "80"]
+      ]
+    } },
+    { h: "Les règles applicables depuis le 2 novembre" },
+    { ul: [
+      "avis n° 19 : les transactions de monnaie électronique interopérables au sein de l'UEMOA passent obligatoirement par PI-SPI ; les transferts entre pays de l'Union bénéficient des mêmes conditions que les transferts nationaux ; la gratuité couvre, selon la BCEAO, 75 % des transactions ;",
+      "instruction n° 020 du 8 octobre 2026, qui modifie les articles 31 et 34 de l'instruction n° 008-05-2015 du 21 mai 2015 sur les émetteurs de monnaie électronique : plafond des avoirs d'un client identifié porté de 2 à 4 millions de FCFA par établissement, rechargements cumulés plafonnés à 15 millions de FCFA par mois ;",
+      "placement des fonds de la clientèle : la part minimale à conserver en dépôts à vue auprès de banques ou d'institutions de microfinance passe de 75 % à 65 % de l'encours de monnaie électronique en circulation."
+    ] },
+    { h: "Ce que cela change pour les acteurs" },
+    { ul: [
+      "établissements de monnaie électronique et de paiement : l'interopérabilité devient un canal obligatoire, avec des conséquences sur la tarification et les accords bilatéraux ;",
+      "banques et microfinance : les institutions de microfinance supervisées par la Commission bancaire ont jusqu'au 30 juin 2027 pour ouvrir les services PI-SPI ;",
+      "trésoriers des émetteurs : la baisse du seuil de dépôts à vue ouvre une marge de placement en dépôts à terme et en titres publics autorisés."
+    ] },
+    { note: "À retenir. Les émetteurs qui ne sont pas encore connectés à PI-SPI ne peuvent plus traiter de transferts interopérables entre particuliers. Les conditions tarifaires détaillées figurent dans le communiqué de la BCEAO du 2 octobre 2026." }
+  ],
+  fiche: [
+    ["Autorité", "Banque centrale des États de l'Afrique de l'Ouest (BCEAO)"],
+    ["Textes", "Avis n° 19 relatif aux transactions de monnaie électronique entre personnes physiques via PI-SPI ; instruction n° 020 du 8 octobre 2026 modifiant l'instruction n° 008-05-2015 du 21 mai 2015"],
+    ["Statut", "En vigueur depuis le 2 novembre 2026"],
+    ["Champ", "Les huit États de l'UEMOA"],
+    ["Personnes concernées", "Banques, établissements de monnaie électronique et de paiement, institutions de microfinance, utilisateurs"],
+    ["Échéance", "30 juin 2027 pour la connexion des institutions de microfinance"]
+  ],
+  verif: "Communiqués officiels de la BCEAO du 4 décembre 2026 (bilan), du 2 octobre 2026 (règles de l'avis n° 19) et du 25 juin 2026 (échéances de connexion) ; Financial Afrik et Burkina24 pour le bilan ; Techafrika et Financial Afrik pour l'instruction n° 020.",
+  sources: [
+    { t: "BCEAO : communiqué du 4 décembre 2026 sur l'évolution de l'activité de PI-SPI", u: "https://www.bceao.int/fr/communique-presse/communique-du-4-decembre-2026-sur-levolution-de-lactivite-de-pi-spi-suite-lentree" },
+    { t: "BCEAO : transactions de monnaie électronique entre personnes physiques via PI-SPI (communiqué du 2 octobre 2026)", u: "https://www.bceao.int/fr/communique-presse/transactions-de-monnaie-electronique-entre-personnes-physiques-par-0" },
+    { t: "BCEAO : prolongation du délai de connexion à PI-SPI", u: "https://www.bceao.int/index.php/fr/communique-presse/prolongation-du-delai-de-connexion-a-pi-spi" },
+    { t: "Financial Afrik : PI-SPI, la BCEAO salue la nette progression des opérations interopérables", u: "https://www.financialafrik.com/2026/12/07/pi-spi-la-bceao-salue-la-nette-progression-des-operations-interoperables-a-environ-250-000-transactions-par-jour/" },
+    { t: "Burkina24 : PI-SPI enregistre 250 000 transactions après un mois d'activité", u: "https://burkina24.com/2026/12/05/uemoa-pi-spi-enregistre-250-000-transactions-pour-plus-de-13-milliards-fcfa-apres-un-mois-dactivite/" },
+    { t: "Techafrika : la BCEAO abaisse de 75 % à 65 % la part des fonds mobile money à garder à vue", u: "https://www.techafrika.net/UEMOA-la-BCEAO-abaisse-de-75-a-65-la-part-des-fonds-mobile-money-a-garder-a-vue_a2586.html" }
+  ]
+},
+
+/* ================================================================== AES JUSTICE */
+{
+  id: "aes-juridictions-confederales", d: "penal", art: "scales",
+  pays: "Burkina Faso, Mali, Niger", date: "9 décembre 2026",
+  kicker: "Coopération judiciaire · AES",
+  title: "AES : les ministres de la Justice remettent les avant-projets d'une architecture judiciaire confédérale",
+  dek: "Juridictions confédérales, entraide judiciaire, reconnaissance et exécution mutuelles des décisions : les textes préparés à Ouagadougou doivent être soumis aux chefs d'État de la Confédération.",
+  status: "Avant-projets de textes",
+  body: [
+    "Les ministres chargés de la Justice et des Droits humains du Burkina Faso, du Mali et du Niger se sont réunis à Ouagadougou les 7 et 8 décembre 2026, après des étapes à Bamako et à Niamey. Le 9 décembre, ils ont remis au Premier ministre burkinabè, Rimtalba Jean Emmanuel Ouédraogo, les avant-projets de textes issus de leurs travaux.",
+    { h: "Quatre chantiers" },
+    { ul: [
+      "les instances juridictionnelles confédérales ;",
+      "la coopération judiciaire ;",
+      "l'entraide judiciaire ;",
+      "la reconnaissance et l'exécution mutuelles des décisions de justice."
+    ] },
+    "À l'ouverture des travaux, le Premier ministre a insisté sur la libre circulation des décisions de justice : un contrat signé à Bamako doit pouvoir s'appliquer à Niamey comme à Ouagadougou. Selon Impact.sn, les discussions portent aussi sur une juridiction spécialisée contre le terrorisme, la criminalité organisée et le blanchiment, ainsi que sur la reconnaissance mutuelle des mandats d'arrêt.",
+    { h: "Le contexte" },
+    "Lors de leur première réunion, à Bamako en mai 2025, les ministres avaient annoncé une Cour pénale sahélienne chargée de juger les crimes les plus graves. Les trois États ont annoncé leur retrait du Statut de Rome en septembre 2025. Le prochain sommet des chefs d'État de la Confédération est prévu le 23 décembre 2026 à Ouagadougou.",
+    { h: "Ce que cela change pour les entreprises" },
+    { ul: [
+      "l'exécution d'un jugement obtenu dans un État de l'AES pourrait être facilitée dans les deux autres, sans nouvelle procédure ;",
+      "les clauses de règlement des litiges et de juridiction des contrats conclus dans les trois pays méritent d'être revues à mesure que les textes avancent ;",
+      "l'articulation avec la CCJA de l'OHADA, compétente en droit des affaires, reste à préciser."
+    ] },
+    { note: "À retenir. Les textes sont au stade d'avant-projets. Ils doivent être adoptés au niveau confédéral, puis mis en œuvre dans chaque État ; leur contenu exact n'est pas encore public." }
+  ],
+  fiche: [
+    ["Autorité", "Ministres de la Justice et des Droits humains de la Confédération des États du Sahel"],
+    ["Textes", "Avant-projets sur les instances juridictionnelles confédérales, la coopération et l'entraide judiciaires, la reconnaissance et l'exécution mutuelles des décisions"],
+    ["Statut", "Remis au Premier ministre du Burkina Faso le 9 décembre 2026"],
+    ["Personnes concernées", "Justiciables, entreprises et investisseurs des trois États, professions judiciaires"],
+    ["Prochaine étape", "Examen par les chefs d'État (sommet prévu le 23 décembre 2026)"]
+  ],
+  verif: "Burkina24 et Sidwaya (quotidien d'État) pour l'ouverture et la remise des textes ; Afrique-sur7 pour les quatre volets ; Impact.sn pour la juridiction spécialisée ; APA et Telquel pour la réunion de Bamako de 2025 ; allAfrica pour le retrait de la CPI ; Afrik.com pour la date du sommet.",
+  sources: [
+    { t: "Burkina24 : les ministres de la Justice réunis à Ouagadougou pour harmoniser leurs textes", u: "https://burkina24.com/2026/12/07/confederation-aes-les-ministres-de-la-justice-reunis-a-ouagadougou-pour-harmoniser-leurs-textes/" },
+    { t: "Sidwaya : des experts mobilisés pour bâtir une architecture judiciaire confédérale", u: "https://www.sidwaya.info/2026/12/08/confederation-des-etats-du-sahel-des-experts-mobilises-pour-batir-une-architecture-judiciaire-confederale/" },
+    { t: "Afrique-sur7 : AES, les avant-projets de justice confédérale remis au Premier ministre", u: "https://www.afrique-sur7.fr/alliance-etats-sahel-justice-confederale" },
+    { t: "Impact.sn : à Ouagadougou, les trois États posent les fondations d'un espace judiciaire commun", u: "https://www.impact.sn/Juridictions-confederales-de-l-AES-a-Ouagadougou-les-trois-Etats-posent-les-fondations-d-un-espace-judiciaire-commun_a60127.html" },
+    { t: "APA : AES, pour une justice confédérale souveraine", u: "https://fr.apanews.net/mali/aes-pour-une-justice-confederale-souveraine/" },
+    { t: "allAfrica : le Burkina Faso, le Mali et le Niger annoncent leur retrait de la CPI (septembre 2025)", u: "https://fr.allafrica.com/stories/202509230152.html" }
+  ]
+},
+
+/* ================================================================== MADAGASCAR */
+{
+  id: "madagascar-loi-cybercriminalite", d: "num", art: "shield",
+  pays: "Madagascar", date: "10 décembre 2026",
+  kicker: "Cybersécurité · Madagascar",
+  title: "Madagascar : les députés adoptent la refonte de la loi sur la cybercriminalité et créent une agence d'investigation numérique",
+  dek: "Le texte remplace la loi de 2014 et vise les escroqueries en ligne, le vol de données, les fraudes à la monnaie électronique et aux actifs numériques, ainsi que l'usage abusif de l'intelligence artificielle.",
+  status: "Adopté par l'Assemblée nationale",
+  body: [
+    "L'Assemblée nationale a adopté le 10 décembre 2026, à Tsimbazaza, le projet de loi n° 042/2026 du 7 juillet 2026 portant révision de la loi n° 2014-006 du 17 juillet 2014 relative à la lutte contre la cybercriminalité.",
+    { h: "Ce que prévoit le texte" },
+    { ul: [
+      "création de l'Agence de protection et d'investigation numérique (Apin), pilier du dispositif, chargée de renforcer les capacités d'enquête et la sécurisation de l'espace numérique ;",
+      "infractions visées : escroqueries en ligne, vol de données, attaques contre les systèmes informatiques, fraudes liées à la monnaie électronique et aux actifs numériques, usage abusif de l'intelligence artificielle ;",
+      "coopération accrue entre les services publics nationaux et les organismes internationaux ;",
+      "modernisation des outils de prévention, de détection, d'enquête et de sanction."
+    ] },
+    "Selon L'Express de Madagascar, le renforcement des pouvoirs d'investigation des autorités relance le débat sur la protection des libertés individuelles.",
+    { h: "Ce que cela change" },
+    { ul: [
+      "pour les opérateurs de télécommunications, de monnaie électronique et les plateformes : des sollicitations accrues de l'Apin, dont les pouvoirs exacts seront à lire dans le texte promulgué ;",
+      "pour les entreprises victimes : un interlocuteur spécialisé pour les plaintes et les enquêtes."
+    ] },
+    { note: "À retenir. Les peines, les obligations de conservation des données et les règles de preuve électronique ne sont pas encore publiées. Le texte doit encore être examiné par le Sénat puis promulgué." }
+  ],
+  fiche: [
+    ["Autorité", "Assemblée nationale de Madagascar"],
+    ["Texte", "Projet de loi n° 042/2026 du 7 juillet 2026 portant révision de la loi n° 2014-006 du 17 juillet 2014 relative à la lutte contre la cybercriminalité"],
+    ["Statut", "Adopté par l'Assemblée nationale"],
+    ["Innovation", "Création de l'Agence de protection et d'investigation numérique (Apin)"],
+    ["Personnes concernées", "Opérateurs télécoms, émetteurs de monnaie électronique, plateformes, entreprises et particuliers"],
+    ["Prochaine étape", "Sénat ; promulgation"]
+  ],
+  verif: "Les Nouvelles (Newsmada) pour le numéro du projet, la loi révisée et le contenu ; L'Express de Madagascar pour l'adoption et le débat sur les libertés.",
+  sources: [
+    { t: "Newsmada : lutte contre la cybercriminalité, la création de l'Apin prévue dans la nouvelle loi", u: "https://newsmada.com/2026/12/11/lutte-contre-la-cybercriminalite-la-creation-de-lapin-prevue-dans-la-nouvelle-loi/" },
+    { t: "L'Express de Madagascar : la loi sur la cybercriminalité validée", u: "https://www.lexpress.mg/2026/12/technologie-la-loi-sur-la.html" }
+  ]
+},
+
+/* ================================================================== DTS */
+{
+  id: "dorsale-transsaharienne-fibre", d: "num", art: "network",
+  pays: "Algérie et Sahel", date: "10 décembre 2026",
+  kicker: "Infrastructures numériques · Algérie et Sahel",
+  title: "Dorsale transsaharienne à fibre optique : l'Algérie propose d'ouvrir le projet au Bénin, au Sénégal, au Cameroun et au Burkina Faso",
+  dek: "Réuni à Alger le 10 décembre, le comité de liaison a fait le point sur les liaisons en service. Six nouveaux pays sont invités, dont quatre francophones.",
+  status: "Proposition en réunion ministérielle",
+  body: [
+    "L'Algérie a accueilli le 10 décembre 2026, à l'hôtel El Aurassi d'Alger, la deuxième session de la réunion ministérielle du Comité de liaison de la dorsale transsaharienne à fibre optique (DTS). Le ministre algérien de la Poste et des Télécommunications, Sid Ali Zerrouki, y a proposé d'élargir le projet.",
+    { h: "Membres actuels et pays invités" },
+    { table: {
+      head: ["Statut", "Pays"],
+      rows: [
+        ["Membres actuels", "Algérie, Mali, Mauritanie, Niger, Nigeria, Tchad"],
+        ["Pays invités au comité de liaison", "Bénin, Sénégal, Cameroun, Burkina Faso, Soudan, République centrafricaine"]
+      ]
+    } },
+    { h: "L'état d'avancement" },
+    { ul: [
+      "l'Algérie a achevé ses 2 632 km de fibre optique ;",
+      "la liaison Algérie–Niger est en service depuis le 6 octobre 2026, avec une capacité de 100 gigabits par seconde ;",
+      "le Niger et le Tchad ont prononcé la réception technique provisoire de leur liaison le 2 décembre 2026 ;",
+      "le ministre a appelé à accélérer la mise en exploitation des liaisons réalisées."
+    ] },
+    { h: "Les enjeux juridiques" },
+    "Les modalités d'intégration des nouveaux pays et leur participation concrète aux travaux restent à préciser. Les questions soulevées portent sur l'interopérabilité des réseaux, la coordination entre États et le financement de l'exploitation et de la maintenance des infrastructures. Pour les États sans accès à la mer, comme le Burkina Faso et la Centrafrique, la dorsale offrirait une voie d'accès supplémentaire aux réseaux internationaux.",
+    { note: "À retenir. Aucune adhésion n'est encore formalisée. Pour les opérateurs et fournisseurs de capacité, les accords d'accès et de transit transfrontaliers qui encadreront l'exploitation seront les textes à suivre." }
+  ],
+  fiche: [
+    ["Instance", "Comité de liaison de la dorsale transsaharienne à fibre optique (CLDT), réunion ministérielle"],
+    ["Acte", "Proposition d'élargissement à six pays"],
+    ["Date", "10 décembre 2026, Alger"],
+    ["Statut", "Proposition ; modalités d'adhésion à définir"],
+    ["Personnes concernées", "Opérateurs télécoms, fournisseurs de capacité, régulateurs"],
+    ["Prochaine étape", "Décision des pays invités ; mise en exploitation des liaisons achevées"]
+  ],
+  verif: "Algérie360, Algérie Eco, Maghreb Émergent, Managers (Tunisie) et l'Agence Ecofin (reprise par Osiris) concordent sur la date, le lieu et la liste des pays. Le nombre de kilomètres réalisés en Algérie provient de Maghreb Émergent.",
+  sources: [
+    { t: "Algérie360 : dorsale transsaharienne à fibre optique", u: "https://www.algerie360.com/dorsale-transsaharienne-fibre-optique-afrique/" },
+    { t: "Algérie Eco : six nouveaux pays invités à rejoindre le projet", u: "https://algerie-eco.com/2026/12/10/dorsale-transsaharienne-a-fibre-optique-six-nouveaux-pays-invites-a-rejoindre-le-projet/" },
+    { t: "Maghreb Émergent : de Dakar à Khartoum, l'Algérie veut étendre sa toile numérique", u: "https://maghrebemergent.news/fr/cable-transsaharien-algerie-extension-reseau-afrique" },
+    { t: "Managers : l'Algérie veut élargir sa dorsale numérique à six nouveaux pays", u: "https://managers.tn/2026/12/11/internet-en-afrique-lalgerie-veut-elargir-sa-dorsale-numerique-a-six-nouveaux-pays/" },
+    { t: "Osiris (Agence Ecofin) : vers l'extension de la dorsale transsaharienne à de nouveaux pays", u: "https://www.osiris.sn/fibre-optique-vers-l-extension-de-la-dorsale-transsaharienne-a-de-nouveaux-pays.html" }
+  ]
+},
+
+/* ================================================================== OHADA */
+{
+  id: "ohada-62e-conseil-des-ministres", d: "affaires", art: "columns",
+  refs: [{ m: "Acte uniforme relatif au droit des sociétés commerciales et du groupement d'intérêt économique", u: "https://app.beta.legomnia.com/document/69bfaf914e28024076413943", t: "OHADA : Acte uniforme relatif au droit des sociétés commerciales et du groupement d'intérêt économique (AUSCGIE)" }, { m: "AUSCGIE", u: "https://app.beta.legomnia.com/document/69bfaf914e28024076413943", t: "OHADA : Acte uniforme relatif au droit des sociétés commerciales et du groupement d'intérêt économique (AUSCGIE)" }],
+  pays: "Espace OHADA", date: "8 décembre 2026",
+  kicker: "Droit des affaires · OHADA",
+  title: "OHADA : le Conseil des ministres modifie le règlement de la Commission de normalisation comptable et corrige l'Acte uniforme sur les sociétés",
+  dek: "Réunie par visioconférence le 8 décembre, la 62e session a adopté un règlement sur la profession comptable, un erratum à l'article 397 de l'AUSCGIE et le budget 2027 des institutions.",
+  status: "Règlement et erratum adoptés",
+  body: [
+    "Les ministres de la Justice et des Finances des 17 États membres de l'OHADA ont tenu, le mardi 8 décembre 2026 par visioconférence, la 62e session du Conseil des ministres de l'Organisation. Elle avait été préparée par le Comité des experts, réuni à Lomé du 1er au 4 décembre.",
+    { h: "Activité normative" },
+    { ul: [
+      "adoption du règlement modifiant le règlement du 22 décembre 2022 portant création, organisation et fonctionnement de la Commission de normalisation pour la profession comptable, et approbation de son règlement intérieur modifié ;",
+      "approbation d'un erratum à l'article 397 de l'Acte uniforme relatif au droit des sociétés commerciales et du groupement d'intérêt économique (AUSCGIE)."
+    ] },
+    { h: "Gouvernance et finances" },
+    { ul: [
+      "examen des rapports de l'exercice 2025, de l'exécution budgétaire 2026 et du budget 2027 ;",
+      "mise en application du manuel des procédures administratives, financières et comptables de l'Organisation ;",
+      "élection d'un juge à la Cour commune de justice et d'arbitrage (CCJA) et recrutement d'un commissaire aux comptes pour les exercices 2026 à 2028 ;",
+      "les difficultés persistantes de mobilisation des contributions statutaires des États restent une préoccupation majeure."
+    ] },
+    { note: "À retenir. Pour les sociétés et leurs conseils, l'erratum à l'article 397 de l'AUSCGIE est à reporter dans les versions de travail de l'Acte uniforme dès sa publication au Journal officiel de l'OHADA. Le texte exact de la correction n'est pas encore diffusé." }
+  ],
+  fiche: [
+    ["Autorité", "Conseil des ministres de l'OHADA (62e session)"],
+    ["Actes", "Règlement modifiant le règlement du 22 décembre 2022 sur la Commission de normalisation pour la profession comptable ; erratum à l'article 397 de l'AUSCGIE"],
+    ["Date", "8 décembre 2026, par visioconférence"],
+    ["Statut", "Adoptés"],
+    ["Personnes concernées", "Experts-comptables, sociétés commerciales, juristes d'entreprise"],
+    ["Prochaine étape", "Publication au Journal officiel de l'OHADA"]
+  ],
+  verif: "Site officiel de l'OHADA pour la préparation et la date de la session ; Gabon Media Time (d'après le quotidien L'Union) pour les décisions ; Gabonreview pour la tenue de la session et la participation du ministre gabonais de la Justice.",
+  sources: [
+    { t: "OHADA : 62e session du Conseil des ministres, ouverture des travaux du Comité des experts à Lomé", u: "https://www.ohada.com/actualite/8520/62e-session-du-conseil-des-ministres-de-lohada-ouverture-des-travaux-du-comite-des-experts-a-lome-togo.html" },
+    { t: "Gabon Media Time : les 17 États membres adoptent de nouvelles dispositions relatives à la profession comptable", u: "https://gabonmediatime.com/ohada-les-17-etats-membres-adoptent-de-nouvelles-dispositions-relatives-a-la-profession-comptable/" },
+    { t: "Gabonreview : 62e Conseil des ministres OHADA, moderniser les textes, assainir la gouvernance", u: "https://www.gabonreview.com/62e-conseil-des-ministres-ohada-moderniser-les-textes-assainir-la-gouvernance-et-securiser-les-financements/" }
+  ]
+}
+/* ================================================================== DÉCISION COMMENTÉE */
+,{
+  id: "mali-cour-supreme-arret-212-2025", d: "juris", art: "scales",
+  refs: [{ m: "Arrêt n° 212 du 16 octobre 2025", u: "https://app.beta.legomnia.com/document/6ac36b07e68ae75da1efe1be", t: "Cour suprême du Mali, arrêt n° 212 du 16 octobre 2025 (texte intégral)" }, { m: "Livre de procédures fiscales", u: "https://app.beta.legomnia.com/document/6ae6a208f811f8602db4703f%3A005", t: "Mali : loi n° 06-068 du 29 décembre 2006 portant Livre de procédures fiscales" }, { m: "loi organique n° 2016-046 du 23 septembre 2016", u: "https://app.beta.legomnia.com/document/6ae69f9cf811f8602db1279a%3A000", t: "Mali : loi organique n° 2016-046 du 23 septembre 2016 sur la Cour suprême" }],
+  pays: "Mali", date: "16 octobre 2025",
+  kicker: "Décision commentée · Mali",
+  title: "Mali : pour la Cour suprême, la signification par huissier ne remplace pas le procès-verbal d'un agent des impôts",
+  dek: "Saisie par l'administration fiscale, la Cour suprême rejette son pourvoi : les règles de procédure fiscale sont d'interprétation stricte, et la constatation des manquements par procès-verbal revient aux seuls agents des impôts habilités.",
+  status: "Arrêt de rejet",
+  body: [
+    { h: "Les faits" },
+    "La Direction des grandes entreprises avait émis un titre de perception le 13 novembre 2018, puis un avis de mise en recouvrement le 27 février 2019 et un commandement de payer le 18 mars 2019 contre la Société Inter Africaine de Distribution (IAD). Selon la société, les sommes réclamées dépassaient sept milliards de FCFA. IAD soutenait n'avoir jamais reçu la notification de redressement et faisait valoir qu'elle avait demandé sa fermeture en 2010.",
+    "L'administration affirmait au contraire que la notification avait été signifiée : un huissier s'était présenté au siège déclaré, avait dressé un procès-verbal de refus de décharge le 10 octobre 2018, puis remis les lettres de notification et de confirmation à la mairie. Le tribunal administratif de Bamako (jugement n° 304 du 12 juillet 2024) puis la Cour administrative d'appel (arrêt n° 208 du 6 mars 2025) ont donné raison à la société.",
+    { h: "La solution" },
+    "La section administrative de la Cour suprême rejette le pourvoi de la Direction générale des impôts. Elle s'appuie sur l'article 644-A du Livre de procédures fiscales, qui réserve aux agents des impôts des catégories A et B la constatation des manquements par procès-verbal, et sur l'article 644-B, qui impose que ce procès-verbal mentionne le service et l'identité des agents verbalisateurs. Les règles fiscales étant d'interprétation stricte, c'est l'agent des impôts lui-même qui doit dresser ce procès-verbal : une signification par huissier, qui n'a d'ailleurs pas été reçue par la société, ne peut en tenir lieu.",
+    { h: "La portée" },
+    { ul: [
+      "la décision rappelle que la régularité des actes de la procédure de redressement conditionne la validité du recouvrement, quel que soit le montant en jeu ;",
+      "les formalités propres au droit fiscal ne se remplacent pas par les modes de signification du droit commun ;",
+      "pour les entreprises, elle souligne l'importance de tenir à jour leur adresse et leur situation auprès de l'administration, et de conserver la trace des actes reçus ou non reçus."
+    ] },
+    { note: "À retenir. L'arrêt est rendu sous l'empire du Livre de procédures fiscales malien ; sa solution repose sur ses articles 644-A et 644-B. Alors que le Sénégal et le Cameroun refondent leur fiscalité, la décision rappelle le poids des garanties de procédure dans le contentieux de l'impôt." }
+  ],
+  fiche: [
+    ["Juridiction", "Cour suprême du Mali, section administrative"],
+    ["Décision", "Arrêt n° 212 du 16 octobre 2025"],
+    ["Parties", "Direction générale des impôts (demanderesse au pourvoi) c/ Société Inter Africaine de Distribution (IAD)"],
+    ["Décision attaquée", "Arrêt n° 208 du 6 mars 2025 de la Cour administrative d'appel de Bamako"],
+    ["Matière", "Contentieux fiscal, procédure de redressement"],
+    ["Question", "Une signification par huissier peut-elle tenir lieu du procès-verbal prévu par l'article 644-A du Livre de procédures fiscales ?"],
+    ["Solution", "Non : le procès-verbal doit être dressé par un agent des impôts habilité ; pourvoi rejeté"],
+    ["Textes appliqués", "Articles 644-A et 644-B du Livre de procédures fiscales ; loi organique n° 2016-046 du 23 septembre 2016 sur la Cour suprême"]
+  ],
+  verif: "Analyse établie sur le texte intégral de l'arrêt, consulté dans la base LegOmnia. Les montants cités sont ceux avancés par la société dans son mémoire en défense.",
+  sources: [
+    { t: "LegOmnia : Cour suprême du Mali, arrêt n° 212 du 16 octobre 2025 (texte intégral)", u: "https://app.beta.legomnia.com/document/6ac36b07e68ae75da1efe1be" }
+  ]
+}
+];
+
+const STATS = [
+  { n: "9 732,2", u: " Md FCFA", l: "budget 2027 du Cameroun voté par le Parlement, en hausse de 10,4 %", id: "cameroun-loi-finances-2027" },
+  { n: "250 000", u: " par jour", l: "transactions de mobile money interopérables via PI-SPI dans l'UEMOA", id: "bceao-pi-spi-mobile-money" },
+  { n: "1 350", u: " km", l: "de voie ferrée envisagée entre le fer centrafricain et le port de Kribi", id: "cameroun-rca-corridor-ferroviaire" },
+  { n: "11", u: " textes", l: "fusionnés dans le nouveau Code général des impôts du Sénégal", id: "senegal-nouveau-cgi" }
+];
+
+const EDITO = "Cette semaine, les États réécrivent leurs règles du jeu. À Dakar, le gouvernement adopte un Code général des impôts entièrement refondu, qui vise l'économie numérique et la monnaie électronique. À Yaoundé et Kinshasa, les Parlements votent des budgets 2027 en hausse ; le Sénat congolais révise au passage le régime des zones économiques spéciales. À Brazzaville, l'État se dote d'une société nationale des mines et retire un permis inexploité, tandis que Libreville signe un contrat gazier pour ses centrales. La BCEAO dresse le premier bilan du passage obligé du mobile money par sa plateforme interopérable. À Ouagadougou, les ministres de la Justice de l'AES remettent les textes d'une architecture judiciaire commune. Côté infrastructures, un corridor ferroviaire vers Kribi entre en phase d'études et Alger propose d'étendre la dorsale transsaharienne à fibre optique. Enfin, l'OHADA ajuste son droit comptable et l'Acte uniforme sur les sociétés. Notre décision commentée, un arrêt de la Cour suprême du Mali, rappelle que ces nouvelles règles fiscales restent soumises à des garanties de procédure strictes. De notre côté, nous publions une analyse sur un chantier encore peu exploré : le droit des robots en Afrique, des drones médicaux aux humanoïdes. Elle ouvre notre série « Nouvelles frontières du droit » : quatre articles, un par technologie (robotique, New Space, intelligence artificielle, cybersécurité).";
+
+const ACTU = {
+  label: "L'actualité LegOmnia",
+  series: "Série « Nouvelles frontières du droit » · Volet 1/4 : robotique",
+  title: "L'Afrique écrit le droit de ses robots",
+  date: "11 décembre 2026",
+  dek: "Drones médicaux, robots chirurgicaux, humanoïdes : les machines arrivent en Afrique plus vite que les règles. Tour d'horizon des textes nationaux, de l'OHADA et de l'Union africaine, et des chantiers à ouvrir. Premier des quatre volets de notre série « Nouvelles frontières du droit » : robotique, puis New Space, intelligence artificielle et cybersécurité, chacun dans un article dédié.",
+  url: "https://www.legomnia.com/blog/articles/afrique-droit-robotique-drones-humanoides"
+};
+
+const SITE = "https://www.legomnia.com/";
+
+
+/* Illustrations originales (SVG), palette portée par les classes .f .fm .a .sf .sa */
+const ART = {
+  scales: () => `
+    <rect class="f" x="312" y="96" width="16" height="184" rx="2"/>
+    <rect class="f" x="244" y="280" width="152" height="14" rx="2"/>
+    <circle class="a" cx="320" cy="84" r="12"/>
+    <line class="sf" stroke-width="8" stroke-linecap="round" x1="170" y1="104" x2="470" y2="104"/>
+    <path class="sf" stroke-width="2.5" d="M170 104 L134 196 M170 104 L206 196 M470 104 L434 196 M470 104 L506 196"/>
+    <path class="a" d="M124 196 H216 Q170 244 124 196 Z"/>
+    <path class="f" d="M424 196 H516 Q470 244 424 196 Z"/>
+    ${[0,1,2].map(i => `<circle class="fm" cx="${250 + i*70}" cy="320" r="10"/>`).join("")}`,
+  columns: () => `
+    <path class="f" d="M110 150 L320 66 L530 150 Z"/>
+    <circle class="a" cx="320" cy="116" r="14"/>
+    <rect class="f" x="110" y="156" width="420" height="14" rx="2"/>
+    ${[0,1,2,3,4].map(i => `<rect class="f" x="${125 + i*90}" y="178" width="30" height="102" rx="3"/>`).join("")}
+    <rect class="f" x="100" y="280" width="440" height="14" rx="2"/>
+    <rect class="fm" x="84" y="294" width="472" height="12" rx="2"/>`,
+  budgets: () => `
+    <line class="sf" stroke-width="2" x1="60" y1="290" x2="580" y2="290"/>
+    ${[0,1,2,3,4,5].map(i => `<rect class="${i === 5 ? 'a' : 'fm'}" x="${100 + i*76}" y="${290 - (90 + [20,50,40,80,110,95][i])}" width="52" height="${90 + [20,50,40,80,110,95][i]}"/>`).join("")}
+    <path class="sf" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" d="M110 150 L200 120 L280 132 L360 96 L440 66 L520 80"/>`,
+  ledger: () => `
+    <rect class="f" x="190" y="50" width="260" height="260" rx="6"/>
+    ${[0,1,2,3,4,5,6].map(i => `<rect class="${i % 3 === 2 ? 'a' : 'fm'}" x="214" y="${78 + i*30}" width="${[180,150,212,120,190,160,100][i]}" height="12" rx="3" style="${i % 3 === 2 ? '' : 'fill:var(--ab);opacity:.35'}"/>`).join("")}
+    <circle class="a" cx="450" cy="300" r="40"/>
+    <path class="sf" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" d="M432 300 L446 314 L470 288" style="stroke:var(--ab)"/>`,
+  mine: () => `
+    <path class="fm" d="M0 300 L150 140 L250 230 L360 110 L520 280 L640 200 V360 H0 Z"/>
+    <path class="f" d="M0 330 L120 250 L240 310 L380 220 L520 300 L640 260 V360 H0 Z"/>
+    <path class="sa" stroke-width="10" stroke-linecap="round" d="M250 130 L370 250"/>
+    <path class="a" d="M216 150 Q262 92 316 110 Q270 120 236 168 Z"/>
+    ${[0,1,2].map(i => `<path class="a" d="M${430 + i*44} ${110 - (i%2)*16} l14 -22 l14 22 l-14 22 Z"/>`).join("")}`,
+  shield: () => {
+    const dots = Array.from({length: 24}, (_, i) => {
+      const a = (i * 15 - 90) * Math.PI / 180;
+      return `<circle class="${i % 6 === 0 ? 'f' : 'a'}" cx="${(320 + 128 * Math.cos(a)).toFixed(1)}" cy="${(180 + 128 * Math.sin(a)).toFixed(1)}" r="${i % 6 === 0 ? 8 : 6}"/>`;
+    }).join("");
+    return `<circle class="sf" stroke-width="1.5" stroke-dasharray="3 7" cx="320" cy="180" r="128"/>${dots}
+    <path class="f" d="M320 104 L384 128 V190 Q384 240 320 270 Q256 240 256 190 V128 Z"/>
+    <circle class="a" cx="320" cy="180" r="15"/><rect class="a" x="315" y="190" width="10" height="32" rx="3"/>`;
+  },
+  map: () => `
+    <path class="fm" d="M100 80 L260 60 L380 90 L540 70 L540 290 L380 310 L260 280 L100 300 Z"/>
+    <path class="sf" stroke-width="2" d="M260 60 V280 M380 90 V310"/>
+    ${[0,1,2,3].map(i => `<line class="sf" stroke-width="1.5" stroke-dasharray="4 6" x1="100" y1="${120 + i*45}" x2="540" y2="${110 + i*45}"/>`).join("")}
+    <rect class="a" x="290" y="130" width="60" height="44" rx="3"/>
+    <rect class="f" x="302" y="112" width="14" height="20"/><rect class="f" x="324" y="104" width="14" height="28"/>`,
+  coins: () => `
+    <line class="sf" stroke-width="2" x1="90" y1="290" x2="550" y2="290"/>
+    ${[0,1,2,3,4].map(i => `<rect class="fm" x="150" y="${266 - i*24}" width="110" height="20" rx="10"/>`).join("")}
+    ${[0,1,2,3,4,5,6,7].map(i => `<rect class="${i===7?'a':'f'}" x="300" y="${266 - i*24}" width="110" height="20" rx="10"/>`).join("")}
+    ${[0,1,2].map(i => `<rect class="fm" x="450" y="${266 - i*24}" width="110" height="20" rx="10"/>`).join("")}
+    <path class="sa" stroke-width="4" stroke-linecap="round" d="M190 90 Q320 40 470 110 M456 92 L472 112 L448 120"/>`,
+  flame: () => `
+    <path class="fm" d="M0 300 Q160 270 320 300 T640 300 V360 H0 Z"/>
+    <rect class="f" x="120" y="250" width="400" height="12" rx="6"/>
+    ${[0,1,2,3,4,5].map(i => `<rect class="f" x="${140 + i*66}" y="214" width="10" height="40" rx="3"/>`).join("")}
+    <path class="a" d="M320 70 C360 120 380 150 360 200 C350 225 290 225 280 200 C266 165 300 140 300 110 C312 128 318 140 320 160 C330 130 330 100 320 70 Z"/>
+    <path class="f" d="M320 150 C334 170 338 186 330 200 C324 210 314 210 308 200 C302 188 310 176 320 150 Z"/>`,
+  rail: () => `
+    <path class="fm" d="M0 230 Q200 190 400 215 T640 200 V360 H0 Z"/>
+    <line class="sf" stroke-width="5" x1="20" y1="300" x2="620" y2="300"/>
+    <line class="sf" stroke-width="5" x1="20" y1="326" x2="620" y2="326"/>
+    ${[0,1,2,3,4,5,6,7,8,9,10,11,12].map(i => `<rect class="fm" x="${30 + i*46}" y="294" width="14" height="40" rx="2"/>`).join("")}
+    ${[0,1,2].map(i => `<g><rect class="${i===0?'a':'f'}" x="${120 + i*150}" y="${i===0?208:224}" width="${i===0?130:136}" height="${i===0?78:62}" rx="6"/>${i===0?'<rect x="140" y="222" width="44" height="26" rx="3" style="fill:var(--ab)"/>':''}<circle class="f" cx="${150 + i*150}" cy="296" r="11" style="stroke:var(--ab);stroke-width:3"/><circle class="f" cx="${220 + i*150}" cy="296" r="11" style="stroke:var(--ab);stroke-width:3"/></g>`).join("")}
+    <circle class="a" cx="560" cy="80" r="28"/>`,
+  network: () => {
+    const pts = [[120,250],[220,120],[330,210],[430,90],[520,230],[300,320],[470,320]];
+    const links = [[0,1],[1,2],[2,3],[3,4],[2,5],[4,6],[5,6],[1,3]];
+    return links.map(([a,b]) => `<line class="sf" stroke-width="3" x1="${pts[a][0]}" y1="${pts[a][1]}" x2="${pts[b][0]}" y2="${pts[b][1]}"/>`).join("") +
+      pts.map(([x,y],i) => `<circle class="${i===2||i===4?'a':'f'}" cx="${x}" cy="${y}" r="${i===2?20:13}"/>`).join("");
+  }
+};
+function artSvg(kind, label) { return `<svg viewBox="0 0 640 360" role="img" aria-label="${label}" preserveAspectRatio="xMidYMid slice">${(ART[kind] || ART.ledger)()}</svg>`; }
+
+const $app = document.getElementById("app");
+const byId = Object.fromEntries(ARTS.map(a => [a.id, a]));
+function nb(s) {
+  return String(s)
+    .replace(/(\d) (\d{3})(?!\d)/g, "$1 $2")
+    .replace(/ ([%:;?!»])/g, " $1")
+    .replace(/« /g, "« ")
+    .replace(/(\d) (FCFA|milliards?|millions?|dollars|euros|Md|M|km|ans?|tonnes|mois|heures|jours?|voix|articles?|textes|sujets|livres|participants|hectares)(?![\w])/g, "$1 $2");
+}
+const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const tx = s => nb(esc(s));
+const minutes = a => Math.max(1, Math.ceil(JSON.stringify(a.body).split(/\s+/).length / 200));
+const artBlock = a => `<div class="art" data-d="${a.d}">${artSvg(a.art, esc(a.title))}</div>`;
+
+function card(a) {
+  return `<article class="card">
+    <a class="art-link" href="#${a.id}" data-go="${a.id}" tabindex="-1" aria-hidden="true">${artBlock(a)}</a>
+    <div class="kick">${tx(a.kicker)}</div>
+    <h3><a href="#${a.id}" data-go="${a.id}">${tx(a.title)}</a></h3>
+    <p>${tx(a.dek)}</p>
+    <div class="meta"><span class="tag">${tx(a.status)}</span><span>${minutes(a)} min</span><a class="read" href="#${a.id}" data-go="${a.id}">Lire →</a></div>
+  </article>`;
+}
+
+function home() {
+  const une = ARTS.find(a => a.une);
+  const secs = Object.entries(DOMAINS).map(([k, d]) => {
+    const list = ARTS.filter(a => a.d === k && !a.une);
+    if (!list.length) return "";
+    return `<section class="sec" id="sec-${k}">
+      <div class="sec-h"><h2>${tx(d.label)}</h2><span>${list.length} article${list.length > 1 ? "s" : ""}</span></div>
+      <div class="grid">${list.map(card).join("")}</div>
+    </section>`;
+  }).join("");
+  const chips = Object.entries(DOMAINS).filter(([k]) => ARTS.some(a => a.d === k && !a.une)).map(([k, d]) => `<button type="button" data-scroll="sec-${k}">${tx(d.short)}</button>`).join("");
+  const actu = typeof ACTU !== "undefined" && ACTU ? `<section class="actu" aria-label="${esc(ACTU.label)}">
+      <div class="label">${tx(ACTU.label)} · ${tx(ACTU.date)}</div>
+      ${ACTU.series ? `<div class="series">${tx(ACTU.series)}</div>` : ""}
+      <h3><a href="${ACTU.url}" target="_blank" rel="noopener noreferrer">${tx(ACTU.title)}</a></h3>
+      <p>${tx(ACTU.dek)}</p>
+      <div><a class="read" href="${ACTU.url}" target="_blank" rel="noopener noreferrer">Lire sur legomnia.com →</a></div>
+    </section>` : "";
+  return `
+  <div class="wrap">
+    <header class="mast">
+      <h1 class="hero"><img src="banner.jpg" width="1800" height="930" alt="La Revue de Presse Juridique d'Afrique Francophone, hebdomadaire par LegOmnia"></h1>
+      <div class="date">Numéro ${NUMERO} · ${SEMAINE} · ${ARTS.length} sujets</div>
+      <div class="dbl"></div>
+    </header>
+    <nav class="chips" aria-label="Rubriques">${chips}</nav>
+    <div class="stats">${STATS.map(s => `<button type="button" class="stat" data-go="${s.id}"><b>${tx(s.n)}<small>${tx(s.u)}</small></b><span>${tx(s.l)}</span></button>`).join("")}</div>
+    <section class="edito"><div class="label">Éditorial</div><p>${tx(EDITO)}</p></section>
+    <section class="une" aria-label="À la une">
+      <div>
+        <div class="label">À la une · ${tx(une.pays)}</div>
+        <h2><a href="#${une.id}" data-go="${une.id}">${tx(une.title)}</a></h2>
+        <p class="dek">${tx(une.dek)}</p>
+        <div class="meta"><span class="tag">${tx(une.status)}</span><span>${minutes(une)} min de lecture</span><a class="read" href="#${une.id}" data-go="${une.id}">Lire l'article →</a></div>
+      </div>
+      <a class="art-link" href="#${une.id}" data-go="${une.id}" tabindex="-1" aria-hidden="true">${artBlock(une)}</a>
+    </section>
+    ${actu}
+    ${secs}
+    <p class="cta-site"><a class="btn btn-2" href="${SITE}" target="_blank" rel="noopener noreferrer">Découvrir LegOmnia</a></p>
+    <footer class="foot">
+      <b>LegOmnia</b> · Infrastructure juridique de l'Afrique francophone. Cette newsletter informe et ne constitue pas un conseil juridique. Les faits sont tirés des sources citées en fin de chaque article, consultées le ${MOIS}. Les illustrations sont originales.
+      <p class="ia">Préparée avec l'appui d'outils d'IA, relue et validée par l'équipe LegOmnia</p>
+    </footer>
+  </div>`;
+}
+
+/* Relie les références à leur texte complet sur LegOmnia (a.refs : [{m: libellé, u: url, t: titre}]) */
+function lk(s, refs) {
+  s = String(s);
+  if (!refs || !refs.length) return tx(s);
+  let out = "", rest = s;
+  for (;;) {
+    let best = null;
+    const low = rest.toLowerCase();
+    refs.forEach(r => { const i = low.indexOf(r.m.toLowerCase()); if (i >= 0 && (!best || i < best.i)) best = { i, r }; });
+    if (!best) { out += tx(rest); break; }
+    const L = best.r.m.length;
+    out += tx(rest.slice(0, best.i)) + `<a class="ref" href="${best.r.u}" target="_blank" rel="noopener noreferrer" title="${esc(best.r.t)} · texte complet sur LegOmnia">${tx(rest.slice(best.i, best.i + L))}</a>`;
+    rest = rest.slice(best.i + L);
+  }
+  return out;
+}
+
+function body(items, refs) {
+  const t = s => lk(s, refs);
+  return items.map(b => {
+    if (typeof b === "string") return `<p>${t(b)}</p>`;
+    if (b.h) return `<h2>${tx(b.h)}</h2>`;
+    if (b.ul) return `<ul>${b.ul.map(li => `<li>${t(li)}</li>`).join("")}</ul>`;
+    if (b.note) { const i = b.note.indexOf("."); return `<div class="note"><b>${tx(b.note.slice(0, i + 1))}</b>${t(b.note.slice(i + 1))}</div>`; }
+    if (b.table) return `<div class="tablewrap"><table><thead><tr>${b.table.head.map(h => `<th>${tx(h)}</th>`).join("")}</tr></thead><tbody>${b.table.rows.map(r => `<tr>${r.map(c => `<td>${t(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+    return "";
+  }).join("");
+}
+
+function reader(a) {
+  const i = ARTS.indexOf(a);
+  const prev = ARTS[(i + ARTS.length - 1) % ARTS.length];
+  const next = ARTS[(i + 1) % ARTS.length];
+  return `
+  <div class="wrap">
+    <article class="reader">
+      <button type="button" class="back" data-go="">← Retour à la newsletter</button>
+      <div class="label kick">${tx(a.kicker)}</div>
+      <h1>${tx(a.title)}</h1>
+      <p class="dek">${tx(a.dek)}</p>
+      <div class="byline meta"><span>Rédaction LegOmnia · veille juridique</span><span>${tx(a.date)}</span><span>${minutes(a)} min de lecture</span><span class="tag">${tx(DOMAINS[a.d].short)}</span></div>
+      ${artBlock(a)}
+      <div class="prose">${body(a.body, a.refs)}</div>
+      <section class="fiche" aria-label="Fiche juridique">
+        <div class="fiche-h"><strong>Fiche juridique</strong><span>${tx(a.status)}</span></div>
+        <dl>${a.fiche.map(([k, v]) => `<div class="row"><dt>${tx(k)}</dt><dd>${lk(v, a.refs)}</dd></div>`).join("")}</dl>
+        <div class="verif"><b>Vérification.</b> ${tx(a.verif)}</div>
+      </section>
+      ${(() => { const seen = new Set(a.sources.map(s => s.u)); const L = (a.refs || []).filter(r => !seen.has(r.u) && (seen.add(r.u), true)); return L.length ? `<section class="src"><h2>Textes cités, sur LegOmnia</h2><ul>${L.map(r => `<li><a href="${r.u}" target="_blank" rel="noopener noreferrer">${tx(r.t)}</a></li>`).join("")}</ul></section>` : ""; })()}
+      <section class="src"><h2>Sources</h2><ul>${a.sources.map(s => `<li><a href="${s.u}" target="_blank" rel="noopener noreferrer">${tx(s.t)}</a></li>`).join("")}</ul></section>
+      <nav class="pn" aria-label="Autres articles">
+        <a href="#${prev.id}" data-go="${prev.id}"><small>← Précédent</small><span>${tx(prev.title)}</span></a>
+        <a class="next" href="#${next.id}" data-go="${next.id}"><small>Suivant →</small><span>${tx(next.title)}</span></a>
+      </nav>
+    </article>
+  </div>`;
+}
+
+let current;
+function show(id) {
+  const a = id && byId[id];
+  if (current === (a ? a.id : "") && $app.firstChild) return;
+  current = a ? a.id : "";
+  $app.innerHTML = a ? reader(a) : home();
+  document.title = a ? a.title + " · LegOmnia" : "La Revue de Presse Juridique d'Afrique Francophone · numéro " + NUMERO;
+  window.scrollTo(0, 0);
+}
+function go(id) {
+  show(id || "");
+  try { if (location.hash.slice(1) !== (id || "")) location.hash = id || ""; } catch (e) { /* navigation interne seule */ }
+}
+document.addEventListener("click", e => {
+  const g = e.target.closest("[data-go]");
+  if (g) { e.preventDefault(); go(g.getAttribute("data-go")); return; }
+  const s = e.target.closest("[data-scroll]");
+  if (s) { const el = document.getElementById(s.getAttribute("data-scroll")); if (el) el.scrollIntoView({ behavior: "smooth", block: "start" }); }
+});
+window.addEventListener("hashchange", () => show(location.hash.slice(1)));
+show(location.hash.slice(1));
+</script>
+</body>
+</html>
