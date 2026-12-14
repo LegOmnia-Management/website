@@ -101,6 +101,9 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--violet); outlin
 .actu h3 a:hover { text-decoration: underline; text-underline-offset: 4px; }
 .actu p { margin: 0; font-size: 17px; }
 .actu .series { font: italic 15px var(--f-display); color: var(--muted); margin-top: -2px; }
+.actu--img { grid-template-columns: minmax(0, 1fr) minmax(160px, 240px); align-items: center; gap: 24px; }
+.actu__img { width: 100%; height: auto; display: block; }
+@media (max-width: 600px) { .actu--img { grid-template-columns: minmax(0, 1fr); } }
 
 .cta-site { margin: 18px 0 0; }
 .btn { display: inline-block; background: var(--link); color: var(--paper); font: 700 13px var(--f-ui); padding: 10px 16px; text-decoration: none; }
@@ -768,7 +771,8 @@ const ACTU = {
   title: "L'Afrique écrit le droit de ses robots",
   date: "11 décembre 2026",
   dek: "Drones médicaux, robots chirurgicaux, humanoïdes : les machines arrivent en Afrique plus vite que les règles. Tour d'horizon des textes nationaux, de l'OHADA et de l'Union africaine, et des chantiers à ouvrir. Premier des quatre volets de notre série « Nouvelles frontières du droit » : robotique, puis New Space, intelligence artificielle et cybersécurité, chacun dans un article dédié.",
-  url: "https://www.legomnia.com/blog/articles/afrique-droit-robotique-drones-humanoides"
+  url: "https://www.legomnia.com/blog/articles/afrique-droit-robotique-drones-humanoides",
+  image: "actu-robotique.webp"
 };
 
 const SITE = "https://www.legomnia.com/";
@@ -885,12 +889,15 @@ function home() {
     </section>`;
   }).join("");
   const chips = Object.entries(DOMAINS).filter(([k]) => ARTS.some(a => a.d === k && !a.une)).map(([k, d]) => `<button type="button" data-scroll="sec-${k}">${tx(d.short)}</button>`).join("");
-  const actu = typeof ACTU !== "undefined" && ACTU ? `<section class="actu" aria-label="${esc(ACTU.label)}">
+  const actu = typeof ACTU !== "undefined" && ACTU ? `<section class="actu${ACTU.image ? " actu--img" : ""}" aria-label="${esc(ACTU.label)}">
+      <div class="actu__text">
       <div class="label">${tx(ACTU.label)} · ${tx(ACTU.date)}</div>
       ${ACTU.series ? `<div class="series">${tx(ACTU.series)}</div>` : ""}
       <h3><a href="${ACTU.url}" target="_blank" rel="noopener noreferrer">${tx(ACTU.title)}</a></h3>
       <p>${tx(ACTU.dek)}</p>
       <div><a class="read" href="${ACTU.url}" target="_blank" rel="noopener noreferrer">Lire sur legomnia.com →</a></div>
+      </div>
+      ${ACTU.image ? `<a href="${ACTU.url}" target="_blank" rel="noopener noreferrer"><img class="actu__img" src="${ACTU.image}" width="1254" height="1254" loading="lazy" alt="Illustration : l'Afrique écrit le droit de ses robots"></a>` : ""}
     </section>` : "";
   return `
   <div class="wrap">
