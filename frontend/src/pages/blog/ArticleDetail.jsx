@@ -123,8 +123,10 @@ const ArticleDetail = () => {
                                     ))
                                 }
                             </p>
+                            {article.series && <p className="detail__header--series">{article.series}</p>}
                             <h1>{article.title}</h1>
                             <p className="detail__header--resume">{article.recap}</p>
+                            {article.seriesIntro && <p className="detail__header--seriesIntro">{article.seriesIntro}</p>}
                             <p className="detail__header--footer">
                                 <span className="card__footer--author">{article.author}</span>
                                 <span className="card__footer--date">{article.date}</span>

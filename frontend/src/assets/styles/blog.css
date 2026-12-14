@@ -472,3 +472,18 @@
     margin-top: .5rem;
     opacity: .8;
 }
+
+.detail__header--series {
+    color: var(--violet);
+    font-size: 1.4rem;
+    font-weight: 600;
+    letter-spacing: .02em;
+    margin-bottom: .5rem;
+}
+
+.detail__header--seriesIntro {
+    color: var(--text2);
+    font-size: 1.5rem;
+    font-style: italic;
+    margin-top: 1rem;
+}
