@@ -15,6 +15,20 @@ const SUBSCRIBE_URL = "https://4e427ef9.sibforms.com/serve/MUIFAPDN2gwe8jwDZl0aG
 // Éditions de la newsletter : la page de chaque édition est une page statique (public/newsletter/...)
 const EDITIONS = [
     {
+        id: 'numero-7',
+        number: '7',
+        href: '/newsletter/numero-7/',
+        date: { fr: 'Semaine du 6 au 13 décembre 2026', en: 'Week of 6 to 13 December 2026' },
+        title: {
+            fr: "La Revue de Presse Juridique d'Afrique Francophone",
+            en: "The Legal Press Review of French-speaking Africa",
+        },
+        intro: {
+            fr: "Code général des impôts du Sénégal, budgets 2027 du Cameroun et de la RDC, permis minier au Congo, corridor ferroviaire et OHADA : douze sujets de la semaine, sourcés.",
+            en: "Senegal's new tax code, 2027 budgets in Cameroon and DR Congo, a mining permit in Congo, a rail corridor and OHADA: twelve stories of the week, sourced.",
+        },
+    },
+    {
         id: 'numero-6',
         number: '6',
         href: '/newsletter/numero-6/',
