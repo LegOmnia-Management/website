@@ -30,6 +30,8 @@ export const ROUTES = {
     ressources:      { fr: '/blog/ressources',                               en: '/en/blog/resources' },
     webinaires:      { fr: '/blog/webinaires',                               en: '/en/blog/webinars' },
     newsletter:      { fr: '/blog/newsletter',                              en: '/en/blog/newsletter' },
+    presse:          { fr: '/blog/actualite-presse',                         en: '/en/blog/news-press' },
+    partenaires:     { fr: '/blog/partenaires',                              en: '/en/blog/partners' },
 };
 
 // Routes à paramètre : préfixe FR -> préfixe EN (le reste du chemin est conservé)
