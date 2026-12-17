@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 
 import HeroBg from '../components/HeroBg';
+import SEOHead from '../components/SEOHead';
 import useLang from '../i18n/useLang';
 
 const Cookies = () => {
@@ -8,6 +9,13 @@ const Cookies = () => {
 
     return (
         <main className="main">
+            {/* noindex tant que la page n'a pas de contenu (absente du sitemap) */}
+            <SEOHead
+                title={tr("Politique cookies", "Cookie policy")}
+                description={tr("Politique cookies de LegOmnia : page bientôt disponible.", "LegOmnia cookie policy: page coming soon.")}
+                canonical="/cookies"
+                noIndex={true}
+            />
 
             {/* Hero */}
             <section className="hero" 

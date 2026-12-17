@@ -35,6 +35,20 @@ const PORT = 4173;
 const BASE_URL = `http://localhost:${PORT}`;
 const PRISTINE_INDEX = fs.readFileSync(path.join(DIST_DIR, 'index.html'), 'utf-8');
 
+// ArticlesList.jsx contient du JSX, non importable côté Node : on y lit les
+// slugs en texte, pour qu'un nouvel article soit prérendu sans rien ajouter ici.
+const ARTICLE_SLUGS = [...new Set(
+    [...fs.readFileSync(path.join(__dirname, 'src/pages/blog/ArticlesList.jsx'), 'utf-8')
+        .matchAll(/^\s*slug:\s*['"]([^'"]+)['"]/gm)].map((m) => m[1])
+)];
+if (ARTICLE_SLUGS.length === 0) {
+    throw new Error('Aucun slug trouvé dans ArticlesList.jsx');
+}
+
+// Chemin volontairement inconnu : React y affiche NotFound.jsx.
+// Le résultat devient dist/404.html, servi par nginx avec un vrai statut 404.
+const NOT_FOUND_ROUTE = '/__404';
+
 // Routes statiques connues à l'avance (y compris le blog, pour l'instant
 // composé uniquement de pages statiques — pas besoin de fetch API tant
 // que ce n'est pas dynamique)
@@ -56,16 +70,12 @@ const STATIC_ROUTES = [
     '/blog/newsletter',                                    // blog/Newsletter.jsx
     '/cgu',                                                // Cgu.jsx
     '/confidentialite',                                    // Confidentialite.jsx
-    // MentionsLegales.jsx volontairement exclue (noIndex={true})
+    // Pages en noindex : prérendues quand même, sinon nginx répondrait 404
+    '/cookies',                                            // Cookies.jsx
+    '/mentions-legales',                                   // MentionsLegales.jsx
 
-    // Pages détail articles (à ajouter manuellement à chaque nouvel article
-    // tant que ArticlesList.jsx contient du JSX non importable côté Node)
-    '/blog/articles/afrique-droit-robotique-drones-humanoides',
-    '/blog/articles/ohada-33-ans-histoire-defis-droit-des-affaires',
-    '/blog/articles/intellectual-property-and-data-protection',
-    '/blog/articles/quand-l-intelligence-artificielle-met-le-droit-au-service-du-developpement-durable-en-afrique-francophone',
-    '/blog/articles/gestion-electronique-des-documents',
-    '/blog/articles/the-ai-platform-revolutionizing-access-to-lawlin-francophone-africa',
+    // Pages détail articles (slugs lus dans ArticlesList.jsx)
+    ...ARTICLE_SLUGS.map((slug) => `/blog/articles/${slug}`),
 
     // Pages pays (CountryPage.jsx), générées depuis src/data/countryPages.js
     ...Object.values(COUNTRY_PAGES).map(({ fr }) => `${JURISDICTION_BASE.fr}${fr}`),
@@ -123,13 +133,33 @@ async function main() {
 
     console.log(`🔧 Prerendering de ${routes.length} route(s)...`);
 
-    for (const route of routes) {
+    // Une route non prérendue répondrait 404 en production : on réessaie une
+    // fois, puis on fait échouer le build plutôt que de déployer une page absente.
+    const failed = [];
+    for (const route of [...routes, NOT_FOUND_ROUTE]) {
         try {
             await prerenderRoute(browser, route);
         } catch (err) {
-            console.error(`❌ Échec sur ${route} :`, err.message);
+            console.warn(`⚠️ Nouvel essai sur ${route} :`, err.message);
+            try {
+                await prerenderRoute(browser, route);
+            } catch (retryErr) {
+                console.error(`❌ Échec sur ${route} :`, retryErr.message);
+                failed.push(route);
+            }
         }
     }
+
+    if (failed.length > 0) {
+        console.error(`❌ ${failed.length} route(s) non prérendue(s) : ${failed.join(', ')}`);
+        process.exit(1);
+    }
+
+    fs.renameSync(
+        path.join(DIST_DIR, NOT_FOUND_ROUTE, 'index.html'),
+        path.join(DIST_DIR, '404.html')
+    );
+    fs.rmSync(path.join(DIST_DIR, NOT_FOUND_ROUTE), { recursive: true, force: true });
 
     fs.copyFileSync(
         path.join(DIST_DIR, '__home_tmp', 'index.html'),
@@ -147,4 +177,7 @@ async function main() {
     console.log('🎉 Prerendering terminé.');
 }
 
-main();
+main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+});
