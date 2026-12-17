@@ -490,22 +490,6 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.3</priority>
     </url>
-    <url>
-        <loc>https://www.legomnia.com/cookies</loc>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/cookies"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://www.legomnia.com/en/cookies"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.legomnia.com/cookies"/>
-        <lastmod>2026-12-01</lastmod>
-        <priority>0.3</priority>
-    </url>
-    <url>
-        <loc>https://www.legomnia.com/en/cookies</loc>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/cookies"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://www.legomnia.com/en/cookies"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.legomnia.com/cookies"/>
-        <lastmod>2026-12-01</lastmod>
-        <priority>0.3</priority>
-    </url>
 
     <!-- Articles du blog -->
     <url>
