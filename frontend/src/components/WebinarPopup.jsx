@@ -12,6 +12,9 @@ import { translateApiErrors } from '../i18n/apiErrors';
 // petit délai pour laisser la page s'afficher avant la pop-up
 const OPEN_DELAY = 400;
 
+// inscription à la démo (Demio), proposée une fois l'adresse confirmée
+const DEMO_URL = 'https://my.demio.com/ref/MA04Nn3j5lVC2YMG';
+
 // délai avant de pouvoir renvoyer un code (aligné sur le backend)
 const RESEND_DELAY = 60;
 
@@ -196,11 +199,19 @@ const WebinarPopup = () => {
                         </h2>
                         <p className="webinar-popup__text">
                             {tr(
-                                "Votre place au webinaire LegOmnia est réservée. Nous vous enverrons les informations pratiques avant l'événement.",
-                                "Your seat at the LegOmnia webinar is booked. We'll send you the practical details before the event."
+                                "Votre adresse est confirmée. Inscrivez-vous à la démo LegOmnia pour réserver votre place.",
+                                "Your email is confirmed. Register for the LegOmnia demo to book your seat."
                             )}
                         </p>
-                        <button type="button" className="ui__btn webinar-popup__submit" onClick={() => dialogRef.current.close()}>
+                        <a
+                            href={DEMO_URL}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="ui__btn webinar-popup__submit"
+                        >
+                            {tr("Accéder à l'inscription à la démo", "Go to the demo registration")}
+                        </a>
+                        <button type="button" className="webinar-popup__link" onClick={() => dialogRef.current.close()}>
                             {tr("Fermer", "Close")}
                         </button>
                     </>
