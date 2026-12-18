@@ -56,6 +56,35 @@ Modèle Mongoose : `backend/models/Contact.js`
 
 ---
 
+## Collection : `webinar_registrations`
+
+Inscriptions au webinaire (modèle `backend/models/WebinarRegistration.js`). Une fiche n'est créée **qu'après confirmation du code reçu par e-mail** (double facteur), ce qui évite de remplir la base avec des adresses factices.
+
+| Champ | Type | Requis | Contraintes | Description |
+|-------|------|--------|-------------|-------------|
+| `email` | String | ✅ | format email, minuscules, **unique** | Adresse confirmée |
+| `verifiedAt` | Date | ✅ | | Date de confirmation du code |
+| `source` | String | ❌ | `"popup"` par défaut | Origine de l'inscription |
+| `createdAt` / `updatedAt` | Date | auto | | Horodatage (timestamps) |
+
+---
+
+## Collection : `webinar_verifications`
+
+Codes de confirmation en attente (modèle `backend/models/WebinarVerification.js`). Aucune donnée personnelle hors e-mail. Le code n'est jamais stocké en clair (`codeHash`). Index TTL sur `cleanupAt` : la fiche disparaît 1 h après le dernier envoi ; elle conserve le compteur anti-spam jusqu'à cette échéance. La fiche est supprimée dès que le code est validé.
+
+| Champ | Type | Description |
+|-------|------|-------------|
+| `email` | String | Adresse en attente de confirmation (**unique**) |
+| `codeHash` | String | HMAC-SHA256 du code, lié à l'adresse |
+| `codeExpiresAt` | Date | Fin de validité du code (10 minutes) |
+| `attempts` | Number | Essais échoués sur ce code (blocage à 5) |
+| `lastSentAt` | Date | Dernier envoi (délai minimum d'une minute) |
+| `windowStart` / `sentInWindow` | Date / Number | Fenêtre horaire et nombre d'envois (5 max) |
+| `cleanupAt` | Date | Échéance de purge automatique (TTL) |
+
+---
+
 ## Collection : `waitlists`
 
 Stocke les inscriptions à la liste d'attente (`/liste-attente` et pop-up affichée à l'arrivée sur le site, modèle `backend/models/Waitlist.js`).

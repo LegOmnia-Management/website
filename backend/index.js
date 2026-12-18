@@ -6,6 +6,7 @@ import contactRoutes from "./routes/contact.route.js";
 import categoryRoutes from "./routes/category.route.js";
 import articleRoutes from "./routes/article.route.js";
 import waitlistRoutes from "./routes/waitlist.route.js";
+import webinarRoutes from "./routes/webinar.route.js";
     
 dotenv.config();
 connectDB();
@@ -26,6 +27,7 @@ app.use("/api/contact", contactRoutes);
 app.use("/api/blog/category", categoryRoutes);
 app.use("/api/blog/article", articleRoutes);
 app.use("/api/waitlist", waitlistRoutes);
+app.use("/api/webinar", webinarRoutes);
 
 const PORT = process.env.PORT ? Number(process.env.PORT) : 5171;
 

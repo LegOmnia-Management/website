@@ -142,6 +142,8 @@ L'application est accessible sur **http://localhost:3000**.
 | `GET` | `/hello` | Health check |
 | `POST` | `/api/contact` | Crée une nouvelle demande de contact |
 | `POST` | `/api/waitlist` | Inscrit un utilisateur sur la liste d'attente |
+| `POST` | `/api/webinar/code` | Envoie un code de confirmation à 6 chiffres par e-mail (étape 1 de l'inscription webinaire) |
+| `POST` | `/api/webinar/verify` | Valide le code reçu et enregistre l'inscription au webinaire (étape 2) |
 
 La route `POST /api/contact` effectue dans l'ordre :
 1. Honeypot : si le champ caché `website` est rempli (bot), réponse 201 factice, rien n'est enregistré
@@ -154,6 +156,10 @@ via le bouton « Inscription sur liste d'attente » du header) suit le même pri
 honeypot, validation, sauvegarde (collection `waitlists`, une seule inscription par
 e-mail ; un doublon reçoit la même réponse de succès) puis notification SendGrid à
 `WAITLIST_EMAIL` (par défaut `contact@legomnia.com`) et e-mail de confirmation à l'inscrit.
+
+La pop-up d'inscription au webinaire (`WebinarPopup.jsx`) se fait en deux étapes, double facteur par e-mail :
+1. `POST /api/webinar/code` : honeypot, validation, filtre des adresses jetables et limite par IP (10 par heure), puis envoi d'un code à 6 chiffres. Le code est stocké haché (HMAC, secret `WEBINAR_CODE_SECRET`), valable 10 minutes, avec un délai d'une minute entre deux envois et 5 envois max par heure et par adresse.
+2. `POST /api/webinar/verify` : 5 essais max par code. Seule une adresse confirmée crée une inscription (collection `webinar_registrations`) ; les codes en attente (`webinar_verifications`) sont purgés automatiquement.
 
 Les demandes de contact ne sont pas exposées par l'API : elles se consultent
 directement dans MongoDB (collection `contacts`).

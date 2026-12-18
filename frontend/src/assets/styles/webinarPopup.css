@@ -1,5 +1,5 @@
 /***************** Pop-up liste d'attente *****************/
-.waitlist-popup {
+.webinar-popup {
     margin: auto;
     padding: 0;
     border: none;
@@ -11,17 +11,17 @@
     font-family: 'Lato', sans-serif;
 
     &[open] {
-        animation: waitlistPopupIn .35s cubic-bezier(.2, .9, .3, 1.2);
+        animation: webinarPopupIn .35s cubic-bezier(.2, .9, .3, 1.2);
     }
 
     &::backdrop {
         background: rgba(20, 16, 40, .55);
         backdrop-filter: blur(4px);
-        animation: waitlistPopupFade .3s ease;
+        animation: webinarPopupFade .3s ease;
     }
 }
 
-.waitlist-popup__card {
+.webinar-popup__card {
     position: relative;
     max-height: calc(100dvh - 3.2rem);
     overflow-y: auto;
@@ -31,7 +31,7 @@
     box-shadow: var(--boxShadow);
 }
 
-.waitlist-popup__close {
+.webinar-popup__close {
     position: absolute;
     top: 1.6rem;
     right: 1.6rem;
@@ -53,7 +53,7 @@
     }
 }
 
-.waitlist-popup__badge {
+.webinar-popup__badge {
     display: inline-block;
     margin-bottom: 1.6rem;
     padding: .6rem 1.4rem;
@@ -66,7 +66,7 @@
     text-transform: uppercase;
 }
 
-.waitlist-popup__title {
+.webinar-popup__title {
     margin: 0 4rem 1.2rem 0;
     font-family: 'Ibarra Real Nova', Georgia, "Times New Roman", serif;
     font-size: 3rem;
@@ -75,23 +75,23 @@
     color: var(--text1);
 }
 
-.waitlist-popup__text {
+.webinar-popup__text {
     margin-bottom: 2.4rem;
     color: var(--text4);
     font-size: 1.5rem;
     line-height: 1.6;
 
-    & + .waitlist-popup__text {
+    & + .webinar-popup__text {
         margin-top: -1.2rem;
     }
 }
 
-.waitlist-popup__form {
+.webinar-popup__form {
     display: flex;
     flex-direction: column;
 }
 
-.waitlist-popup__label {
+.webinar-popup__label {
     margin-bottom: .8rem;
     color: var(--text4);
     font-size: 1.3rem;
@@ -100,7 +100,7 @@
     text-transform: uppercase;
 }
 
-.waitlist-popup__input {
+.webinar-popup__input {
     width: 100%;
     padding: 1rem;
     border: 1px solid var(--blackOutline);
@@ -125,13 +125,13 @@
     }
 }
 
-.waitlist-popup__error {
+.webinar-popup__error {
     margin-top: .8rem;
     color: #c92a2a;
     font-size: 1.4rem;
 }
 
-.waitlist-popup__submit {
+.webinar-popup__submit {
     font-family: inherit;
     width: 100%;
     margin-top: 1.6rem;
@@ -144,7 +144,7 @@
     }
 }
 
-.waitlist-popup__note {
+.webinar-popup__note {
     margin-top: 2.4rem;
     color: var(--text4);
     font-size: 1.4rem;
@@ -156,29 +156,91 @@
     }
 }
 
-@keyframes waitlistPopupIn {
+@keyframes webinarPopupIn {
     from { opacity: 0; transform: translateY(2rem) scale(.96); }
     to   { opacity: 1; transform: none; }
 }
 
-@keyframes waitlistPopupFade {
+@keyframes webinarPopupFade {
     from { opacity: 0; }
     to   { opacity: 1; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .waitlist-popup[open],
-    .waitlist-popup::backdrop {
+    .webinar-popup[open],
+    .webinar-popup::backdrop {
         animation: none;
     }
 }
 
 @media (max-width: 480px) {
-    .waitlist-popup__card {
+    .webinar-popup__card {
         padding: 3.2rem 2rem 2.4rem;
     }
 
-    .waitlist-popup__title {
+    .webinar-popup__title {
         font-size: 2.6rem;
+    }
+}
+
+/* Honeypot : le CSS de contact.css n'est pas chargé sur toutes les pages */
+.webinar-popup .form__hp {
+    position: absolute;
+    left: -10000px;
+    top: auto;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+/* Étape 2 : saisie du code */
+.webinar-popup__code {
+    width: 100%;
+    padding: 1rem;
+    border: 1px solid var(--blackOutline);
+    border-radius: var(--radiusSm);
+    background: #fff;
+    color: var(--text1);
+    font: inherit;
+    font-size: 2.4rem;
+    font-weight: 700;
+    letter-spacing: .6em;
+    text-align: center;
+    transition: border-color .2s ease;
+
+    &::placeholder {
+        color: var(--text3);
+        letter-spacing: .2em;
+    }
+
+    &:focus {
+        outline: none;
+        border-color: var(--violet);
+    }
+}
+
+.webinar-popup__actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.2rem;
+    margin-top: 2rem;
+}
+
+.webinar-popup__link {
+    padding: 0;
+    border: none;
+    background: none;
+    color: var(--violet);
+    font: inherit;
+    font-size: 1.4rem;
+    text-decoration: underline;
+    cursor: pointer;
+
+    &:disabled {
+        color: var(--text3);
+        text-decoration: none;
+        cursor: default;
     }
 }

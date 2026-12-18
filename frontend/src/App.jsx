@@ -30,7 +30,7 @@ import Newsletter from './pages/blog/Newsletter';
 
 import Header from './components/Header';
 import Footer from './components/Footer';
-import WaitlistPopup from './components/WaitlistPopup';
+import WebinarPopup from './components/WebinarPopup';
 
 import { ROUTES, LANGS } from './i18n/routes';
 
@@ -94,7 +94,7 @@ function App() {
             </Routes>
 
             <Footer/>
-            <WaitlistPopup/>
+            <WebinarPopup/>
         </BrowserRouter>
     )
 }

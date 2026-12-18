@@ -30,6 +30,13 @@ const API_ERRORS_EN = {
     "Cette adresse e-mail n'est pas acceptée": "This email address is not accepted",
     "Le domaine de cette adresse e-mail est introuvable": "The domain of this email address could not be found",
     "Trop de demandes, veuillez réessayer plus tard": "Too many requests, please try again later",
+    // webinaire (double facteur par e-mail)
+    "Patientez une minute avant de demander un nouveau code": "Please wait one minute before requesting a new code",
+    "Trop de codes demandés, réessayez plus tard": "Too many codes requested, please try again later",
+    "Ce code a expiré, demandez-en un nouveau": "This code has expired, please request a new one",
+    "Trop de tentatives, demandez un nouveau code": "Too many attempts, please request a new code",
+    "Code incorrect": "Incorrect code",
+    "Le code doit contenir 6 chiffres": "The code must contain 6 digits",
 };
 
 /** Traduit l'objet { champ: message } renvoyé par l'API dans la langue courante. */
