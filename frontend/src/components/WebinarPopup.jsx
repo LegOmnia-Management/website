@@ -17,8 +17,7 @@ const DEMO_URL = 'https://my.demio.com/ref/MA04Nn3j5lVC2YMG';
 
 // illustrations (WebP + JPG de secours), chargées à l'ouverture du popup
 const IMG_PORTRAIT = '/webinaire/illustration-billboard-portrait-1000x1400';
-// TODO : remplacer par le bandeau 1600x900 (en attendant, le portrait est utilisé sur mobile)
-const IMG_BANDEAU = '/webinaire/illustration-billboard-portrait-1000x1400';
+const IMG_BANDEAU = '/webinaire/illustration-billboard-bandeau-1170x510';
 
 // délai avant de pouvoir renvoyer un code (aligné sur le backend)
 const RESEND_DELAY = 60;
