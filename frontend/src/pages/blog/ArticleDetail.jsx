@@ -1,3 +1,4 @@
+import { useEffect, useRef, useState } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
 
 import '../../assets/styles/general.css';
@@ -14,6 +15,15 @@ const ArticleDetail = () => {
     // recup slug article en cours
     const { slug } = useParams();
     const { lang, lp, tr } = useLang();
+    const [isPortrait, setIsPortrait] = useState(false);
+    const coverRef = useRef(null);
+    const checkPortrait = (img) => setIsPortrait(img.naturalHeight > img.naturalWidth * 0.75);
+
+    // image déjà en cache : onLoad a pu se déclencher avant React
+    useEffect(() => {
+        const img = coverRef.current;
+        if (img?.complete && img.naturalWidth) checkPortrait(img);
+    }, [slug]);
 
     // recup article en cours (dans la langue du site si une traduction existe)
     const rawArticle = articles.find(a => a.slug === slug);
@@ -119,27 +129,41 @@ const ArticleDetail = () => {
                     </section>
                 
                     <Link to={lp(parentPath)} className="detail__backLink">{isPress ? tr("Retour aux communiqués", "Back to press releases") : tr("Retour à la liste des articles", "Back to all articles")}</Link>
-                    <header className="detail__header">
-                        <img className="" src={article.img} alt={article.alt} loading="eager" fetchpriority="high" />
-                        <div>
-                            <p>
-                                {
-                                    article.category.map((cat, index) => (
-                                        <span className={`detail__header--category ${cat.class}`} key={index}>{cat.name}</span>
-                                    ))
-                                }
-                            </p>
-                            {article.series && <p className="detail__header--series">{article.series}</p>}
-                            <h1>{article.title}</h1>
-                            <p className="detail__header--resume">{article.recap}</p>
-                            {article.seriesIntro && <p className="detail__header--seriesIntro">{article.seriesIntro}</p>}
-                            <p className="detail__header--footer">
-                                <span className="card__footer--author">{article.author}</span>
-                                <span className="card__footer--date">{article.date}</span>
-                                <span className="card__footer--time">{article.time}</span>
-                            </p>
+                    <div className="detail__head">
+                        <p className="detail__head--label">
+                            {article.category.map((cat, index) => (
+                                <span className={`detail__head--category ${cat.class}`} key={index}>{cat.name}</span>
+                            ))}
+                        </p>
+                        {article.series && <p className="detail__head--series">{article.series}</p>}
+                        <h1>{article.title}</h1>
+                    </div>
+
+                    {/* Illustration pleine largeur ; un visuel vertical est centré sur un fond flouté */}
+                    <figure className={`detail__cover${isPortrait ? ' is-portrait' : ''}`} style={{ '--cover': `url(${article.img})` }}>
+                        <img
+                            src={article.img}
+                            alt={article.alt}
+                            loading="eager"
+                            fetchpriority="high"
+                            style={!isPortrait && article.imgPosition ? { objectPosition: article.imgPosition } : undefined}
+                            ref={coverRef}
+                            onLoad={(e) => checkPortrait(e.currentTarget)}
+                        />
+                    </figure>
+
+                    <div className="detail__intro">
+                        <dl className="detail__meta">
+                            <div><dt>{tr("Catégorie", "Category")}</dt><dd>{article.category.map(c => c.name).join(' · ')}</dd></div>
+                            <div><dt>{tr("Publié le", "Published")}</dt><dd>{article.date}</dd></div>
+                            <div><dt>{tr("Auteur", "Author")}</dt><dd>{article.author}</dd></div>
+                            {article.time && <div><dt>{tr("Lecture", "Reading time")}</dt><dd>{article.time}</dd></div>}
+                        </dl>
+                        <div className="detail__lead">
+                            <p className="detail__lead--resume">{article.recap}</p>
+                            {article.seriesIntro && <p className="detail__lead--seriesIntro">{article.seriesIntro}</p>}
                         </div>
-                    </header>
+                    </div>
                 </div>
             </section>
 

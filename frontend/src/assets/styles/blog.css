@@ -504,3 +504,154 @@
 .detail__content--text .detail__quote {
     font-style: italic;
 }
+
+/* ---------- En-tête d'article : titre, illustration pleine largeur, métadonnées + chapô ---------- */
+.detail__head {
+    max-width: 82rem;
+    margin-bottom: 3rem;
+
+    h1 {
+        font-family: 'Ibarra Real Nova', Georgia, "Times New Roman", serif;
+        font-weight: 600;
+        font-size: 3rem;
+        line-height: 1.15;
+        margin: 0;
+    }
+}
+
+.detail__head--label {
+    margin-bottom: 1.6rem;
+}
+
+.detail__head--category {
+    --color: var(--text3);
+    color: var(--color);
+    font-size: 1.2rem;
+    font-weight: 700;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+
+    &:not(:last-of-type)::after {
+        content: '·';
+        margin-inline: .8rem;
+        color: var(--text3);
+    }
+
+    &.droit { --color: var(--violetDark); }
+    &.legaltech { --color: var(--blueDark); }
+    &.sectoriel { --color: #c97600; }
+    &.ia { --color: #04935a; }
+    &.innovation { --color: var(--pink); }
+}
+
+.detail__head--series {
+    color: var(--violetDark);
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.detail__cover {
+    position: relative;
+    margin: 0 0 4rem;
+    aspect-ratio: 1200 / 630;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #F6F3EA;
+
+    img {
+        position: relative;
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    /* visuel vertical : affiché en entier, centré sur une version floutée de lui-même */
+    &.is-portrait {
+        &::before {
+            content: '';
+            position: absolute;
+            inset: -40px;
+            background: var(--cover) center / cover no-repeat;
+            filter: blur(28px) saturate(1.1);
+            opacity: .85;
+        }
+
+        img {
+            object-fit: contain;
+        }
+    }
+}
+
+.detail__intro {
+    display: grid;
+    gap: 2.4rem;
+}
+
+.detail__meta {
+    display: grid;
+    gap: .8rem;
+    margin: 0;
+    font-size: 1.3rem;
+
+    > div {
+        display: grid;
+        grid-template-columns: 11rem 1fr;
+        gap: 1rem;
+    }
+
+    dt {
+        font-weight: 700;
+        letter-spacing: .1em;
+        text-transform: uppercase;
+        font-size: 1.1rem;
+        color: var(--text1);
+        padding-top: .2rem;
+    }
+
+    dd {
+        margin: 0;
+        color: var(--text2);
+    }
+}
+
+.detail__lead--resume {
+    font-family: 'Ibarra Real Nova', Georgia, "Times New Roman", serif;
+    font-size: 2.2rem;
+    line-height: 1.35;
+    color: var(--text1);
+    margin: 0;
+}
+
+.detail__lead--seriesIntro {
+    color: var(--text2);
+    font-size: 1.5rem;
+    font-style: italic;
+    margin-top: 1.6rem;
+}
+
+@media screen and (min-width: 48rem) {
+    .detail__head h1 {
+        font-size: 4.4rem;
+    }
+
+    .detail__intro {
+        grid-template-columns: 32% 1fr;
+        gap: 4rem;
+    }
+
+    .detail__lead--resume {
+        font-size: 2.6rem;
+    }
+}
+
+@media screen and (min-width: 80rem) {
+    .detail__head h1 {
+        font-size: 5.2rem;
+    }
+
+    .detail__lead--resume {
+        font-size: 3rem;
+    }
+}
