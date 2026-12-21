@@ -15,6 +15,20 @@ const SUBSCRIBE_URL = "https://4e427ef9.sibforms.com/serve/MUIFAPDN2gwe8jwDZl0aG
 // Éditions de la newsletter : la page de chaque édition est une page statique (public/newsletter/...)
 const EDITIONS = [
     {
+        id: 'numero-8',
+        number: '8',
+        href: '/newsletter/numero-8/',
+        date: { fr: 'Semaine du 13 au 21 décembre 2026', en: 'Week of 13 to 21 December 2026' },
+        title: {
+            fr: "La Revue de Presse Juridique d'Afrique Francophone",
+            en: "The Legal Press Review of French-speaking Africa",
+        },
+        intro: {
+            fr: "CEPICI recréé et Code électoral en Côte d'Ivoire, budgets 2027 du Sénégal et du Congo, copropriété au Gabon et décision commentée de la Cour suprême ivoirienne : onze sujets de la semaine, sourcés.",
+            en: "CEPICI relaunched and a draft electoral code in Côte d'Ivoire, 2027 budgets in Senegal and Congo, co-ownership law in Gabon and an annotated Ivorian Supreme Court ruling: eleven stories of the week, sourced.",
+        },
+    },
+    {
         id: 'numero-7',
         number: '7',
         href: '/newsletter/numero-7/',
