@@ -462,6 +462,9 @@
     height: auto;
     display: block;
 }
+.detail__chrono a {
+    text-decoration: none;
+}
 .detail__chrono a .card {
     cursor: pointer;
     transition: opacity .15s;

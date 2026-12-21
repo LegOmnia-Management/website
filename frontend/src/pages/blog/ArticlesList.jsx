@@ -4,14 +4,46 @@ import Art3 from '../../assets/img/blog/article3.webp';
 import Art4 from '../../assets/img/blog/article4.webp';
 import Art5 from '../../assets/img/blog/article5.webp';
 import Art6 from '../../assets/img/blog/article6.webp';
+import Art8 from '../../assets/img/blog/article8.webp';
 import Art2Illus1 from '../../assets/img/blog/article2_illustration1.png';
 import Art3Illus1 from '../../assets/img/blog/article3_illustration1.png';
 import Art3Illus2 from '../../assets/img/blog/article3_illustration2.png';
 import ArtCndj from '../../assets/img/blog/communique-cndj.webp';
 import ArtCndjEn from '../../assets/img/blog/communique-cndj-en.webp';
 import { chronoRobotiqueSvg } from './chronoRobotique';
+import { chronoEspaceSvg } from './chronoEspace';
 
 export const articles = [
+    {
+        id: 8,
+        series: 'Série « Nouvelles frontières du droit » · Volet 2/4 : New Space',
+        seriesIntro: 'Deuxième volet de notre série « Nouvelles frontières du droit » : quatre articles, un par technologie (robotique, New Space, intelligence artificielle, cybersécurité).',
+        img: Art8,
+        imgPosition: 'center 45%',
+        ogImage: '/og/droit-espace-afrique.jpg',
+        alt: 'Illustration « Droit de l’espace en Afrique » : carte de l’Afrique avec un satellite, une balance de la justice, une réunion d’États et une antenne parabolique',
+        lang: 'fr',
+        category: [{
+            name: 'IA & Souveraineté Numérique',
+            nameEn: 'AI & Digital Sovereignty',
+            class: 'ia'
+        }, {
+            name: 'Droit de l’espace',
+            nameEn: 'Space law',
+            class: 'droit'
+        }],
+        title: 'L’Afrique écrit son droit de l’espace',
+        slug: 'afrique-droit-de-l-espace-new-space',
+        seoTitle: 'Droit de l’espace en Afrique : lois spatiales et New Space',
+        seoDescription: 'Traités de l’ONU, Agence spatiale africaine, lois nationales, mission de Malindi, projet de loi sud-africain : comment l’Afrique écrit son droit de l’espace.',
+        recap: 'En novembre 2026, seize États africains se sont réunis au Kenya pour transposer le droit international de l’espace dans leurs législations. Tour d’horizon des traités, des lois nationales et des chantiers ouverts.',
+        author: 'Jean-Patrick Bertaud',
+        date: '21 décembre 2026',
+        dateEn: '21 December 2026',
+        isoDate: '2026-12-21',
+        keywords: 'droit de l’espace, droit spatial, Afrique, New Space, Agence spatiale africaine, UNOOSA, Traité de 1967, loi spatiale, Côte d’Ivoire, Sénégal, accords Artemis',
+        time: '9 min'
+    },
     {
         id: 7,
         // Communiqué de presse : affiché dans « Actualité et Presse » et « Partenaires »,
@@ -225,6 +257,107 @@ export const localizeContent = (content, lang) =>
     content && lang === 'en' && content.htmlEn ? { ...content, html: content.htmlEn } : content;
 
 export const articlesContent = [
+    {
+        id: 8,
+        slug: 'afrique-droit-de-l-espace-new-space',
+        html: (
+            <>
+                <p><i>En novembre 2026, seize États africains se sont réunis au Kenya pour transposer le droit international de l’espace dans leurs législations nationales. Quelques jours plus tôt, l’Afrique du Sud publiait un projet de loi destiné à remplacer son texte de 1993. Le continent n’écrit plus seulement son avenir spatial en orbite : il l’écrit désormais dans ses lois.</i></p>
+                <p>Il y a un an, j’avais l’honneur d’assister à la Conférence des Ambassadeurs africains de Paris, organisée par Africa Press et consacrée au New Space et aux perspectives africaines. Aux côtés de Son Excellence Emile Ngoy Kasongo, ambassadeur de la République démocratique du Congo, de Son Excellence Alaa Youssef, ambassadeur d’Égypte, et de juristes spécialisés, nous appelions à poser sans attendre les fondations d’un cadre juridique robuste et visionnaire pour les activités spatiales africaines.</p>
+                <p>Douze mois plus tard, le mouvement s’est nettement accéléré. L’Agence spatiale africaine est opérationnelle, la Côte d’Ivoire vient de tenir ses premiers États généraux du secteur spatial et les Nations unies multiplient les missions de conseil juridique sur le continent. Le constat de 2025 demeure pourtant entier : sans droit, il n’y a pas de souveraineté spatiale.</p>
+                <h2>Un cadre international en mutation</h2>
+                <p>Le <a href="https://en.wikipedia.org/wiki/Outer_Space_Treaty" target="_blank" rel="noopener noreferrer">Traité sur l’espace extra-atmosphérique</a> de 1967 compte aujourd’hui 118 États parties. Il pose le principe de non-appropriation de l’espace et rend chaque État responsable des activités spatiales menées depuis son territoire, y compris par des acteurs privés. Quatre traités l’ont complété entre 1968 et 1979 : sauvetage des astronautes, responsabilité pour dommages, immatriculation des objets spatiaux et accord sur la Lune.</p>
+                <p>Ce cadre a été pensé pour des États, à une époque où seules deux puissances lançaient des satellites. L’ère du New Space le bouscule. Des opérateurs privés comme SpaceX ou Blue Origin redessinent l’accès à l’orbite, et de nouveaux instruments non contraignants s’installent à côté des traités de l’ONU. Les <a href="https://spaceinafrica.com/2026/04/29/morocco-becomes-africas-fifth-artemis-signatory/" target="_blank" rel="noopener noreferrer">accords Artemis</a>, promus par les États-Unis, comptaient cinq signataires africains en avril 2026 avec l’adhésion du Maroc. La <a href="https://www.aip.ci/electionpresidentielle2025/article.php?id=425427" target="_blank" rel="noopener noreferrer">Côte d’Ivoire</a> les a rejoints en septembre 2026, comme 75e pays signataire.</p>
+                <p>L’engagement africain dans le droit international de l’espace reste pourtant incomplet. Selon <a href="https://spacehubs.africa/insights/african-states-and-international-space-treaties/" target="_blank" rel="noopener noreferrer">SpaceHubs Africa</a>, sur les 18 États africains qui exploitent des satellites, 13 n’ont pas ratifié la Convention sur l’immatriculation et 9 ne sont pas parties au Traité de 1967. Ce sont pourtant les deux instruments qui rendent un État comptable de ce qu’il place en orbite.</p>
+                <p>Au niveau national, les lois spatiales se comptent sur les doigts d’une main : l’Afrique du Sud dès 1993, le Nigeria en 2010, l’Égypte en 2018 pour son agence spatiale, l’Algérie en 2019. La majorité des États ne disposent pas encore d’un cadre structuré, pour trois raisons principales :</p>
+                <ul>
+                <li>une capacité technologique spatiale encore limitée dans de nombreux pays ;</li>
+                <li>une connaissance insuffisante du droit spatial et des engagements internationaux ;</li>
+                <li>une offre de formation spécialisée encore rare, malgré l’essor de programmes au Nigeria, en Égypte, en Afrique du Sud, au Kenya et au Maroc.</li>
+                </ul>
+                <h2>Chronologie : du traité de 1967 aux États généraux de Yamoussoukro</h2>
+                <figure className="detail__chrono">
+                    <div dangerouslySetInnerHTML={{ __html: chronoEspaceSvg }} />
+                    <figcaption>Chronologie du droit spatial africain, 14 jalons de 1967 à 2026. Cliquez sur une vignette marquée ↗ pour ouvrir la source.</figcaption>
+                </figure>
+                <p>Dix des quatorze jalons datent de 2016 ou après : le droit spatial africain s’écrit maintenant, et son rythme s’accélère depuis l’automne 2026.</p>
+                <h2>L’urgence d’un cadre juridique structuré</h2>
+                <p>Un secteur spatial viable ne se développe pas sans un cadre législatif robuste et harmonisé. La directrice du Bureau des affaires spatiales des Nations unies (UNOOSA), Aarti Holla-Maini, le résume ainsi : le droit spatial « n’a rien d’abstrait », car il détermine si un pays peut participer à l’économie spatiale à égalité avec les autres (<a href="https://spaceinafrica.com/2026/06/09/unoosa-and-the-italian-space-agency-join-forces-to-strengthen-space-law-across-africa/" target="_blank" rel="noopener noreferrer">UNOOSA et ASI, juin 2026</a>).</p>
+                <p>C’est l’objet de la <a href="https://spaceinafrica.com/2026/11/10/kenya-hosts-regional-space-law-technical-mission-for-africa/" target="_blank" rel="noopener noreferrer">mission régionale de conseil en droit spatial</a> tenue du 10 au 13 novembre 2026 au centre spatial Luigi Broglio de Malindi, au Kenya. Organisée par l’UNOOSA, l’Agence spatiale italienne et l’Agence spatiale kenyane, elle a réuni des représentants de 16 pays africains autour d’une question : comment traduire les principes internationaux en lois et en institutions nationales. Les travaux ont porté sur la législation spatiale, les licences, la responsabilité, la gestion du spectre et l’usage durable de l’espace (<a href="https://africa.com/apo/africa-charts-a-common-path-towards-responsible-space-governance-1" target="_blank" rel="noopener noreferrer">ministère kenyan de la Défense</a>).</p>
+                <p>L’Afrique du Sud en offre une illustration concrète. Le 30 octobre 2026, elle a publié le <a href="https://spaceinafrica.com/2026/10/30/south-africa-proposes-new-space-industry-bill-to-replace-1993-act/" target="_blank" rel="noopener noreferrer">projet de loi sur la régulation de l’industrie spatiale</a>, appelé à remplacer le Space Affairs Act de 1993. Le texte crée un bureau national des activités spatiales et prévoit un régime d’infractions et de sanctions ; il est soumis à consultation publique pendant 60 jours.</p>
+                <p>Quatre priorités se dégagent pour les États africains :</p>
+                <ol type="1">
+                <li><strong>Moderniser les références internationales.</strong> Les traités des années 1960 et 1970 ignorent largement la privatisation, la militarisation et la gestion des débris. L’Afrique doit prendre part à leur révision plutôt que la subir.</li>
+                <li><strong>Encadrer les opérateurs.</strong> Autorisation et licences, immatriculation des objets lancés, normes de fabrication et contrôles de qualité des infrastructures spatiales.</li>
+                <li><strong>Créer un environnement fiscal attractif.</strong>
+                    <ul>
+                    <li>crédits d’impôt pour l’investissement dans les infrastructures spatiales ;</li>
+                    <li>exonérations ciblées pour attirer les entreprises privées ;</li>
+                    <li>contribution environnementale sur les débris pour encourager une gestion durable de l’orbite.</li>
+                    </ul>
+                </li>
+                <li><strong>Organiser la responsabilité et l’indemnisation.</strong> Qui répond lorsqu’un satellite africain endommage un bien d’un autre État ? Comment indemniser un pays sur le territoire duquel retombent des débris ?</li>
+                </ol>
+                <p>Sans ces ajustements, l’Afrique risque de rester en marge de la gouvernance spatiale mondiale, sans influence sur les règles qui façonneront l’exploration de demain.</p>
+                <h2>New Space : des technologies accessibles, des budgets en hausse</h2>
+                <p>Le New Space rompt avec le modèle des grands programmes étatiques. En démocratisant les technologies, il permet aux pays émergents, dont les États africains, de bâtir des programmes spatiaux à un coût maîtrisé :</p>
+                <ul>
+                <li><strong>des satellites abordables</strong> : grâce à la miniaturisation, un CubeSat se construit et se lance pour quelques centaines de milliers de dollars, là où il en fallait des centaines de millions ;</li>
+                <li><strong>des lanceurs partagés</strong> : les offres de SpaceX, Rocket Lab ou Blue Origin permettent de mutualiser les lancements et d’abaisser les barrières financières ;</li>
+                <li><strong>des applications directes pour le continent</strong> : suivi agricole et forestier, gestion des catastrophes, connectivité des zones reculées, surveillance des frontières, gestion des ressources en eau.</li>
+                </ul>
+                <p>Les chiffres confirment l’élan. Depuis le lancement de Nilesat-101 par l’Égypte en 1998, <a href="https://adf-magazine.com/fr/?p=131967" target="_blank" rel="noopener noreferrer">19 pays africains ont placé 67 satellites en orbite</a>. En janvier 2026, l’Algérie a lancé <a href="https://spaceinafrica.com/?p=142301" target="_blank" rel="noopener noreferrer">ALSAT-3A et ALSAT-3B</a>, et le Sénégal a passé le relais de GaindeSat-1A à <a href="https://fr.allafrica.com/stories/202603130295.html" target="_blank" rel="noopener noreferrer">GaindeSat-1B</a>. Les gouvernements africains ont inscrit environ 13,7 milliards de rands au budget du spatial en 2026, contre 10,3 milliards l’année précédente (<a href="https://www.itnewsafrica.com/events/after-world-space-week/" target="_blank" rel="noopener noreferrer">Space in Africa, via ITNewsAfrica</a>).</p>
+                <p>Les partenariats se multiplient aussi. Le 28 octobre 2026, la Tanzanie a signé avec Roscosmos un mémorandum qui prévoit la création d’une agence spatiale nationale et un premier satellite d’observation en mars 2027 (<a href="https://www.capmad.com/article/tanzanie-une-industrie-spatiale-en-construction-avec-moscou" target="_blank" rel="noopener noreferrer">Capmad</a>). Chaque nouveau satellite, chaque nouvel accord appelle un cadre juridique : immatriculation, licences, responsabilité, propriété des données.</p>
+                <p>L’Afrique ne doit pas être seulement consommatrice de technologies spatiales. Elle doit développer ses propres capacités de fabrication, d’exploitation et de régulation pour garantir son autonomie.</p>
+                <h2>Formation et gouvernance : l’Afrique francophone entre en scène</h2>
+                <p>L’Agence spatiale africaine (AfSA), que nous appelions de nos vœux il y a un an, est désormais une réalité. Prévue par la politique spatiale africaine de 2016 et instituée par un statut adopté en 2018, elle a été <a href="https://satnews.com/2025/04/23/esa-welcomes-inauguration-of-the-african-space-agency/" target="_blank" rel="noopener noreferrer">officiellement inaugurée au Caire en avril 2025</a>. Elle réunit les 55 États membres de l’Union africaine et peut désormais jouer pleinement son rôle :</p>
+                <ul>
+                <li>faciliter l’harmonisation des législations nationales ;</li>
+                <li>encourager la coopération entre puissances spatiales confirmées et pays débutants ;</li>
+                <li>porter la voix du continent dans les négociations internationales.</li>
+                </ul>
+                <p>La formation progresse également. Pretoria a accueilli en mai 2026 la première <a href="https://www.mcgill.ca/iasl/node/1459" target="_blank" rel="noopener noreferrer">Africa Space Law &amp; Policy Conference</a>. L’université kenyane de Strathmore a remporté en 2025 et en 2026 les manches africaines du concours de plaidoirie Manfred Lachs en droit spatial. À Rabat, le Centre régional africain des sciences et technologies de l’espace en langue française (CRASTE-LF) forme des juristes et ingénieurs francophones.</p>
+                <p>L’Afrique francophone, longtemps en retrait, s’affirme désormais :</p>
+                <ul>
+                <li><strong>en Côte d’Ivoire</strong>, l’Agence spatiale de Côte d’Ivoire (ASCI), créée par le <a href="https://www.koaci.com/article/2026/12/01/cote-divoire/technologie/cote-divoire-lespace-a-portee-de-main-abidjan-trace-sa-feuille-de-route-spatiale-jusquen-2030_203213.html" target="_blank" rel="noopener noreferrer">décret n° 2025-370 du 4 juin 2025</a>, est dirigée depuis août 2026 par Tidiane Ouattara. Du 30 novembre au 3 décembre 2026, Yamoussoukro a accueilli les <a href="https://www.aip.ci/cote-divoire-aip-le-gouvernement-mise-sur-la-formation-et-la-recherche-pour-developper-le-secteur-spatial/" target="_blank" rel="noopener noreferrer">premiers États généraux du secteur spatial</a>, chargés de dresser un diagnostic et d’élaborer une feuille de route alignée sur le Plan national de développement 2026-2030 ;</li>
+                <li><strong>au Sénégal</strong>, l’Agence sénégalaise d’études spatiales (ASES), créée par le décret n° 2023-254, pilote le programme GaindeSat et ambitionne de construire ses satellites sur place. Dakar accueillera en 2027 la <a href="https://spaceinafrica.com/2026/10/12/dakar-to-host-the-2027-edition-of-the-newspace-africa-conference/" target="_blank" rel="noopener noreferrer">NewSpace Africa Conference</a>, principal rendez-vous du secteur ;</li>
+                <li><strong>au Gabon</strong>, l’agence AGEOS a co-organisé avec l’AfSA l’édition 2026 de cette même conférence.</li>
+                </ul>
+                <p>L’Afrique ne doit pas seulement réglementer l’espace : elle doit former ses propres juristes, ingénieurs et chercheurs pour peser sur les décisions stratégiques. Les traités des années 1960 et 1970 seront inévitablement révisés ; le continent doit être acteur de cette refonte, et non spectateur.</p>
+                <h2>Conclusion : écrire le droit spatial, puis le rendre accessible</h2>
+                <p>L’Afrique ne doit pas se contenter de suivre l’évolution du secteur spatial mondial : elle doit en devenir un acteur influent. Trois axes restent essentiels :</p>
+                <ol type="1">
+                <li>structurer un cadre législatif national et continental solide ;</li>
+                <li>développer des infrastructures spatiales autonomes et investir dans la formation ;</li>
+                <li>saisir les opportunités du New Space pour innover et gagner en souveraineté.</li>
+                </ol>
+                <p>Un quatrième enjeu s’impose avec la multiplication des textes : leur accessibilité. Lois spatiales, décrets de création d’agences, stratégies nationales, instruments de l’Union africaine, accords bilatéraux : ces normes restent dispersées entre journaux officiels, sites ministériels et dépôts internationaux. Pour un investisseur, un opérateur ou un juriste, comparer le régime de licence algérien au futur régime sud-africain, ou suivre la mise en œuvre du décret ivoirien, relève encore du parcours d’obstacles.</p>
+                <p>C’est précisément la mission de LegOmnia : rendre le droit africain accessible, structuré et comparable, d’un pays à l’autre. Le droit de l’espace sera l’un des grands chantiers juridiques de la décennie ; il doit être connu pour être appliqué.</p>
+                <p>Comme le rappelait Nelson Mandela, « l’éducation est l’arme la plus puissante pour changer le monde ». L’Afrique dispose de l’expertise, du droit et de la vision nécessaires pour façonner l’avenir du spatial mondial.</p>
+                <p><strong>Jean-Patrick Bertaud</strong>, Président-directeur général, LegOmnia</p>
+                <h2>Sources</h2>
+                <ul>
+                <li><a href="https://spaceinafrica.com/2026/11/10/kenya-hosts-regional-space-law-technical-mission-for-africa/" target="_blank" rel="noopener noreferrer">Kenya Hosts Regional Space Law Technical Mission for Africa</a>, Space in Africa, 10 novembre 2026</li>
+                <li><a href="https://africa.com/apo/africa-charts-a-common-path-towards-responsible-space-governance-1" target="_blank" rel="noopener noreferrer">Africa Charts a Common Path Towards Responsible Space Governance</a>, ministère kenyan de la Défense, 12 novembre 2026</li>
+                <li><a href="https://spaceinafrica.com/2026/10/30/south-africa-proposes-new-space-industry-bill-to-replace-1993-act/" target="_blank" rel="noopener noreferrer">South Africa Proposes New Space Industry Bill to Replace 1993 Act</a>, Space in Africa, 30 octobre 2026</li>
+                <li><a href="https://spaceinafrica.com/2026/06/09/unoosa-and-the-italian-space-agency-join-forces-to-strengthen-space-law-across-africa/" target="_blank" rel="noopener noreferrer">UNOOSA and the Italian Space Agency Join Forces to Strengthen Space Law Across Africa</a>, Space in Africa, 9 juin 2026</li>
+                <li><a href="https://asal.dz/wp-content/uploads/2022/02/Law-19-06-FR.pdf" target="_blank" rel="noopener noreferrer">Loi n° 19-06 du 17 juillet 2019 relative aux activités spatiales</a>, Journal officiel de la République algérienne</li>
+                <li><a href="https://www.unoosa.org/documents/pdf/spacelaw/national/NASRDA_ACT_2010.pdf" target="_blank" rel="noopener noreferrer">National Space Research and Development Agency Act, 2010</a>, Nigeria</li>
+                <li><a href="https://africanlii.org/akn/aa-au/act/statute/2018/african-space-agency/eng@2018-01-29" target="_blank" rel="noopener noreferrer">Statut de l’Agence spatiale africaine</a>, Union africaine, 29 janvier 2018</li>
+                <li><a href="https://au.int/en/pressreleases/20160131-3" target="_blank" rel="noopener noreferrer">Adoption de la politique et de la stratégie spatiales africaines</a>, Union africaine, 31 janvier 2016</li>
+                <li><a href="https://spaceinafrica.com/list-of-space-agencies-in-africa/" target="_blank" rel="noopener noreferrer">Agence spatiale égyptienne, loi n° 3 de 2018</a>, Space in Africa</li>
+                <li><a href="https://www.seneweb.com/news/Video/l-rsquo-ases-et-promethee-earth-intellig_n_431583.html" target="_blank" rel="noopener noreferrer">Création de l’ASES, décret n° 2023-254</a>, Seneweb</li>
+                <li><a href="https://www.koaci.com/article/2026/12/01/cote-divoire/technologie/cote-divoire-lespace-a-portee-de-main-abidjan-trace-sa-feuille-de-route-spatiale-jusquen-2030_203213.html" target="_blank" rel="noopener noreferrer">Côte d’Ivoire : Abidjan trace sa feuille de route spatiale jusqu’en 2030</a>, Koaci, 1er décembre 2026</li>
+                <li><a href="https://www.aip.ci/cote-divoire-aip-le-gouvernement-mise-sur-la-formation-et-la-recherche-pour-developper-le-secteur-spatial/" target="_blank" rel="noopener noreferrer">Le gouvernement mise sur la formation et la recherche pour développer le secteur spatial</a>, AIP, 30 novembre 2026</li>
+                <li><a href="https://www.aip.ci/electionpresidentielle2025/article.php?id=425427" target="_blank" rel="noopener noreferrer">La Côte d’Ivoire devient le 75e pays signataire des accords Artemis</a>, AIP, 2 octobre 2026</li>
+                <li><a href="https://spacehubs.africa/insights/african-states-and-international-space-treaties/" target="_blank" rel="noopener noreferrer">African States and International Space Treaties</a>, SpaceHubs Africa</li>
+                <li><a href="https://satnews.com/2025/04/23/esa-welcomes-inauguration-of-the-african-space-agency/" target="_blank" rel="noopener noreferrer">ESA welcomes inauguration of the African Space Agency</a>, SatNews, 23 avril 2025</li>
+                <li><a href="https://spaceinafrica.com/2026/10/12/dakar-to-host-the-2027-edition-of-the-newspace-africa-conference/" target="_blank" rel="noopener noreferrer">Dakar to Host the 2027 Edition of the NewSpace Africa Conference</a>, Space in Africa, 12 octobre 2026</li>
+                <li><a href="https://en.wikipedia.org/wiki/Outer_Space_Treaty" target="_blank" rel="noopener noreferrer">Outer Space Treaty</a>, Wikipedia (état des ratifications)</li>
+                </ul>
+            </>
+        ),
+    },
     {
         id: 7,
         slug: 'partenariat-legomnia-cndj-jurisprudence-ivoirienne',
