@@ -192,7 +192,9 @@
         }
     }
 
-    .container:not(.container__hero) {
+    /* en-tête, illustration et texte sur la même colonne */
+    .container,
+    .container.container__hero {
         max-width: var(--width-md);
     }
 }
