@@ -16,7 +16,7 @@ const OPEN_DELAY = 400;
 const DEMO_URL = 'https://my.demio.com/ref/MA04Nn3j5lVC2YMG';
 
 // illustrations (WebP + JPG de secours), chargées à l'ouverture du popup
-const IMG_PORTRAIT = '/webinaire/illustration-billboard-portrait-1000x1400';
+const IMG_PORTRAIT = '/webinaire/illustration-billboard-portrait-1000x1005';
 const IMG_BANDEAU = '/webinaire/illustration-billboard-bandeau-1170x510';
 
 // délai avant de pouvoir renvoyer un code (aligné sur le backend)
