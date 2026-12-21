@@ -41,7 +41,7 @@ export const latestResource = null;
  */
 export const announcement = {
     id: 'partenariat-cndj-2026-12',
-    label: { fr: 'Annonce', en: 'Announcement' },
+    label: { fr: 'Nouveau partenariat', en: 'New partnership' },
     text: {
         fr: 'LegOmnia et le CNDJ s’associent pour la valorisation numérique de la jurisprudence ivoirienne',
         en: 'LegOmnia and Côte d’Ivoire’s CNDJ partner to bring Ivorian case law into the digital age',
