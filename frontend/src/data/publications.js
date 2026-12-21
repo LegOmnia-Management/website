@@ -25,8 +25,8 @@ export const latestPressRelease = {
         en: 'Côte d’Ivoire’s CNDJ and LegOmnia partner to bring Ivorian case law into the digital age',
     },
     text: {
-        fr: 'Un accord signé à Abidjan ouvre la phase opérationnelle du partenariat : trente ans de jurisprudence ivoirienne bientôt structurés et consultables.',
-        en: 'An agreement signed in Abidjan launches the operational phase of the partnership: thirty years of Ivorian case law soon structured and searchable.',
+        fr: 'Le CNDJ et LegOmnia ont signé à Abidjan un accord de partenariat : trente ans de jurisprudence ivoirienne bientôt structurés et consultables.',
+        en: 'The CNDJ and LegOmnia have signed a partnership agreement in Abidjan: thirty years of Ivorian case law soon structured and searchable.',
     },
     date: { fr: '21 décembre 2026', en: '21 December 2026' },
     href: '/blog/articles/partenariat-legomnia-cndj-jurisprudence-ivoirienne',
