@@ -543,6 +543,13 @@
 
     <!-- Articles du blog -->
     <url>
+        <loc>https://www.legomnia.com/blog/articles/afrique-droit-de-l-espace-new-space</loc>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/blog/articles/afrique-droit-de-l-espace-new-space"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.legomnia.com/blog/articles/afrique-droit-de-l-espace-new-space"/>
+        <lastmod>2026-12-21</lastmod>
+        <priority>0.7</priority>
+    </url>
+    <url>
         <loc>https://www.legomnia.com/blog/articles/afrique-droit-robotique-drones-humanoides</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/blog/articles/afrique-droit-robotique-drones-humanoides"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://www.legomnia.com/blog/articles/afrique-droit-robotique-drones-humanoides"/>
