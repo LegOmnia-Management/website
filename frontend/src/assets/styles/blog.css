@@ -376,7 +376,9 @@
         gap: 2rem;
 
         img {
-            width: 30rem;
+            flex: none;
+            width: 45%;
+            height: auto;
         }
 
         h1 {
@@ -429,7 +431,8 @@
         gap: 3rem;
 
         img {
-            width: 40rem;
+            width: 50%;
+            max-width: 64rem;
         }
 
         h1 {
