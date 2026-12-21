@@ -11,6 +11,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>1.0</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/en</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/"/>
@@ -19,6 +20,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>1.0</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/produits/omnia</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/produits/omnia"/>
@@ -27,6 +29,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.9</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/en/products/omnia</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/produits/omnia"/>
@@ -35,6 +38,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.9</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/produits/transformation-digitale/presentation</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/produits/transformation-digitale/presentation"/>
@@ -43,6 +47,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/en/products/digital-transformation/overview</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/produits/transformation-digitale/presentation"/>
@@ -51,6 +56,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/produits/transformation-digitale/geode</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/produits/transformation-digitale/geode"/>
@@ -59,6 +65,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.9</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/en/products/digital-transformation/geode</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/produits/transformation-digitale/geode"/>
@@ -67,6 +74,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.9</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/produits/transformation-digitale/omniscan</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/produits/transformation-digitale/omniscan"/>
@@ -75,6 +83,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.9</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/en/products/digital-transformation/omniscan</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/produits/transformation-digitale/omniscan"/>
@@ -83,6 +92,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.9</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/produits/use-cases</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/produits/use-cases"/>
@@ -91,6 +101,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/en/products/use-cases</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/produits/use-cases"/>
@@ -99,6 +110,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/jurisprudence</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/jurisprudence"/>
@@ -107,6 +119,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.9</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/en/case-law</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/jurisprudence"/>
@@ -115,6 +128,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.9</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/juridictions</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/juridictions"/>
@@ -123,6 +137,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/en/jurisdictions</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/juridictions"/>
@@ -131,6 +146,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/juridictions/rdc</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/juridictions/rdc"/>
@@ -139,6 +155,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/en/jurisdictions/drc</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/juridictions/rdc"/>
@@ -147,6 +164,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/juridictions/cote-d-ivoire</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/juridictions/cote-d-ivoire"/>
@@ -155,6 +173,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/en/jurisdictions/cote-d-ivoire</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/juridictions/cote-d-ivoire"/>
@@ -163,6 +182,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/juridictions/senegal</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/juridictions/senegal"/>
@@ -171,6 +191,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/en/jurisdictions/senegal</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/juridictions/senegal"/>
@@ -179,6 +200,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/juridictions/mali</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/juridictions/mali"/>
@@ -187,6 +209,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/en/jurisdictions/mali</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/juridictions/mali"/>
@@ -195,6 +218,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/juridictions/guinee</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/juridictions/guinee"/>
@@ -203,6 +227,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/en/jurisdictions/guinea</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/juridictions/guinee"/>
@@ -211,6 +236,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/juridictions/benin</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/juridictions/benin"/>
@@ -219,6 +245,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/en/jurisdictions/benin</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/juridictions/benin"/>
@@ -227,6 +254,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/juridictions/cameroun</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/juridictions/cameroun"/>
@@ -235,6 +263,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/en/jurisdictions/cameroon</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/juridictions/cameroun"/>
@@ -243,6 +272,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/juridictions/gabon</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/juridictions/gabon"/>
@@ -251,6 +281,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/en/jurisdictions/gabon</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/juridictions/gabon"/>
@@ -259,6 +290,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/juridictions/republique-du-congo</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/juridictions/republique-du-congo"/>
@@ -267,6 +299,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/en/jurisdictions/republic-of-the-congo</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/juridictions/republique-du-congo"/>
@@ -275,6 +308,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/juridictions/centrafrique</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/juridictions/centrafrique"/>
@@ -283,6 +317,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/en/jurisdictions/central-african-republic</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/juridictions/centrafrique"/>
@@ -291,6 +326,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/juridictions/burkina-faso</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/juridictions/burkina-faso"/>
@@ -299,6 +335,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/en/jurisdictions/burkina-faso</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/juridictions/burkina-faso"/>
@@ -307,6 +344,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/juridictions/niger</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/juridictions/niger"/>
@@ -315,6 +353,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/en/jurisdictions/niger</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/juridictions/niger"/>
@@ -323,6 +362,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/juridictions/togo</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/juridictions/togo"/>
@@ -331,6 +371,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/en/jurisdictions/togo</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/juridictions/togo"/>
@@ -339,6 +380,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/juridictions/guinee-bissau</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/juridictions/guinee-bissau"/>
@@ -347,6 +389,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/en/jurisdictions/guinea-bissau</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/juridictions/guinee-bissau"/>
@@ -355,6 +398,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/juridictions/tchad</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/juridictions/tchad"/>
@@ -363,6 +407,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/en/jurisdictions/chad</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/juridictions/tchad"/>
@@ -371,6 +416,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/juridictions/guinee-equatoriale</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/juridictions/guinee-equatoriale"/>
@@ -379,6 +425,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/en/jurisdictions/equatorial-guinea</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/juridictions/guinee-equatoriale"/>
@@ -387,6 +434,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/juridictions/comores</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/juridictions/comores"/>
@@ -395,6 +443,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/en/jurisdictions/comoros</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/juridictions/comores"/>
@@ -403,6 +452,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/contact</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/contact"/>
@@ -411,6 +461,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/en/contact</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/contact"/>
@@ -419,6 +470,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/faq</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/faq"/>
@@ -427,6 +479,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.6</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/en/faq</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/faq"/>
@@ -435,6 +488,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.6</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/blog/articles</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/blog/articles"/>
@@ -443,6 +497,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/en/blog/articles</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/blog/articles"/>
@@ -451,6 +506,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/blog/newsletter</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/blog/newsletter"/>
@@ -458,6 +514,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.8</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/cgu</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/cgu"/>
@@ -466,6 +523,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.3</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/en/terms</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/cgu"/>
@@ -474,6 +532,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.3</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/confidentialite</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/confidentialite"/>
@@ -482,6 +541,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.3</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/en/privacy</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/confidentialite"/>
@@ -491,7 +551,6 @@
         <priority>0.3</priority>
     </url>
 
-    <!-- Articles du blog -->
     <url>
         <loc>https://www.legomnia.com/blog/articles/afrique-droit-robotique-drones-humanoides</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/blog/articles/afrique-droit-robotique-drones-humanoides"/>
@@ -499,6 +558,7 @@
         <lastmod>2026-12-11</lastmod>
         <priority>0.7</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/blog/articles/ohada-33-ans-histoire-defis-droit-des-affaires</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/blog/articles/ohada-33-ans-histoire-defis-droit-des-affaires"/>
@@ -506,54 +566,55 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.7</priority>
     </url>
-    <url>
-        <loc>https://www.legomnia.com/blog/articles/intellectual-property-and-data-protection</loc>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/blog/articles/intellectual-property-and-data-protection"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.legomnia.com/blog/articles/intellectual-property-and-data-protection"/>
-        <lastmod>2026-12-01</lastmod>
-        <priority>0.7</priority>
-    </url>
+
     <url>
         <loc>https://www.legomnia.com/blog/articles/quand-l-intelligence-artificielle-met-le-droit-au-service-du-developpement-durable-en-afrique-francophone</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/blog/articles/quand-l-intelligence-artificielle-met-le-droit-au-service-du-developpement-durable-en-afrique-francophone"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.legomnia.com/blog/articles/quand-l-intelligence-artificielle-met-le-droit-au-service-du-developpement-durable-en-afrique-francophone"/>
-        <lastmod>2026-12-01</lastmod>
-        <priority>0.7</priority>
-    </url>
-    <url>
-        <loc>https://www.legomnia.com/en/blog/articles/quand-l-intelligence-artificielle-met-le-droit-au-service-du-developpement-durable-en-afrique-francophone</loc>
         <xhtml:link rel="alternate" hreflang="en" href="https://www.legomnia.com/en/blog/articles/quand-l-intelligence-artificielle-met-le-droit-au-service-du-developpement-durable-en-afrique-francophone"/>
-        <lastmod>2026-12-01</lastmod>
-        <priority>0.7</priority>
-    </url>
-    <url>
-        <loc>https://www.legomnia.com/blog/articles/gestion-electronique-des-documents</loc>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/blog/articles/gestion-electronique-des-documents"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.legomnia.com/blog/articles/gestion-electronique-des-documents"/>
-        <lastmod>2026-12-01</lastmod>
-        <priority>0.7</priority>
-    </url>
-    <url>
-        <loc>https://www.legomnia.com/en/blog/articles/gestion-electronique-des-documents</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://www.legomnia.com/en/blog/articles/gestion-electronique-des-documents"/>
-        <lastmod>2026-12-01</lastmod>
-        <priority>0.7</priority>
-    </url>
-    <url>
-        <loc>https://www.legomnia.com/blog/articles/the-ai-platform-revolutionizing-access-to-lawlin-francophone-africa</loc>
-        <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/blog/articles/the-ai-platform-revolutionizing-access-to-lawlin-francophone-africa"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.legomnia.com/blog/articles/the-ai-platform-revolutionizing-access-to-lawlin-francophone-africa"/>
-        <lastmod>2026-12-01</lastmod>
-        <priority>0.7</priority>
-    </url>
-    <url>
-        <loc>https://www.legomnia.com/en/blog/articles/the-ai-platform-revolutionizing-access-to-lawlin-francophone-africa</loc>
-        <xhtml:link rel="alternate" hreflang="en" href="https://www.legomnia.com/en/blog/articles/the-ai-platform-revolutionizing-access-to-lawlin-francophone-africa"/>
-        <lastmod>2026-12-01</lastmod>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.legomnia.com/blog/articles/quand-l-intelligence-artificielle-met-le-droit-au-service-du-developpement-durable-en-afrique-francophone"/>
+        <lastmod>2026-12-21</lastmod>
         <priority>0.7</priority>
     </url>
 
-    <!-- Revue de presse (newsletter) -->
+    <url>
+        <loc>https://www.legomnia.com/en/blog/articles/quand-l-intelligence-artificielle-met-le-droit-au-service-du-developpement-durable-en-afrique-francophone</loc>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/blog/articles/quand-l-intelligence-artificielle-met-le-droit-au-service-du-developpement-durable-en-afrique-francophone"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.legomnia.com/en/blog/articles/quand-l-intelligence-artificielle-met-le-droit-au-service-du-developpement-durable-en-afrique-francophone"/>
+        <lastmod>2026-12-21</lastmod>
+        <priority>0.7</priority>
+    </url>
+
+    <url>
+        <loc>https://www.legomnia.com/blog/articles/gestion-electronique-des-documents</loc>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/blog/articles/gestion-electronique-des-documents"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.legomnia.com/en/blog/articles/gestion-electronique-des-documents"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.legomnia.com/blog/articles/gestion-electronique-des-documents"/>
+        <lastmod>2026-12-21</lastmod>
+        <priority>0.7</priority>
+    </url>
+
+    <url>
+        <loc>https://www.legomnia.com/en/blog/articles/gestion-electronique-des-documents</loc>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/blog/articles/gestion-electronique-des-documents"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.legomnia.com/en/blog/articles/gestion-electronique-des-documents"/>
+        <lastmod>2026-12-21</lastmod>
+        <priority>0.7</priority>
+    </url>
+
+    <url>
+        <loc>https://www.legomnia.com/en/blog/articles/intellectual-property-and-data-protection</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.legomnia.com/en/blog/articles/intellectual-property-and-data-protection"/>
+        <lastmod>2026-12-21</lastmod>
+        <priority>0.7</priority>
+    </url>
+
+    <url>
+        <loc>https://www.legomnia.com/en/blog/articles/the-ai-platform-revolutionizing-access-to-lawlin-francophone-africa</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.legomnia.com/en/blog/articles/the-ai-platform-revolutionizing-access-to-lawlin-francophone-africa"/>
+        <lastmod>2026-12-21</lastmod>
+        <priority>0.7</priority>
+    </url>
+
     <url>
         <loc>https://www.legomnia.com/newsletter/numero-2/</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/newsletter/numero-2/"/>
@@ -561,6 +622,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.6</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/newsletter/numero-3/</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/newsletter/numero-3/"/>
@@ -568,6 +630,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.6</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/newsletter/numero-4/</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/newsletter/numero-4/"/>
@@ -575,6 +638,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.6</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/newsletter/numero-5/</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/newsletter/numero-5/"/>
@@ -582,6 +646,7 @@
         <lastmod>2026-12-01</lastmod>
         <priority>0.6</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/newsletter/numero-7/</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/newsletter/numero-7/"/>
@@ -589,6 +654,7 @@
         <lastmod>2026-12-14</lastmod>
         <priority>0.6</priority>
     </url>
+
     <url>
         <loc>https://www.legomnia.com/newsletter/numero-6/</loc>
         <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/newsletter/numero-6/"/>

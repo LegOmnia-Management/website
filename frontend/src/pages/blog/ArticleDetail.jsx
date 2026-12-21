@@ -20,6 +20,8 @@ const ArticleDetail = () => {
     const article = localizeArticle(rawArticle, lang);
     // Version anglaise sans traduction : la page affiche le texte français, on la retire de l'index (contenu dupliqué)
     const untranslatedEn = lang === 'en' && rawArticle && rawArticle.lang !== 'en' && !rawArticle.titleEn;
+    // Article rédigé en anglais, sans version française : sa page française affiche le texte anglais, on la retire de l'index
+    const englishOnlyFr = lang === 'fr' && rawArticle && rawArticle.lang === 'en';
     const content = localizeContent(articlesContent.find(c => c.slug === slug), lang);
 
     // recup index article en cours
@@ -50,7 +52,7 @@ const ArticleDetail = () => {
                 ogImage={article.ogImage || article.img}
                 ogType="article"
                 contentLang={article.lang}
-                noIndex={untranslatedEn}
+                noIndex={untranslatedEn || englishOnlyFr}
             />
 
             <script
