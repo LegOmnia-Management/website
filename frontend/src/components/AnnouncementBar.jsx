@@ -6,6 +6,7 @@ import '../assets/styles/announcementBar.css';
 import useLang from '../i18n/useLang';
 import { ROUTES } from '../i18n/routes';
 import { announcement } from '../data/publications';
+import LogoCndj from '../assets/img/logos/cndj.webp';
 
 const STORAGE_KEY = 'lg-announcement-closed';
 
@@ -38,8 +39,11 @@ const AnnouncementBar = () => {
     return (
         <aside className="announceBar" aria-label={pick(announcement.label)}>
             <Link className="announceBar__link" to={lp(announcement.href)}>
-                <span className="announceBar__label">{pick(announcement.label)}</span>
-                <span className="announceBar__text">{pick(announcement.text)}</span>
+                <span className="announceBar__logo"><img src={LogoCndj} alt="CNDJ" width="120" height="63" /></span>
+                <span className="announceBar__body">
+                    <span className="announceBar__label">{pick(announcement.label)}</span>
+                    <span className="announceBar__text">{pick(announcement.text)}</span>
+                </span>
                 <span className="announceBar__cta">{pick(announcement.cta)} <span aria-hidden="true">→</span></span>
             </Link>
             <button type="button" className="announceBar__close" onClick={close} aria-label={tr("Fermer l'annonce", "Close announcement")}>×</button>
