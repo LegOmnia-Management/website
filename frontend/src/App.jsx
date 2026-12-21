@@ -30,6 +30,7 @@ import Newsletter from './pages/blog/Newsletter';
 import ActualitePresse from './pages/blog/ActualitePresse';
 import Partenaires from './pages/blog/Partenaires';
 
+import AnnouncementBar from './components/AnnouncementBar';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import WebinarPopup from './components/WebinarPopup';
@@ -85,6 +86,7 @@ function App() {
         <BrowserRouter>
         <ScrollToTop />
         <LangSync />
+            <AnnouncementBar/>
             <Header/>
 
             <Routes>
