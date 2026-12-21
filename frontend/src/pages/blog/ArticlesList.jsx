@@ -7,9 +7,49 @@ import Art6 from '../../assets/img/blog/article6.webp';
 import Art2Illus1 from '../../assets/img/blog/article2_illustration1.png';
 import Art3Illus1 from '../../assets/img/blog/article3_illustration1.png';
 import Art3Illus2 from '../../assets/img/blog/article3_illustration2.png';
+import ArtCndj from '../../assets/img/blog/communique-cndj.webp';
+import ArtCndjEn from '../../assets/img/blog/communique-cndj-en.webp';
 import { chronoRobotiqueSvg } from './chronoRobotique';
 
 export const articles = [
+    {
+        id: 7,
+        // Communiqué de presse : affiché dans « Actualité et Presse » et « Partenaires »,
+        // pas dans la liste des articles du blog
+        press: true,
+        partner: true,
+        img: ArtCndj,
+        imgEn: ArtCndjEn,
+        ogImage: '/og/partenariat-cndj.jpg',
+        ogImageEn: '/og/partenariat-cndj-en.jpg',
+        alt: 'Annonce de partenariat : logo LegOmnia, X, logo du Centre National de Documentation Juridique (CNDJ)',
+        altEn: 'Partnership announcement: LegOmnia logo, X, logo of the National Centre for Legal Documentation (CNDJ)',
+        lang: 'fr',
+        category: [{
+            name: 'Communiqué de presse',
+            nameEn: 'Press release',
+            class: 'legaltech'
+        }, {
+            name: 'Partenariat',
+            nameEn: 'Partnership',
+            class: 'droit'
+        }],
+        title: 'Le CNDJ et LegOmnia s’associent pour la valorisation numérique de la jurisprudence ivoirienne',
+        titleEn: 'Côte d’Ivoire’s CNDJ and LegOmnia partner to bring Ivorian case law into the digital age',
+        slug: 'partenariat-legomnia-cndj-jurisprudence-ivoirienne',
+        seoTitle: 'Partenariat LegOmnia × CNDJ : la jurisprudence ivoirienne numérisée',
+        seoTitleEn: 'LegOmnia × CNDJ partnership: Ivorian case law goes digital',
+        seoDescription: 'Le Centre National de Documentation Juridique de Côte d’Ivoire et LegOmnia signent à Abidjan un accord pour structurer et rendre consultable la jurisprudence ivoirienne.',
+        seoDescriptionEn: 'Côte d’Ivoire’s National Centre for Legal Documentation and LegOmnia sign an agreement in Abidjan to structure Ivorian case law and make it searchable.',
+        recap: 'Le CNDJ et LegOmnia ont signé à Abidjan un accord qui ouvre la phase opérationnelle de leur partenariat : plusieurs centaines de milliers de décisions, plus de 22 juridictions, trente ans de fonds documentaire.',
+        recapEn: 'The CNDJ and LegOmnia have signed an agreement in Abidjan launching the operational phase of their partnership: several hundred thousand decisions, more than 22 courts, thirty years of records.',
+        author: 'LegOmnia',
+        date: '21 décembre 2026',
+        dateEn: '21 December 2026',
+        isoDate: '2026-12-21',
+        keywords: 'CNDJ, Centre National de Documentation Juridique, Côte d’Ivoire, jurisprudence ivoirienne, partenariat, souveraineté numérique, LegOmnia, OHADA',
+        time: '3 min'
+    },
     {
         id: 6,
         series: 'Série « Nouvelles frontières du droit » · Volet 1/4 : robotique',
@@ -171,6 +211,10 @@ export const localizeArticle = (article, lang) => {
         title: article.titleEn || article.title,
         recap: article.recapEn || article.recap,
         alt: article.altEn || article.alt,
+        img: article.imgEn || article.img,
+        ogImage: article.ogImageEn || article.ogImage,
+        seoTitle: article.seoTitleEn || (article.titleEn ? article.titleEn : article.seoTitle),
+        seoDescription: article.seoDescriptionEn || (article.recapEn ? article.recapEn : article.seoDescription),
         date: article.dateEn || article.date,
         lang: article.titleEn ? 'en' : article.lang,
         category: article.category.map(cat => ({ ...cat, name: cat.nameEn || cat.name })),
@@ -181,6 +225,74 @@ export const localizeContent = (content, lang) =>
     content && lang === 'en' && content.htmlEn ? { ...content, html: content.htmlEn } : content;
 
 export const articlesContent = [
+    {
+        id: 7,
+        slug: 'partenariat-legomnia-cndj-jurisprudence-ivoirienne',
+        html: (
+            <>
+                <p><strong>Abidjan, novembre 2026.</strong> Le Centre National de Documentation Juridique (CNDJ) de Côte d’Ivoire, placé sous la tutelle du ministère de la Justice et des Droits de l’Homme, et LegOmnia, legaltech spécialisée dans l’intelligence artificielle appliquée à la recherche juridique en Afrique francophone, ont signé à Abidjan un accord qui ouvre la phase opérationnelle de leur partenariat. Celui-ci porte sur la structuration et la valorisation numériques des décisions de justice ivoiriennes, au service d’un accès élargi au droit et d’une sécurité juridique renforcée dans l’espace OHADA.</p>
+                <p>La signature s’est tenue au siège du CNDJ, à Cocody, en présence de M. Bamba Nanourou, Magistrat Hors-Hiérarchie, Directeur général du CNDJ, et de M. Jean-Patrick Bertaud, cofondateur, Président de LegOmnia, ainsi que de M. Aboubacar Sanogo, Directeur technique du CNDJ, M. Konan Enselme Kouamé, Chef du Service Juridique et Gestionnaire du Patrimoine du CNDJ, et M. Nicaise Bidi, Chef du Département des Ressources Humaines du CNDJ.</p>
+                <h2>Un partenariat fondé sur la souveraineté des données</h2>
+                <p>L’accord organise la répartition des rôles entre les deux partenaires, dans le plein respect de la souveraineté numérique de l’État ivoirien :</p>
+                <ul>
+                    <li><strong>le CNDJ conserve la pleine maîtrise de ses données</strong> : la protection des données personnelles des justiciables est assurée en amont, sur le territoire national ;</li>
+                    <li><strong>LegOmnia apporte son expertise technologique</strong> pour structurer, enrichir et rendre la jurisprudence consultable avec un moteur de recherche performant ;</li>
+                    <li><strong>les deux partenaires conviennent d’un référentiel commun de qualité</strong>, afin de garantir la fiabilité et l’homogénéité de la base jurisprudentielle constituée.</li>
+                </ul>
+                <h2>Trente ans de jurisprudence, bientôt consultables</h2>
+                <p>Ce partenariat s’appuie sur la richesse du fonds documentaire du CNDJ, constitué depuis trente ans au plus près des juridictions ivoiriennes, qui rassemble plusieurs centaines de milliers de décisions de justice couvrant plus de 22 juridictions. Sa structuration numérique lui donnera une visibilité nouvelle, au service de l’ensemble de la communauté juridique.</p>
+                <p>Il permettra de rendre progressivement accessible, sous une forme structurée et protégée, la jurisprudence ivoirienne aux magistrats, avocats, juristes d’entreprise, universitaires et citoyens. Il contribue à la sécurité juridique, à la transparence de l’action judiciaire et à l’amélioration du climat des affaires.</p>
+                <h2>Déclarations</h2>
+                <blockquote>
+                    <p>« Ce partenariat avec LegOmnia constitue une avancée importante dans la dynamique de modernisation du Centre National de Documentation Juridique. Il traduit notre volonté de mobiliser les opportunités offertes par l’intelligence artificielle au service du traitement, de la valorisation et de la diffusion de l’information juridique. À travers cette collaboration, nous entendons renforcer l’accessibilité et l’exploitation de notre patrimoine jurisprudentiel, tout en veillant au respect des exigences de protection des données à caractère personnel. Cette initiative participe ainsi à notre ambition de faire du CNDJ un acteur de référence de l’innovation documentaire et de l’accès au droit en Côte d’Ivoire et dans l’espace francophone. »</p>
+                    <p><strong>Bamba Nanourou</strong>, Directeur général du CNDJ</p>
+                </blockquote>
+                <blockquote>
+                    <p>« Cette signature marque une étape décisive. Elle démontre qu’innovation et souveraineté numérique vont de pair. Nous sommes fiers d’accompagner le CNDJ dans sa mission d’accès au droit. En valorisant son fonds jurisprudentiel, ce partenariat enrichit significativement notre base et conforte notre ambition de bâtir, avec les institutions, une référence de l’information juridique en Afrique francophone. »</p>
+                    <p><strong>Jean-Patrick Bertaud</strong>, cofondateur, Président-Directeur général de LegOmnia</p>
+                </blockquote>
+                <h2>À propos du CNDJ</h2>
+                <p>Créé en 1995, le Centre National de Documentation Juridique est un établissement public placé sous la tutelle du ministère de la Justice et des Droits de l’Homme de Côte d’Ivoire. Il a pour mission de collecter, conserver et diffuser l’information juridique nationale : législation, réglementation et jurisprudence.</p>
+                <h2>À propos de LegOmnia</h2>
+                <p>LegOmnia est la plateforme d’intelligence artificielle de recherche juridique dédiée à l’Afrique francophone. Elle centralise les données juridiques de 17 pays (OHADA, UEMOA, CEDEAO, CEMAC, UA) au service des professionnels du droit et des entreprises. LegOmnia accompagne également les États dans la numérisation, la structuration et la diffusion sécurisée de leurs décisions de justice, dans le respect de leur souveraineté numérique. Implantée à Paris et New York.</p>
+                <p><strong>Contact presse</strong> : Jean-Patrick Bertaud, Président, <a href="mailto:jp.bertaud@legomnia.com">jp.bertaud@legomnia.com</a><br/>
+                <strong>Contact général</strong> : <a href="mailto:contact@legomnia.com">contact@legomnia.com</a></p>
+                <p><a href="/presse/communique-partenariat-legomnia-cndj.pdf" target="_blank" rel="noopener noreferrer">Télécharger le communiqué de presse (PDF)</a> · <a href="/contact">Demander une démo</a></p>
+            </>
+        ),
+        htmlEn: (
+            <>
+                <p><strong>Abidjan, November 2026.</strong> Côte d’Ivoire’s National Centre for Legal Documentation (Centre National de Documentation Juridique, CNDJ), which operates under the authority of the Ministry of Justice and Human Rights, and LegOmnia, a legal tech company specialising in artificial intelligence for legal research in French-speaking Africa, have signed an agreement in Abidjan launching the operational phase of their partnership. The partnership covers the digital structuring and enhancement of Ivorian court decisions, to broaden access to the law and strengthen legal certainty across the OHADA region.</p>
+                <p>The signing took place at the CNDJ’s headquarters in Cocody, in the presence of Mr Bamba Nanourou, Magistrat Hors-Hiérarchie (senior judge of the highest grade) and Director General of the CNDJ, and Mr Jean-Patrick Bertaud, co-founder and Chairman of LegOmnia, together with Mr Aboubacar Sanogo, Technical Director of the CNDJ, Mr Konan Enselme Kouamé, Head of Legal Affairs and Asset Manager of the CNDJ, and Mr Nicaise Bidi, Head of Human Resources of the CNDJ.</p>
+                <h2>A partnership built on data sovereignty</h2>
+                <p>The agreement sets out each partner’s role, in full respect of the digital sovereignty of the Ivorian State:</p>
+                <ul>
+                    <li><strong>the CNDJ retains full control of its data</strong>: the personal data of litigants is protected upstream, within national territory;</li>
+                    <li><strong>LegOmnia contributes its technological expertise</strong> to structure and enrich the case law and make it searchable through a powerful search engine;</li>
+                    <li><strong>the two partners agree on a shared quality framework</strong>, to ensure the reliability and consistency of the resulting case-law database.</li>
+                </ul>
+                <h2>Thirty years of case law, soon within reach</h2>
+                <p>The partnership builds on the wealth of the CNDJ’s collection, assembled over thirty years in close contact with the Ivorian courts, which brings together several hundred thousand court decisions from more than 22 courts. Digital structuring will give this collection new visibility, for the benefit of the whole legal community.</p>
+                <p>Ivorian case law will gradually become accessible, in a structured and protected form, to judges, lawyers, in-house counsel, academics and citizens. The partnership contributes to legal certainty, to the transparency of the justice system and to a better business climate.</p>
+                <h2>Statements</h2>
+                <blockquote>
+                    <p>“This partnership with LegOmnia marks an important step forward in the modernisation of the National Centre for Legal Documentation. It reflects our determination to harness the opportunities offered by artificial intelligence for the processing, enhancement and dissemination of legal information. Through this collaboration, we intend to improve the accessibility and use of our case-law heritage, while ensuring compliance with personal data protection requirements. This initiative is part of our ambition to make the CNDJ a leading player in documentary innovation and access to law in Côte d’Ivoire and across the French-speaking world.”</p>
+                    <p><strong>Bamba Nanourou</strong>, Director General of the CNDJ</p>
+                </blockquote>
+                <blockquote>
+                    <p>“This signing marks a decisive milestone. It shows that innovation and digital sovereignty go hand in hand. We are proud to support the CNDJ in its mission to provide access to law. By bringing its case-law collection to life, this partnership significantly enriches our database and reinforces our ambition to build, together with institutions, a benchmark for legal information in French-speaking Africa.”</p>
+                    <p><strong>Jean-Patrick Bertaud</strong>, co-founder, Chairman and CEO of LegOmnia</p>
+                </blockquote>
+                <h2>About the CNDJ</h2>
+                <p>Established in 1995, the National Centre for Legal Documentation (CNDJ) is a public institution under the authority of the Ministry of Justice and Human Rights of Côte d’Ivoire. Its mission is to collect, preserve and disseminate national legal information: legislation, regulations and case law.</p>
+                <h2>About LegOmnia</h2>
+                <p>LegOmnia is the AI-powered legal research platform dedicated to French-speaking Africa. It brings together legal data from 17 countries (OHADA, WAEMU, ECOWAS, CEMAC, AU) for legal professionals and businesses. LegOmnia also supports governments in digitising, structuring and securely publishing their court decisions, in full respect of their digital sovereignty. Offices in Paris and New York.</p>
+                <p><strong>Press contact</strong>: Jean-Patrick Bertaud, Chairman, <a href="mailto:jp.bertaud@legomnia.com">jp.bertaud@legomnia.com</a><br/>
+                <strong>General enquiries</strong>: <a href="mailto:contact@legomnia.com">contact@legomnia.com</a></p>
+                <p><a href="/presse/press-release-legomnia-cndj-partnership.pdf" target="_blank" rel="noopener noreferrer">Download the press release (PDF)</a> · <a href="/en/contact">Request a demo</a></p>
+            </>
+        ),
+    },
     {
         id: 6,
         slug: 'afrique-droit-robotique-drones-humanoides',

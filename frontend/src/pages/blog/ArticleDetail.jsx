@@ -22,17 +22,23 @@ const ArticleDetail = () => {
     const untranslatedEn = lang === 'en' && rawArticle && rawArticle.lang !== 'en' && !rawArticle.titleEn;
     const content = localizeContent(articlesContent.find(c => c.slug === slug), lang);
 
+    // communiqué de presse : rattaché à « Actualité et Presse », navigation entre communiqués
+    const isPress = !!rawArticle?.press;
+    const parentPath = isPress ? "/blog/actualite-presse" : "/blog/articles";
+    const parentName = isPress ? tr("Actualité et Presse", "News and Press") : "Articles";
+    const siblings = articles.filter(a => !!a.press === isPress);
+
     // recup index article en cours
-    const currentIndex = articles.findIndex(a => a.slug === slug);
+    const currentIndex = siblings.findIndex(a => a.slug === slug);
 
     // recup article precedent
     const previousArticle = currentIndex > 0
-        ? articles[currentIndex - 1]
+        ? siblings[currentIndex - 1]
         : null;
 
     // recup article suivant
-    const nextArticle = currentIndex > -1 && currentIndex < articles.length - 1
-        ? articles[currentIndex + 1]
+    const nextArticle = currentIndex > -1 && currentIndex < siblings.length - 1
+        ? siblings[currentIndex + 1]
         : null;
     
     // article introuvable -> redirection vers la liste
@@ -61,7 +67,7 @@ const ArticleDetail = () => {
                         "@type": "BreadcrumbList",
                         "itemListElement": [
                             { "@type": "ListItem", "position": 1, "name": tr("Accueil", "Home"), "item": `https://www.legomnia.com${lp("/")}` },
-                            { "@type": "ListItem", "position": 2, "name": "Articles", "item": `https://www.legomnia.com${lp("/blog/articles")}` },
+                            { "@type": "ListItem", "position": 2, "name": parentName, "item": `https://www.legomnia.com${lp(parentPath)}` },
                             { "@type": "ListItem", "position": 3, "name": article.title, "item": `https://www.legomnia.com${lp(`/blog/articles/${article.slug}`)}` }
                         ]
                     })
@@ -73,7 +79,7 @@ const ArticleDetail = () => {
                 dangerouslySetInnerHTML={{
                     __html: JSON.stringify({
                         "@context": "https://schema.org",
-                        "@type": "BlogPosting",
+                        "@type": isPress ? "NewsArticle" : "BlogPosting",
                         "headline": article.title,
                         "description": article.seoDescription || article.recap,
                         "image": article.img,
@@ -108,11 +114,11 @@ const ArticleDetail = () => {
                     {/* Breadcrumb */}
                     <section className="breadcrumb">
                         <nav aria-label={tr("Fil d'Ariane", "Breadcrumb")}>
-                            <Link to={lp("/")}>{tr("Accueil", "Home")}</Link> {'>'} <Link to={lp("/blog/articles")}>Articles</Link> {'>'} <span>{article.title}</span>
+                            <Link to={lp("/")}>{tr("Accueil", "Home")}</Link> {'>'} <Link to={lp(parentPath)}>{parentName}</Link> {'>'} <span>{article.title}</span>
                         </nav>
                     </section>
                 
-                    <Link to={lp("/blog/articles")} className="detail__backLink">{tr("Retour à la liste des articles", "Back to all articles")}</Link>
+                    <Link to={lp(parentPath)} className="detail__backLink">{isPress ? tr("Retour aux communiqués", "Back to press releases") : tr("Retour à la liste des articles", "Back to all articles")}</Link>
                     <header className="detail__header">
                         <img className="" src={article.img} alt={article.alt} loading="eager" fetchpriority="high" />
                         <div>
@@ -157,7 +163,7 @@ const ArticleDetail = () => {
                             to={lp(`/blog/articles/${previousArticle.slug}`)}
                             className="detail__previous"
                         >
-                            {tr("Article précédent", "Previous article")}
+                            {isPress ? tr("Communiqué précédent", "Previous release") : tr("Article précédent", "Previous article")}
                         </Link>
                         )}
 
@@ -166,7 +172,7 @@ const ArticleDetail = () => {
                             to={lp(`/blog/articles/${nextArticle.slug}`)}
                             className="detail__next"
                         >
-                            {tr("Article suivant", "Next article")}
+                            {isPress ? tr("Communiqué suivant", "Next release") : tr("Article suivant", "Next article")}
                         </Link>
                         )}
                 </div>

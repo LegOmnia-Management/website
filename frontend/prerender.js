@@ -68,6 +68,8 @@ const STATIC_ROUTES = [
     '/blog/ressources',                                    // blog/Ressources.jsx
     '/blog/webinaires',                                    // blog/Webinaires.jsx
     '/blog/newsletter',                                    // blog/Newsletter.jsx
+    '/blog/actualite-presse',                              // blog/ActualitePresse.jsx
+    '/blog/partenaires',                                   // blog/Partenaires.jsx
     '/cgu',                                                // Cgu.jsx
     '/confidentialite',                                    // Confidentialite.jsx
     // Pages en noindex : prérendues quand même, sinon nginx répondrait 404

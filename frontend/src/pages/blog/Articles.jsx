@@ -54,7 +54,7 @@ const Articles = () => {
                 <div className="container">
                     <div className="articles__content--list">
                         {
-                            articles.map(item => localizeArticle(item, lang)).map(article => (
+                            articles.filter(item => !item.press).map(item => localizeArticle(item, lang)).map(article => (
                                 <Link to={lp(`/blog/articles/${article.slug}`)} className='articles__card--link' key={article.id}>
                                     <article className='articles__card' lang={article.lang}>
                                         <img className="articles__card--img" src={article.img} alt={article.alt} style={article.imgPosition ? { objectPosition: article.imgPosition } : undefined} />

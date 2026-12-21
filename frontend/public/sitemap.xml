@@ -491,6 +491,56 @@
         <priority>0.3</priority>
     </url>
 
+    <!-- Actualité et Presse, Partenaires -->
+    <url>
+        <loc>https://www.legomnia.com/blog/actualite-presse</loc>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/blog/actualite-presse"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.legomnia.com/en/blog/news-press"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.legomnia.com/blog/actualite-presse"/>
+        <lastmod>2026-12-21</lastmod>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://www.legomnia.com/en/blog/news-press</loc>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/blog/actualite-presse"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.legomnia.com/en/blog/news-press"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.legomnia.com/blog/actualite-presse"/>
+        <lastmod>2026-12-21</lastmod>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://www.legomnia.com/blog/partenaires</loc>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/blog/partenaires"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.legomnia.com/en/blog/partners"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.legomnia.com/blog/partenaires"/>
+        <lastmod>2026-12-21</lastmod>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://www.legomnia.com/en/blog/partners</loc>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/blog/partenaires"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.legomnia.com/en/blog/partners"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.legomnia.com/blog/partenaires"/>
+        <lastmod>2026-12-21</lastmod>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://www.legomnia.com/blog/articles/partenariat-legomnia-cndj-jurisprudence-ivoirienne</loc>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/blog/articles/partenariat-legomnia-cndj-jurisprudence-ivoirienne"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.legomnia.com/en/blog/articles/partenariat-legomnia-cndj-jurisprudence-ivoirienne"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.legomnia.com/blog/articles/partenariat-legomnia-cndj-jurisprudence-ivoirienne"/>
+        <lastmod>2026-12-21</lastmod>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.legomnia.com/en/blog/articles/partenariat-legomnia-cndj-jurisprudence-ivoirienne</loc>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://www.legomnia.com/blog/articles/partenariat-legomnia-cndj-jurisprudence-ivoirienne"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.legomnia.com/en/blog/articles/partenariat-legomnia-cndj-jurisprudence-ivoirienne"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.legomnia.com/blog/articles/partenariat-legomnia-cndj-jurisprudence-ivoirienne"/>
+        <lastmod>2026-12-21</lastmod>
+        <priority>0.7</priority>
+    </url>
+
     <!-- Articles du blog -->
     <url>
         <loc>https://www.legomnia.com/blog/articles/afrique-droit-robotique-drones-humanoides</loc>

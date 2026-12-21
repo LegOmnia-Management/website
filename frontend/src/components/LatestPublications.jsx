@@ -14,7 +14,7 @@ import { latestWebinar, latestPressRelease, latestResource } from '../data/publi
 const LatestPublications = () => {
     const { lang, lp, tr } = useLang();
 
-    const article = localizeArticle(articles[0], lang);
+    const article = localizeArticle(articles.find(a => !a.press), lang);
     const pick = (field) => field?.[lang] ?? field?.fr;
 
     // une rubrique sans publication n'est pas affichée
