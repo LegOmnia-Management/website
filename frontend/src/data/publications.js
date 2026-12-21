@@ -33,3 +33,19 @@ export const latestPressRelease = {
     img: CommuniqueCndj,
 };
 export const latestResource = null;
+
+/**
+ * Bandeau d'annonce affiché au-dessus du menu, sur la page d'accueil.
+ * Mettre `null` pour le retirer. `id` sert à mémoriser la fermeture :
+ * le changer pour réafficher le bandeau aux visiteurs qui l'ont fermé.
+ */
+export const announcement = {
+    id: 'partenariat-cndj-2026-12',
+    label: { fr: 'Annonce', en: 'Announcement' },
+    text: {
+        fr: 'LegOmnia et le CNDJ s’associent pour la valorisation numérique de la jurisprudence ivoirienne',
+        en: 'LegOmnia and Côte d’Ivoire’s CNDJ partner to bring Ivorian case law into the digital age',
+    },
+    cta: { fr: 'Lire le communiqué', en: 'Read the release' },
+    href: '/blog/articles/partenariat-legomnia-cndj-jurisprudence-ivoirienne',
+};
