@@ -487,3 +487,16 @@
     font-style: italic;
     margin-top: 1rem;
 }
+
+/* Citations (communiqués de presse) */
+.detail__content--text blockquote {
+    margin: 2.4rem 0;
+    padding: 1.6rem 2.4rem;
+    border-left: 3px solid var(--violetDark);
+    background: rgba(74, 15, 157, 0.05);
+
+    & p:last-child {
+        margin-bottom: 0;
+        color: var(--text2);
+    }
+}
