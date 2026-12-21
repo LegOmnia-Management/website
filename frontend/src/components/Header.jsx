@@ -120,19 +120,21 @@ const Header = () => {
                             </ul>
                         </li>
 
-                        {/* blog */}
+                        {/* actualité */}
                         <li>
-                            <button 
+                            <button
                                 onClick={ () => toggleMenu('blog') }
                                 className={`link has-sublist ${menuOpen === 'blog' ? 'open' : ''}`}
-                            >Blog</button>
+                            >{txt.news}</button>
 
-                            {/* submenu blog */}
+                            {/* submenu actualité */}
                             <ul className='header__nav--sublist'>
                                 <li><Link className='sublink' to={lp("/blog/articles")}>{txt.articles}</Link></li>
                                 <li><Link className='sublink' to={lp("/blog/webinaires")}>{txt.webinars}</Link></li>
                                 <li><Link className='sublink' to={lp("/blog/ressources")}>{txt.resources}</Link></li>
                                 <li><Link className='sublink' to={lp("/blog/newsletter")}>{txt.newsletter}</Link></li>
+                                <li><Link className='sublink' to={lp("/blog/actualite-presse")}>{txt.pressNews}</Link></li>
+                                <li><Link className='sublink' to={lp("/blog/partenaires")}>{txt.partners}</Link></li>
                             </ul>
                         </li>
 
@@ -156,7 +158,7 @@ const Header = () => {
                     {/* Connexion / Inscription masqués pendant la phase de liste d'attente
                     <a href="https://app.beta.legomnia.com/login" className='ui__btn' target="_blank">Connexion</a>
                     <a href="https://app.beta.legomnia.com/signup" className='ui__btn' target="_blank">Inscription</a> */}
-                    <Link to={lp("/liste-attente")} className='ui__btn'>{txt.waitlist}</Link>
+                    <Link to={lp("/contact")} className='ui__btn'>{txt.demo}</Link>
 
                     {/* langue */}
                     <div className='header__lang' role="group" aria-label={txt.langLabel}>

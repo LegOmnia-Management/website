@@ -27,7 +27,10 @@ import Article from './pages/blog/ArticleDetail';
 import Ressources from './pages/blog/Ressources';
 import Webinaires from './pages/blog/Webinaires';
 import Newsletter from './pages/blog/Newsletter';
+import ActualitePresse from './pages/blog/ActualitePresse';
+import Partenaires from './pages/blog/Partenaires';
 
+import AnnouncementBar from './components/AnnouncementBar';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import WebinarPopup from './components/WebinarPopup';
@@ -70,6 +73,8 @@ const PAGES = [
     { route: ROUTES.ressources, element: <Ressources/> },
     { route: ROUTES.webinaires, element: <Webinaires/> },
     { route: ROUTES.newsletter, element: <Newsletter/> },
+    { route: ROUTES.presse, element: <ActualitePresse/> },
+    { route: ROUTES.partenaires, element: <Partenaires/> },
 ];
 
 function App() {
@@ -81,6 +86,7 @@ function App() {
         <BrowserRouter>
         <ScrollToTop />
         <LangSync />
+            <AnnouncementBar/>
             <Header/>
 
             <Routes>

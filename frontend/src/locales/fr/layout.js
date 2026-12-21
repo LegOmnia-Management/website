@@ -11,8 +11,11 @@ export default {
         webinars: 'Webinaires',
         resources: 'Ressources',
         newsletter: 'Newsletter',
+        news: 'Actualité',
+        pressNews: 'Actualité et Presse',
+        partners: 'Partenaires',
         contact: 'Nous contacter',
-        waitlist: "Inscription sur liste d'attente",
+        demo: 'Demander une démo',
         langLabel: 'Choisir la langue',
     },
     footer: {

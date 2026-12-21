@@ -10,7 +10,7 @@ import { ROUTES } from '../i18n/routes';
 import { translateApiErrors } from '../i18n/apiErrors';
 
 // petit délai pour laisser la page s'afficher avant la pop-up
-const OPEN_DELAY = 400;
+const OPEN_DELAY = 6000; // laisse le temps de voir le bandeau d’annonce de l’accueil
 
 // inscription à la démo (Demio), proposée une fois l'adresse confirmée
 const DEMO_URL = 'https://my.demio.com/ref/MA04Nn3j5lVC2YMG';

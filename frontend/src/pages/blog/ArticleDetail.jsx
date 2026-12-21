@@ -1,3 +1,4 @@
+import { useEffect, useRef, useState } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
 
 import '../../assets/styles/general.css';
@@ -14,6 +15,15 @@ const ArticleDetail = () => {
     // recup slug article en cours
     const { slug } = useParams();
     const { lang, lp, tr } = useLang();
+    const [isPortrait, setIsPortrait] = useState(false);
+    const coverRef = useRef(null);
+    const checkPortrait = (img) => setIsPortrait(img.naturalHeight > img.naturalWidth * 0.75);
+
+    // image déjà en cache : onLoad a pu se déclencher avant React
+    useEffect(() => {
+        const img = coverRef.current;
+        if (img?.complete && img.naturalWidth) checkPortrait(img);
+    }, [slug]);
 
     // recup article en cours (dans la langue du site si une traduction existe)
     const rawArticle = articles.find(a => a.slug === slug);
@@ -22,17 +32,23 @@ const ArticleDetail = () => {
     const untranslatedEn = lang === 'en' && rawArticle && rawArticle.lang !== 'en' && !rawArticle.titleEn;
     const content = localizeContent(articlesContent.find(c => c.slug === slug), lang);
 
+    // communiqué de presse : rattaché à « Actualité et Presse », navigation entre communiqués
+    const isPress = !!rawArticle?.press;
+    const parentPath = isPress ? "/blog/actualite-presse" : "/blog/articles";
+    const parentName = isPress ? tr("Actualité et Presse", "News and Press") : "Articles";
+    const siblings = articles.filter(a => !!a.press === isPress);
+
     // recup index article en cours
-    const currentIndex = articles.findIndex(a => a.slug === slug);
+    const currentIndex = siblings.findIndex(a => a.slug === slug);
 
     // recup article precedent
     const previousArticle = currentIndex > 0
-        ? articles[currentIndex - 1]
+        ? siblings[currentIndex - 1]
         : null;
 
     // recup article suivant
-    const nextArticle = currentIndex > -1 && currentIndex < articles.length - 1
-        ? articles[currentIndex + 1]
+    const nextArticle = currentIndex > -1 && currentIndex < siblings.length - 1
+        ? siblings[currentIndex + 1]
         : null;
     
     // article introuvable -> redirection vers la liste
@@ -61,7 +77,7 @@ const ArticleDetail = () => {
                         "@type": "BreadcrumbList",
                         "itemListElement": [
                             { "@type": "ListItem", "position": 1, "name": tr("Accueil", "Home"), "item": `https://www.legomnia.com${lp("/")}` },
-                            { "@type": "ListItem", "position": 2, "name": "Articles", "item": `https://www.legomnia.com${lp("/blog/articles")}` },
+                            { "@type": "ListItem", "position": 2, "name": parentName, "item": `https://www.legomnia.com${lp(parentPath)}` },
                             { "@type": "ListItem", "position": 3, "name": article.title, "item": `https://www.legomnia.com${lp(`/blog/articles/${article.slug}`)}` }
                         ]
                     })
@@ -73,7 +89,7 @@ const ArticleDetail = () => {
                 dangerouslySetInnerHTML={{
                     __html: JSON.stringify({
                         "@context": "https://schema.org",
-                        "@type": "BlogPosting",
+                        "@type": isPress ? "NewsArticle" : "BlogPosting",
                         "headline": article.title,
                         "description": article.seoDescription || article.recap,
                         "image": article.img,
@@ -108,32 +124,46 @@ const ArticleDetail = () => {
                     {/* Breadcrumb */}
                     <section className="breadcrumb">
                         <nav aria-label={tr("Fil d'Ariane", "Breadcrumb")}>
-                            <Link to={lp("/")}>{tr("Accueil", "Home")}</Link> {'>'} <Link to={lp("/blog/articles")}>Articles</Link> {'>'} <span>{article.title}</span>
+                            <Link to={lp("/")}>{tr("Accueil", "Home")}</Link> {'>'} <Link to={lp(parentPath)}>{parentName}</Link> {'>'} <span>{article.title}</span>
                         </nav>
                     </section>
                 
-                    <Link to={lp("/blog/articles")} className="detail__backLink">{tr("Retour à la liste des articles", "Back to all articles")}</Link>
-                    <header className="detail__header">
-                        <img className="" src={article.img} alt={article.alt} loading="eager" fetchpriority="high" />
-                        <div>
-                            <p>
-                                {
-                                    article.category.map((cat, index) => (
-                                        <span className={`detail__header--category ${cat.class}`} key={index}>{cat.name}</span>
-                                    ))
-                                }
-                            </p>
-                            {article.series && <p className="detail__header--series">{article.series}</p>}
-                            <h1>{article.title}</h1>
-                            <p className="detail__header--resume">{article.recap}</p>
-                            {article.seriesIntro && <p className="detail__header--seriesIntro">{article.seriesIntro}</p>}
-                            <p className="detail__header--footer">
-                                <span className="card__footer--author">{article.author}</span>
-                                <span className="card__footer--date">{article.date}</span>
-                                <span className="card__footer--time">{article.time}</span>
-                            </p>
+                    <Link to={lp(parentPath)} className="detail__backLink">{isPress ? tr("Retour aux communiqués", "Back to press releases") : tr("Retour à la liste des articles", "Back to all articles")}</Link>
+                    <div className="detail__head">
+                        <p className="detail__head--label">
+                            {article.category.map((cat, index) => (
+                                <span className={`detail__head--category ${cat.class}`} key={index}>{cat.name}</span>
+                            ))}
+                        </p>
+                        {article.series && <p className="detail__head--series">{article.series}</p>}
+                        <h1>{article.title}</h1>
+                    </div>
+
+                    {/* Illustration pleine largeur ; un visuel vertical est centré sur un fond flouté */}
+                    <figure className={`detail__cover${isPortrait ? ' is-portrait' : ''}`} style={{ '--cover': `url(${article.img})` }}>
+                        <img
+                            src={article.img}
+                            alt={article.alt}
+                            loading="eager"
+                            fetchpriority="high"
+                            style={!isPortrait && article.imgPosition ? { objectPosition: article.imgPosition } : undefined}
+                            ref={coverRef}
+                            onLoad={(e) => checkPortrait(e.currentTarget)}
+                        />
+                    </figure>
+
+                    <div className="detail__intro">
+                        <dl className="detail__meta">
+                            <div><dt>{tr("Catégorie", "Category")}</dt><dd>{article.category.map(c => c.name).join(' · ')}</dd></div>
+                            <div><dt>{tr("Publié le", "Published")}</dt><dd>{article.date}</dd></div>
+                            <div><dt>{tr("Auteur", "Author")}</dt><dd>{article.author}</dd></div>
+                            {article.time && <div><dt>{tr("Lecture", "Reading time")}</dt><dd>{article.time}</dd></div>}
+                        </dl>
+                        <div className="detail__lead">
+                            <p className="detail__lead--resume">{article.recap}</p>
+                            {article.seriesIntro && <p className="detail__lead--seriesIntro">{article.seriesIntro}</p>}
                         </div>
-                    </header>
+                    </div>
                 </div>
             </section>
 
@@ -157,7 +187,7 @@ const ArticleDetail = () => {
                             to={lp(`/blog/articles/${previousArticle.slug}`)}
                             className="detail__previous"
                         >
-                            {tr("Article précédent", "Previous article")}
+                            {isPress ? tr("Communiqué précédent", "Previous release") : tr("Article précédent", "Previous article")}
                         </Link>
                         )}
 
@@ -166,7 +196,7 @@ const ArticleDetail = () => {
                             to={lp(`/blog/articles/${nextArticle.slug}`)}
                             className="detail__next"
                         >
-                            {tr("Article suivant", "Next article")}
+                            {isPress ? tr("Communiqué suivant", "Next release") : tr("Article suivant", "Next article")}
                         </Link>
                         )}
                 </div>

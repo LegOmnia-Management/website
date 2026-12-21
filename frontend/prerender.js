@@ -68,6 +68,8 @@ const STATIC_ROUTES = [
     '/blog/ressources',                                    // blog/Ressources.jsx
     '/blog/webinaires',                                    // blog/Webinaires.jsx
     '/blog/newsletter',                                    // blog/Newsletter.jsx
+    '/blog/actualite-presse',                              // blog/ActualitePresse.jsx
+    '/blog/partenaires',                                   // blog/Partenaires.jsx
     '/cgu',                                                // Cgu.jsx
     '/confidentialite',                                    // Confidentialite.jsx
     // Pages en noindex : prérendues quand même, sinon nginx répondrait 404
@@ -105,6 +107,17 @@ async function prerenderRoute(browser, route) {
 
     // Laisse une marge pour que react-helmet-async ait fini d'écrire le <head>
     await page.waitForSelector('title');
+
+    // index.html contient un aperçu par défaut (og:image, twitter:card) que
+    // SEOHead ajoute à nouveau, page par page. LinkedIn et Facebook lisent la
+    // première balise trouvée : on retire les doublons par défaut pour que
+    // l'image propre à la page soit seule.
+    await page.evaluate(() => {
+        for (const key of ['property="og:image"', 'name="twitter:card"']) {
+            const tags = [...document.head.querySelectorAll(`meta[${key}]`)];
+            tags.slice(0, -1).forEach((tag) => tag.remove());
+        }
+    });
 
     const html = await page.content();
     await page.close();
