@@ -6,12 +6,13 @@ import { articles, localizeArticle } from '../pages/blog/ArticlesList';
 import useLang from '../i18n/useLang';
 
 /**
- * Cartes des communiqués (articles marqués `press: true` dans ArticlesList.jsx).
+ * Cartes des communiqués (articles marqués `press: true` dans ArticlesList.jsx),
+ * ou des webinaires (`webinar: true`) avec `type="webinar"`.
  * `filter` permet de n'afficher qu'une partie, par ex. les partenariats.
  */
-const PressList = ({ filter = () => true }) => {
+const PressList = ({ type = 'press', filter = () => true }) => {
     const { lang, lp } = useLang();
-    const items = articles.filter(a => a.press && filter(a)).map(a => localizeArticle(a, lang));
+    const items = articles.filter(a => a[type] && filter(a)).map(a => localizeArticle(a, lang));
 
     return (
         <section className="articles__content">

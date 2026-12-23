@@ -34,9 +34,11 @@ const ArticleDetail = () => {
 
     // communiqué de presse : rattaché à « Actualité et Presse », navigation entre communiqués
     const isPress = !!rawArticle?.press;
-    const parentPath = isPress ? "/blog/actualite-presse" : "/blog/articles";
-    const parentName = isPress ? tr("Actualité et Presse", "News and Press") : "Articles";
-    const siblings = articles.filter(a => !!a.press === isPress);
+    // webinaire : rattaché à la rubrique « Webinaires »
+    const isWebinar = !!rawArticle?.webinar;
+    const parentPath = isPress ? "/blog/actualite-presse" : isWebinar ? "/blog/webinaires" : "/blog/articles";
+    const parentName = isPress ? tr("Actualité et Presse", "News and Press") : isWebinar ? tr("Webinaires", "Webinars") : "Articles";
+    const siblings = articles.filter(a => !!a.press === isPress && !!a.webinar === isWebinar);
 
     // recup index article en cours
     const currentIndex = siblings.findIndex(a => a.slug === slug);
@@ -128,7 +130,7 @@ const ArticleDetail = () => {
                         </nav>
                     </section>
                 
-                    <Link to={lp(parentPath)} className="detail__backLink">{isPress ? tr("Retour aux communiqués", "Back to press releases") : tr("Retour à la liste des articles", "Back to all articles")}</Link>
+                    <Link to={lp(parentPath)} className="detail__backLink">{isPress ? tr("Retour aux communiqués", "Back to press releases") : isWebinar ? tr("Retour aux webinaires", "Back to webinars") : tr("Retour à la liste des articles", "Back to all articles")}</Link>
                     <div className="detail__head">
                         <p className="detail__head--label">
                             {article.category.map((cat, index) => (

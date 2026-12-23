@@ -16,8 +16,22 @@
  *     img:   importedImage,                     // optionnel
  *   }
  */
-export const latestWebinar = null;
 import CommuniqueCndj from '../assets/img/blog/communique-cndj.webp';
+import WebinaireLancement from '../assets/img/blog/webinaire-lancement.webp';
+
+export const latestWebinar = {
+    title: {
+        fr: 'LegOmnia se lance en direct le 13 janvier 2027 : assistez à la démonstration',
+        en: 'LegOmnia launches live on 13 January 2027: join the demo',
+    },
+    text: {
+        fr: 'Mercredi 13 janvier 2027 à 16 h (heure de Paris), en ligne : démonstration en direct et réponses à vos questions. Inscription gratuite.',
+        en: 'Wednesday 13 January 2027 at 4 p.m. (Paris time), online: live demo and answers to your questions. Free registration.',
+    },
+    date: { fr: '23 décembre 2026', en: '23 December 2026' },
+    href: '/blog/articles/webinaire-lancement-legomnia-13-janvier-2027',
+    img: WebinaireLancement,
+};
 
 export const latestPressRelease = {
     title: {

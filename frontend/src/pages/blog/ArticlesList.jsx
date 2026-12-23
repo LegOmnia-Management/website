@@ -10,10 +10,41 @@ import Art3Illus1 from '../../assets/img/blog/article3_illustration1.png';
 import Art3Illus2 from '../../assets/img/blog/article3_illustration2.png';
 import ArtCndj from '../../assets/img/blog/communique-cndj.webp';
 import ArtCndjEn from '../../assets/img/blog/communique-cndj-en.webp';
+import ArtWebinaire from '../../assets/img/blog/webinaire-lancement.webp';
 import { chronoRobotiqueSvg } from './chronoRobotique';
 import { chronoEspaceSvg } from './chronoEspace';
 
 export const articles = [
+    {
+        id: 9,
+        // Webinaire : affiché dans « Webinaires », pas dans la liste des articles du blog
+        webinar: true,
+        img: ArtWebinaire,
+        ogImage: '/og/webinaire-lancement.jpg',
+        alt: 'Panneau d’affichage à New York, de nuit : « Webinaire de lancement LegOmnia, mercredi 13 janvier 2027, 16h heure de Paris, en ligne, inscription gratuite »',
+        altEn: 'Billboard in New York at night announcing the LegOmnia launch webinar: Wednesday 13 January 2027, 4 p.m. Paris time, online, free registration',
+        lang: 'fr',
+        category: [{
+            name: 'Webinaire',
+            nameEn: 'Webinar',
+            class: 'legaltech'
+        }],
+        title: 'LegOmnia se lance en direct le 13 janvier 2027 : assistez à la démonstration',
+        titleEn: 'LegOmnia launches live on 13 January 2027: join the demo',
+        slug: 'webinaire-lancement-legomnia-13-janvier-2027',
+        seoTitle: 'Webinaire de lancement LegOmnia : 13 janvier 2027, 16 h',
+        seoTitleEn: 'LegOmnia launch webinar: 13 January 2027, 4 p.m. Paris',
+        seoDescription: 'Découvrez en direct l’intelligence artificielle juridique de l’Afrique francophone. Webinaire gratuit, en ligne, le mercredi 13 janvier 2027 à 16 h (Paris).',
+        seoDescriptionEn: 'See the legal AI for French-speaking Africa live. Free online webinar on Wednesday 13 January 2027 at 4 p.m. Paris time.',
+        recap: 'Le mercredi 13 janvier 2027 à 16 h (heure de Paris), LegOmnia lance officiellement sa plateforme d’intelligence artificielle juridique dédiée à l’Afrique francophone. Un webinaire gratuit permettra de la voir à l’œuvre et de poser vos questions.',
+        recapEn: 'On Wednesday 13 January 2027 at 4 p.m. (Paris time), LegOmnia officially launches its legal AI platform for French-speaking Africa. A free webinar lets you see it at work and ask your questions.',
+        author: 'LegOmnia',
+        date: '23 décembre 2026',
+        dateEn: '23 December 2026',
+        isoDate: '2026-12-23',
+        keywords: 'webinaire, LegOmnia, lancement, intelligence artificielle juridique, OHADA, droit africain, legaltech, Afrique francophone',
+        time: '2 min'
+    },
     {
         id: 8,
         series: 'Série « Nouvelles frontières du droit » · Volet 2/4 : New Space',
@@ -257,6 +288,86 @@ export const localizeContent = (content, lang) =>
     content && lang === 'en' && content.htmlEn ? { ...content, html: content.htmlEn } : content;
 
 export const articlesContent = [
+    {
+        id: 9,
+        slug: 'webinaire-lancement-legomnia-13-janvier-2027',
+        html: (
+            <>
+                <p><a className="ui__btn" href="https://my.demio.com/ref/MA04Nn3j5lVC2YMG" target="_blank" rel="noopener noreferrer">S’inscrire au webinaire</a></p>
+                <h2>Le droit existe, encore faut-il le trouver</h2>
+                <p>Un avocat d’Abidjan prépare ses conclusions. Il lui faut l’acte uniforme applicable, le texte national qui le complète et les décisions qui l’interprètent. Ces sources existent, mais elles sont dispersées, souvent sur papier et rarement reliées entre elles.</p>
+                <p>Pour les praticiens, ce sont des heures de recherche. Pour les entreprises qui investissent sur le continent, c’est une incertitude de plus.</p>
+                <p>LegOmnia réunit dans un même environnement les textes OHADA, les droits nationaux, la jurisprudence et les journaux officiels. Son assistant, Omnia, répond aux questions posées en langage naturel et renvoie aux articles, arrêts et textes sur lesquels il s’appuie. Omnia ne devine pas. Il cite.</p>
+                <h2>Au programme</h2>
+                <ul>
+                    <li><strong>Rechercher</strong> : poser une question en langage naturel ou par mots-clés, et obtenir les textes les plus pertinents.</li>
+                    <li><strong>Lire une décision dans son contexte</strong> : retrouver son cadre légal, les articles cités et une analyse.</li>
+                    <li><strong>Analyser un document</strong> : résumer un contrat, un code ou une décision, et en extraire les droits et les obligations.</li>
+                    <li><strong>Construire un dossier</strong> : structurer une argumentation à partir de vos documents et de la jurisprudence.</li>
+                    <li><strong>Échanger</strong> : poser vos questions en direct.</li>
+                </ul>
+                <h2>À qui s’adresse ce webinaire ?</h2>
+                <ul>
+                    <li>Avocats, notaires et magistrats</li>
+                    <li>Juristes d’entreprise et directions juridiques</li>
+                    <li>Enseignants, chercheurs et étudiants en droit</li>
+                    <li>Institutions, administrations et investisseurs actifs en Afrique</li>
+                </ul>
+                <h2>Une technologie au service de la souveraineté juridique</h2>
+                <p>LegOmnia travaille aussi avec les institutions. En Côte d’Ivoire, le Centre National de Documentation Juridique (CNDJ) et LegOmnia ont signé <a href="/blog/articles/partenariat-legomnia-cndj-jurisprudence-ivoirienne">un accord de partenariat</a> pour la valorisation numérique de la jurisprudence ivoirienne. Le CNDJ conserve la pleine maîtrise de ses données.</p>
+                <p className="detail__quote">« Cette signature marque une étape décisive. Elle démontre qu’innovation et souveraineté numérique vont de pair. »</p>
+                <p className="detail__signature">— Jean-Patrick Bertaud, cofondateur et président de LegOmnia</p>
+                <p>La même approche guide l’accompagnement des États : numériser la jurisprudence, les textes et les archives juridiques avec des solutions souveraines et locales.</p>
+                <h2>Informations pratiques</h2>
+                <ul>
+                    <li><strong>Date</strong> : mercredi 13 janvier 2027</li>
+                    <li><strong>16 h</strong> : Paris, Brazzaville, Cotonou, Kinshasa, Libreville, N’Djamena, Niamey, Yaoundé</li>
+                    <li><strong>15 h (GMT)</strong> : Abidjan, Bamako, Conakry, Dakar, Lomé, Ouagadougou</li>
+                    <li><strong>Format</strong> : en ligne, inscription gratuite</li>
+                    <li><strong>Contact</strong> : <a href="mailto:contact@legomnia.com">contact@legomnia.com</a></li>
+                </ul>
+                <p><a className="ui__btn" href="https://my.demio.com/ref/MA04Nn3j5lVC2YMG" target="_blank" rel="noopener noreferrer">Réserver ma place</a></p>
+            </>
+        ),
+        htmlEn: (
+            <>
+                <p><a className="ui__btn" href="https://my.demio.com/ref/MA04Nn3j5lVC2YMG" target="_blank" rel="noopener noreferrer">Register for the webinar</a></p>
+                <h2>The law exists. Finding it is another matter</h2>
+                <p>A lawyer in Abidjan is preparing a brief. It takes the applicable OHADA Uniform Act, the national legislation that supplements it and the decisions that interpret it. These sources exist, but they are scattered, often on paper and rarely linked to one another.</p>
+                <p>For practitioners, that means hours of research. For companies investing on the continent, it is one more uncertainty.</p>
+                <p>LegOmnia brings OHADA texts, national laws, case law and official gazettes together in one place. Its assistant, Omnia, answers questions asked in natural language and points to the articles, rulings and texts it relies on. Omnia does not guess. It cites.</p>
+                <h2>On the programme</h2>
+                <ul>
+                    <li><strong>Search</strong>: ask a question in natural language or by keyword, and get the most relevant texts.</li>
+                    <li><strong>Read a decision in context</strong>: see its legal framework, the articles cited and an analysis.</li>
+                    <li><strong>Analyse a document</strong>: summarise a contract, a code or a decision, and extract its rights and obligations.</li>
+                    <li><strong>Build a case</strong>: structure an argument from your own documents and from case law.</li>
+                    <li><strong>Discuss</strong>: ask your questions live.</li>
+                </ul>
+                <h2>Who is this webinar for?</h2>
+                <ul>
+                    <li>Lawyers, notaries and judges</li>
+                    <li>In-house counsel and legal departments</li>
+                    <li>Law teachers, researchers and students</li>
+                    <li>Institutions, public administrations and investors active in Africa</li>
+                </ul>
+                <h2>Technology at the service of legal sovereignty</h2>
+                <p>LegOmnia also works with institutions. In Côte d’Ivoire, the National Centre for Legal Documentation (CNDJ) and LegOmnia have signed <a href="/en/blog/articles/partenariat-legomnia-cndj-jurisprudence-ivoirienne">a partnership agreement</a> for the digital enhancement of Ivorian case law. The CNDJ retains full control of its data.</p>
+                <p className="detail__quote">“This signing marks a decisive milestone. It shows that innovation and digital sovereignty go hand in hand.”</p>
+                <p className="detail__signature">— Jean-Patrick Bertaud, co-founder and Chairman of LegOmnia</p>
+                <p>The same approach guides our work with governments: digitising case law, legislation and legal archives with sovereign, local solutions.</p>
+                <h2>Practical information</h2>
+                <ul>
+                    <li><strong>Date</strong>: Wednesday 13 January 2027</li>
+                    <li><strong>4 p.m.</strong>: Paris, Brazzaville, Cotonou, Kinshasa, Libreville, N’Djamena, Niamey, Yaoundé</li>
+                    <li><strong>3 p.m. (GMT)</strong>: Abidjan, Bamako, Conakry, Dakar, Lomé, Ouagadougou</li>
+                    <li><strong>Format</strong>: online, free registration</li>
+                    <li><strong>Contact</strong>: <a href="mailto:contact@legomnia.com">contact@legomnia.com</a></li>
+                </ul>
+                <p><a className="ui__btn" href="https://my.demio.com/ref/MA04Nn3j5lVC2YMG" target="_blank" rel="noopener noreferrer">Reserve my seat</a></p>
+            </>
+        ),
+    },
     {
         id: 8,
         slug: 'afrique-droit-de-l-espace-new-space',

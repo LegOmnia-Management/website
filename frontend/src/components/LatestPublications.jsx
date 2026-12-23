@@ -14,7 +14,7 @@ import { latestWebinar, latestPressRelease, latestResource } from '../data/publi
 const LatestPublications = () => {
     const { lang, lp, tr } = useLang();
 
-    const article = localizeArticle(articles.find(a => !a.press), lang);
+    const article = localizeArticle(articles.find(a => !a.press && !a.webinar), lang);
     const pick = (field) => field?.[lang] ?? field?.fr;
 
     // une rubrique sans publication n'est pas affichée
@@ -46,7 +46,7 @@ const LatestPublications = () => {
             href: lp(`/blog/articles/${article.slug}`),
             cta: tr("Lire l'article", "Read the article"),
         },
-        buildItem('webinar', tr("Webinaire", "Webinar"), latestWebinar, tr("Voir le webinaire", "Watch the webinar")),
+        buildItem('webinar', tr("Webinaire", "Webinar"), latestWebinar, tr("Découvrir le webinaire", "About the webinar")),
         buildItem('press', tr("Communiqué", "Press release"), latestPressRelease, tr("Lire le communiqué", "Read the release")),
         buildItem('resource', tr("Ressource", "Resource"), latestResource, tr("Consulter la ressource", "View the resource")),
     ].filter(Boolean);
