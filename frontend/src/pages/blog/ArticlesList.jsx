@@ -293,6 +293,7 @@ export const articlesContent = [
         slug: 'webinaire-lancement-legomnia-13-janvier-2027',
         html: (
             <>
+                <p><strong>Inscription gratuite :</strong> <a href="https://my.demio.com/ref/MA04Nn3j5lVC2YMG" target="_blank" rel="noopener noreferrer">https://my.demio.com/ref/MA04Nn3j5lVC2YMG</a></p>
                 <p><a className="ui__btn" href="https://my.demio.com/ref/MA04Nn3j5lVC2YMG" target="_blank" rel="noopener noreferrer">S’inscrire au webinaire</a></p>
                 <h2>Le droit existe, encore faut-il le trouver</h2>
                 <p>Un avocat d’Abidjan prépare ses conclusions. Il lui faut l’acte uniforme applicable, le texte national qui le complète et les décisions qui l’interprètent. Ces sources existent, mais elles sont dispersées, souvent sur papier et rarement reliées entre elles.</p>
@@ -326,11 +327,13 @@ export const articlesContent = [
                     <li><strong>Format</strong> : en ligne, inscription gratuite</li>
                     <li><strong>Contact</strong> : <a href="mailto:contact@legomnia.com">contact@legomnia.com</a></li>
                 </ul>
+                <p><strong>Inscription :</strong> <a href="https://my.demio.com/ref/MA04Nn3j5lVC2YMG" target="_blank" rel="noopener noreferrer">https://my.demio.com/ref/MA04Nn3j5lVC2YMG</a></p>
                 <p><a className="ui__btn" href="https://my.demio.com/ref/MA04Nn3j5lVC2YMG" target="_blank" rel="noopener noreferrer">Réserver ma place</a></p>
             </>
         ),
         htmlEn: (
             <>
+                <p><strong>Free registration:</strong> <a href="https://my.demio.com/ref/MA04Nn3j5lVC2YMG" target="_blank" rel="noopener noreferrer">https://my.demio.com/ref/MA04Nn3j5lVC2YMG</a></p>
                 <p><a className="ui__btn" href="https://my.demio.com/ref/MA04Nn3j5lVC2YMG" target="_blank" rel="noopener noreferrer">Register for the webinar</a></p>
                 <h2>The law exists. Finding it is another matter</h2>
                 <p>A lawyer in Abidjan is preparing a brief. It takes the applicable OHADA Uniform Act, the national legislation that supplements it and the decisions that interpret it. These sources exist, but they are scattered, often on paper and rarely linked to one another.</p>
@@ -364,6 +367,7 @@ export const articlesContent = [
                     <li><strong>Format</strong>: online, free registration</li>
                     <li><strong>Contact</strong>: <a href="mailto:contact@legomnia.com">contact@legomnia.com</a></li>
                 </ul>
+                <p><strong>Registration:</strong> <a href="https://my.demio.com/ref/MA04Nn3j5lVC2YMG" target="_blank" rel="noopener noreferrer">https://my.demio.com/ref/MA04Nn3j5lVC2YMG</a></p>
                 <p><a className="ui__btn" href="https://my.demio.com/ref/MA04Nn3j5lVC2YMG" target="_blank" rel="noopener noreferrer">Reserve my seat</a></p>
             </>
         ),
