@@ -118,7 +118,7 @@ class Component extends DCLogic {
     var g = G[cur];
     var plan = function (base, key, o) {
       var x = g[key];
-      return Object.assign({}, base, o, { priced: true, quote: false, href: '#inscription', list: m(x) + '/mois', now: n(parMois(x, key)), tagText: yearly ? (key === 'pra' ? 'Early access · −33 %' : key === 'ess' ? 'Annuel · −17 %' : 'Early access · −15 %') : (key === 'pra' ? 'Early access · −20 %' : 'Early access · −7 %'), sub: yearly ? m(total(x, key)) + ' facturés par an' + (key === 'pra' ? ' · 4 mois offerts' : key === 'ess' ? ' · 2 mois offerts' : '') : 'facturé chaque mois, sans engagement' });
+      return Object.assign({}, base, o, { priced: true, quote: false, href: '#inscription', list: m(x) + '/mois', now: n(yearly && cur === 'EUR' ? Math.floor(parMois(x, key)) : parMois(x, key)), tagText: yearly ? (key === 'pra' ? 'Early access · −33 %' : key === 'ess' ? 'Annuel · −17 %' : 'Early access · −15 %') : (key === 'pra' ? 'Early access · −20 %' : 'Early access · −7 %'), sub: yearly ? m(total(x, key)) + ' facturés par an' + (key === 'pra' ? ' · 4 mois offerts' : key === 'ess' ? ' · 2 mois offerts' : '') : 'facturé chaque mois, sans engagement' });
     };
     var plans = [
       plan(light, 'etu', { name: 'Étudiant', featured: false, from: false, tagline: 'Pour apprendre, réviser et préparer ses examens.', cta: 'Commencer l’essai', features: ['OHADA + 1 pays au choix', 'Recherche intelligente', '30 questions à l’assistant IA par mois', '5 analyses de documents par mois', 'Sur justificatif étudiant'] }),
