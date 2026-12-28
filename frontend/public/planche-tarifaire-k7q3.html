@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<title>Tarifs LegOmnia</title>
+<link rel="stylesheet" href="/planche-tarifaire-k7q3-assets/vendor/google-fonts/fonts.css">
+<script src="/planche-tarifaire-k7q3-assets/vendor/open-from-disk.js" data-key="01ceaa18-6c7a-4a3d-89a8-bb4f7df915dd" data-page="Main.dc.html" onerror="if(location.protocol==='file:')document.addEventListener('DOMContentLoaded',function(){document.body.textContent='This page needs the files beside it. Extract the whole .zip file first, then open the page from the extracted folder.'})"></script>
+<script src="/planche-tarifaire-k7q3-assets/vendor/react.js"></script>
+<script src="/planche-tarifaire-k7q3-assets/vendor/react-dom.js"></script>
+<script src="/planche-tarifaire-k7q3-assets/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FBFAF4}
+a{color:#2E2A8C}a:hover{color:#1E1B3A}
+button:focus-visible,a:focus-visible{outline:3px solid #6B63D6;outline-offset:2px}
+</style>
+</helmet>
+<main style="font-family: Inter, system-ui, sans-serif; color: #1E1B2E; background: #FBFAF4; padding: 64px 24px 72px; box-sizing: border-box">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 36px">
+
+<header style="display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center">
+<span style="font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #4A3FC4">Tarifs</span>
+<h1 style="margin: 0; font-family: Inter, system-ui, sans-serif; font-weight: 700; letter-spacing: -0.02em; font-size: 46px; line-height: 1.15; color: #1F1D3D; max-width: 760px">Le droit africain, au prix de votre <em style="font-style: normal; color: #4A3FC4">ambition</em></h1>
+<p style="margin: 0; font-size: 17px; line-height: 1.55; color: #4D4A6E; max-width: 680px">De l'amphithéâtre au cabinet, une offre pour chaque pratique. Chaque réponse cite ses sources : jurisprudence, codes, journaux officiels et textes OHADA, UEMOA, CEMAC, CEDEAO, CIMA et OAPI.</p>
+<p style="margin: 0; font-size: 14px; color: #55516B">7 jours d'essai gratuit · sans engagement en mensuel</p>
+</header>
+
+<div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px">
+<div role="group" aria-label="Périodicité" style="display: flex; gap: 4px; padding: 4px; border-radius: 999px; background: #FFFFFF; border: 1px solid #E2DEEA">
+<sc-for list="{{billTabs}}" as="t" hint-placeholder-count="2"><button type="button" aria-pressed="{{t.pressed}}" onClick="{{t.pick}}" style="{{t.style}}">{{t.label}}</button></sc-for>
+</div>
+<div role="group" aria-label="Devise" style="display: flex; gap: 4px; padding: 4px; border-radius: 999px; background: #FFFFFF; border: 1px solid #E2DEEA">
+<sc-for list="{{curTabs}}" as="t" hint-placeholder-count="2"><button type="button" aria-pressed="{{t.pressed}}" onClick="{{t.pick}}" style="{{t.style}}">{{t.label}}</button></sc-for>
+</div>
+<span style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 16px; border-radius: 999px; background: #E9F7C8; color: #2F4A08; font-size: 13px; font-weight: 700">Early access : jusqu'à −33 %, jusqu'au 31 mars 2027 inclus</span>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 18px; align-items: stretch">
+<sc-for list="{{plans}}" as="pl" hint-placeholder-count="4">
+<article style="{{pl.card}}">
+<sc-if value="{{pl.featured}}" hint-placeholder-val="{{ false }}"><span style="position: absolute; top: -13px; left: 22px; height: 26px; padding: 0 12px; border-radius: 999px; background: #6B63D6; color: #FFFFFF; font-size: 11px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; display: inline-flex; align-items: center">Recommandé</span></sc-if>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<h2 style="margin: 0; font-family: Inter, system-ui, sans-serif; font-weight: 700; letter-spacing: -0.01em; font-size: 25px">{{pl.name}}</h2>
+<p style="{{pl.muted}}">{{pl.tagline}}</p>
+</div>
+<sc-if value="{{pl.priced}}" hint-placeholder-val="{{ true }}"><div style="display: flex; flex-direction: column; gap: 4px">
+<span style="{{pl.tag}}">{{pl.tagText}}</span>
+<span style="{{pl.old}}">{{pl.list}}</span>
+<div style="display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap">
+<sc-if value="{{pl.from}}" hint-placeholder-val="{{ false }}"><span style="font-size: 14px; font-weight: 600">dès</span></sc-if>
+<span style="font-size: 42px; font-weight: 800; letter-spacing: -0.02em; line-height: 1">{{pl.now}}</span>
+<span style="font-size: 14px; font-weight: 600">{{unit}}</span>
+</div>
+<span style="{{pl.muted}}">{{pl.sub}}</span>
+</div></sc-if>
+<sc-if value="{{pl.quote}}" hint-placeholder-val="{{ false }}"><div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 34px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.1">Sur devis</span>
+<span style="{{pl.muted}}">Un tarif adapté à la taille de votre équipe.</span>
+</div></sc-if>
+<a href="{{pl.href}}" style="{{pl.btn}}">{{pl.cta}}</a>
+<ul style="{{pl.list2}}">
+<sc-for list="{{pl.features}}" as="f" hint-placeholder-count="5">
+<li style="display: flex; gap: 10px; align-items: flex-start"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="{{pl.check}}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 16px; margin-top: 2px"><path d="M5 12.5l4.5 4.5L19 7"></path></svg><span>{{f}}</span></li>
+</sc-for>
+</ul>
+</article>
+</sc-for>
+</div>
+
+<section aria-labelledby="opts" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px">
+<div style="background: #FFFFFF; border: 1px solid #E6E2F3; border-radius: 16px; padding: 22px 24px; display: flex; flex-direction: column; gap: 6px">
+<h3 id="opts" style="margin: 0; font-size: 16px; font-weight: 700; color: #1F1D3D">Pays supplémentaire · formule Essentielle</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #4D4A6E">Ajoutez la jurisprudence, les codes et le journal officiel d'un autre pays à votre formule. {{seuil}} pays supplémentaires, Praticien, qui inclut tous les pays, devient plus avantageux.</p>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E6E2F3; border-radius: 16px; padding: 22px 24px; display: flex; flex-direction: column; gap: 6px">
+<h3 style="margin: 0; font-size: 16px; font-weight: 700; color: #1F1D3D">Utilisateur supplémentaire · formule Cabinet</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #4D4A6E">Au-delà des 3 utilisateurs inclus : tarif sur devis.</p>
+</div>
+<div style="background: #1E1B3A; color: #FFFFFF; border-radius: 16px; padding: 22px 24px; display: flex; flex-direction: column; gap: 6px">
+<h3 style="margin: 0; font-size: 16px; font-weight: 700">Institutions et universités</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #D6D3EC">Licences de site, cours suprêmes, ministères, organisations régionales : sur devis. <a href="mailto:contact@legomnia.com" style="color: #FFFFFF; font-weight: 700">contact@legomnia.com</a></p>
+</div>
+</section>
+
+<p style="margin: 0; font-size: 12.5px; line-height: 1.6; color: #55516B; text-align: center; max-width: 920px; align-self: center">Tarifs hors taxes, affichés par mois. Early access, pour toute souscription jusqu'au 31 mars 2027 inclus : −7 % en mensuel sur Étudiant et Essentielle, −15 % en annuel sur Étudiant ; −20 % en mensuel et −33 % en annuel (4 mois offerts) sur Praticien. Essentielle en annuel : −17 % (2 mois offerts). Usage illimité soumis à une politique d'usage raisonnable. 1 € = 655,957 FCFA (parité fixe). LegOmnia assiste le professionnel, qui reste responsable de son analyse.</p>
+
+</div>
+</main>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1360,"height":1320}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { bill: 'year', cur: 'EUR' }; }
+  renderVals() {
+    var self = this;
+    var bill = this.state.bill, cur = this.state.cur;
+    var yearly = bill === 'year';
+    // Prix de départ par mois. Mensuel : −7 % (Étudiant, Essentielle, pays), −20 % (Praticien). Annuel : −15 % (Étudiant) ; 10 mensualités, soit −17 % (Essentielle, pays) ; Praticien : 10 mensualités puis −20 %, soit −33 %.
+    // ess et pra = prix Stripe (Application 1 pays + OHADA, Application couverture complète) ; pays = supplément Stripe.
+    var G = {
+      EUR: { etu: 14, ess: 79, pra: 150, pays: 25 },
+      XOF: { etu: 9000, ess: 51500, pra: 98000, pays: 16000 }
+    };
+    var total = function (x, key) { return Math.round(yearly ? (key === 'pra' ? x * 10 * 80 : key === 'etu' ? x * 12 * 85 : x * 10 * 100) : x * (key === 'pra' ? 80 : 93)) / 100; };
+    var parMois = function (x, key) { return yearly ? total(x, key) / 12 : total(x, key); };
+    var sym = cur === 'EUR' ? '€' : 'FCFA';
+    var n = function (x) { var r = cur === 'EUR' ? Math.round(x * 100) / 100 : Math.round(x); var d = r % 1 ? 2 : 0; return new Intl.NumberFormat('fr-FR', { minimumFractionDigits: d, maximumFractionDigits: d }).format(r); };
+    var m = function (x) { return n(x) + ' ' + sym; };
+    var pill = function (on) { return 'min-height: 40px; padding: 0 16px; border-radius: 999px; border: 0; cursor: pointer; font: inherit; font-size: 13px; font-weight: 600; ' + (on ? 'background: #2E2A8C; color: #FFFFFF;' : 'background: transparent; color: #4D4A6E;'); };
+    var tabs = function (list, key) { return list.map(function (t) { var on = self.state[key] === t.id; return { label: t.label, pressed: on ? 'true' : 'false', style: pill(on), pick: function () { var s = {}; s[key] = t.id; self.setState(s); } }; }); };
+    var light = { card: 'position: relative; background: #FFFFFF; color: #1E1B2E; border: 1px solid #E6E2F3; border-radius: 18px; padding: 28px 22px; display: flex; flex-direction: column; gap: 20px; box-shadow: 0 10px 30px -18px rgba(70,63,168,0.35);', muted: 'margin: 0; font-size: 13.5px; line-height: 1.5; color: #55516B;', old: 'font-size: 14px; color: #6B6987; text-decoration: line-through;', tag: 'align-self: flex-start; padding: 3px 9px; border-radius: 6px; background: #E9F7C8; color: #2F4A08; font-size: 11.5px; font-weight: 700;', btn: 'display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 12px; border: 1px solid #CFC9EA; background: #FAF8F1; color: #1E1B2E; font-weight: 700; font-size: 15px; text-decoration: none;', list2: 'list-style: none; margin: 0; padding: 18px 0 0; border-top: 1px solid #ECEAF3; display: flex; flex-direction: column; gap: 11px; font-size: 13.5px; line-height: 1.45;', check: '#4A3FC4' };
+    var dark = { card: 'position: relative; background: #1E1B3A; color: #FFFFFF; border: 0; border-radius: 18px; padding: 28px 22px; display: flex; flex-direction: column; gap: 20px; box-shadow: 0 28px 50px -20px rgba(70,63,168,0.6);', muted: 'margin: 0; font-size: 13.5px; line-height: 1.5; color: #D6D3EC;', old: 'font-size: 14px; color: #B9B5D6; text-decoration: line-through;', tag: 'align-self: flex-start; padding: 3px 9px; border-radius: 6px; background: #E9F7C8; color: #2F4A08; font-size: 11.5px; font-weight: 700;', btn: 'display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 12px; background: #6B63D6; color: #FFFFFF; font-weight: 700; font-size: 15px; text-decoration: none;', list2: 'list-style: none; margin: 0; padding: 18px 0 0; border-top: 1px solid #36325C; display: flex; flex-direction: column; gap: 11px; font-size: 13.5px; line-height: 1.45;', check: '#B4AEF5' };
+    var g = G[cur];
+    var plan = function (base, key, o) {
+      var x = g[key];
+      return Object.assign({}, base, o, { priced: true, quote: false, href: '#inscription', list: m(x) + '/mois', now: n(parMois(x, key)), tagText: yearly ? (key === 'pra' ? 'Early access · −33 %' : key === 'ess' ? 'Annuel · −17 %' : 'Early access · −15 %') : (key === 'pra' ? 'Early access · −20 %' : 'Early access · −7 %'), sub: yearly ? m(total(x, key)) + ' facturés par an' + (key === 'pra' ? ' · 4 mois offerts' : key === 'ess' ? ' · 2 mois offerts' : '') : 'facturé chaque mois, sans engagement' });
+    };
+    var plans = [
+      plan(light, 'etu', { name: 'Étudiant', featured: false, from: false, tagline: 'Pour apprendre, réviser et préparer ses examens.', cta: 'Commencer l’essai', features: ['OHADA + 1 pays au choix', 'Recherche intelligente', '30 questions à l’assistant IA par mois', '5 analyses de documents par mois', 'Sur justificatif étudiant'] }),
+      plan(light, 'ess', { name: 'Essentielle', featured: false, from: false, tagline: 'Pour le juriste ou l’entrepreneur qui consulte régulièrement.', cta: 'Commencer l’essai', features: ['OHADA + 1 pays au choix (pays supplémentaires en option)', '150 questions à l’assistant IA par mois', '20 analyses de documents par mois', '10 mémos générés par mois', '2 Go de stockage', 'Support par e-mail'] }),
+      plan(dark, 'pra', { name: 'Praticien', featured: true, from: false, tagline: 'Pour l’avocat, le notaire ou le conseil en exercice.', cta: 'Commencer l’essai', features: ['Tous les pays et organisations : OHADA, UEMOA, CEMAC, CEDEAO, CIMA, OAPI', 'Assistant IA, analyses et mémos illimités', '20 Go de stockage', 'Support prioritaire'] }),
+      Object.assign({}, light, { priced: false, quote: true, href: 'mailto:contact@legomnia.com', name: 'Cabinet', featured: false, from: false, tagline: 'Pour les cabinets, directions juridiques et études.', cta: 'Nous contacter', features: ['Tout Praticien, pour chaque membre', '3 utilisateurs inclus, extensible selon vos besoins', '500 Go de stockage partagé', 'Espace collaboratif et console d’administration', 'Onboarding, formation et interlocuteur dédié'] })
+    ];
+    return {
+      billTabs: tabs([{ id: 'month', label: 'Mensuel · jusqu’à −20 %' }, { id: 'year', label: 'Annuel · jusqu’à −33 %' }], 'bill'),
+      curTabs: tabs([{ id: 'EUR', label: 'Euro €' }, { id: 'XOF', label: 'FCFA' }], 'cur'),
+      seuil: yearly ? 'Dès deux' : 'Dès trois',
+      unit: sym + '/mois',
+      plans: plans,
+      extraCountry: m(parMois(g.pays)) + '/mois'
+    };
+  }
+}
+</script>
+</body>
+</html>
