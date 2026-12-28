@@ -100,29 +100,30 @@ class Component extends DCLogic {
     var self = this;
     var bill = this.state.bill, cur = this.state.cur;
     var yearly = bill === 'year';
-    // Prix de départ par mois. Mensuel : −7 % (Étudiant, Essentielle, pays), −20 % (Praticien). Annuel : −15 % (Étudiant) ; 10 mensualités, soit −17 % (Essentielle, pays) ; Praticien : 10 mensualités puis −20 %, soit −33 %.
+    // Prix de départ par mois en euros. Mensuel : −7 % (Étudiant), −8 % (Essentielle), −20 % (Praticien). Annuel : −21 % (Étudiant) ; 10 mensualités, soit −18 % (Essentielle) ; Praticien : 10 mensualités puis −20 %, soit −33 %.
+    // FCFA = prix en euros × 655,957, arrondi au multiple de 50 le plus proche : les remises restent les mêmes dans les deux devises.
     // ess et pra = prix Stripe (Application 1 pays + OHADA, Application couverture complète) ; pays = supplément Stripe.
-    var G = {
-      EUR: { etu: 14, ess: 79, pra: 150, pays: 25 },
-      XOF: { etu: 9000, ess: 51500, pra: 98000, pays: 16000 }
-    };
+    var EL = { etu: 14, ess: 79, pra: 150, pays: 25 };
+    var XL = { etu: 9200, ess: 51800, pra: 98400, pays: 16400 };
     var total = function (x, key) { return Math.round(yearly ? (key === 'pra' ? x * 10 * 80 : key === 'etu' ? x * 12 * 85 : x * 10 * 100) : x * (key === 'pra' ? 80 : 93)) / 100; };
     var parMois = function (x, key) { return yearly ? total(x, key) / 12 : total(x, key); };
     var sym = cur === 'EUR' ? '€' : 'FCFA';
     var n = function (x) { var r = Math.floor(x); return new Intl.NumberFormat('fr-FR', { minimumFractionDigits: 0, maximumFractionDigits: 0 }).format(r); };
     var m = function (x) { return n(x) + ' ' + sym; };
+    var listOf = function (key) { return cur === 'EUR' ? EL[key] : XL[key]; };
+    var amount = function (eur, key) { return cur === 'EUR' ? Math.floor(eur) : Math.round(XL[key] * Math.floor(eur) / EL[key] / 50) * 50; };
     var pill = function (on) { return 'min-height: 40px; padding: 0 16px; border-radius: 999px; border: 0; cursor: pointer; font: inherit; font-size: 13px; font-weight: 600; ' + (on ? 'background: #2E2A8C; color: #FFFFFF;' : 'background: transparent; color: #4D4A6E;'); };
     var tabs = function (list, key) { return list.map(function (t) { var on = self.state[key] === t.id; return { label: t.label, pressed: on ? 'true' : 'false', style: pill(on), pick: function () { var s = {}; s[key] = t.id; self.setState(s); } }; }); };
     var light = { card: 'position: relative; background: #FFFFFF; color: #1E1B2E; border: 1px solid #E6E2F3; border-radius: 18px; padding: 28px 22px; display: flex; flex-direction: column; gap: 20px; box-shadow: 0 10px 30px -18px rgba(70,63,168,0.35);', muted: 'margin: 0; font-size: 13.5px; line-height: 1.5; color: #55516B;', old: 'font-size: 14px; color: #6B6987; text-decoration: line-through;', tag: 'align-self: flex-start; padding: 3px 9px; border-radius: 6px; background: #E9F7C8; color: #2F4A08; font-size: 11.5px; font-weight: 700;', btn: 'display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 12px; border: 1px solid #CFC9EA; background: #FAF8F1; color: #1E1B2E; font-weight: 700; font-size: 15px; text-decoration: none;', list2: 'list-style: none; margin: 0; padding: 18px 0 0; border-top: 1px solid #ECEAF3; display: flex; flex-direction: column; gap: 11px; font-size: 13.5px; line-height: 1.45;', check: '#4A3FC4' };
     var dark = { card: 'position: relative; background: #1E1B3A; color: #FFFFFF; border: 0; border-radius: 18px; padding: 28px 22px; display: flex; flex-direction: column; gap: 20px; box-shadow: 0 28px 50px -20px rgba(70,63,168,0.6);', muted: 'margin: 0; font-size: 13.5px; line-height: 1.5; color: #D6D3EC;', old: 'font-size: 14px; color: #B9B5D6; text-decoration: line-through;', tag: 'align-self: flex-start; padding: 3px 9px; border-radius: 6px; background: #E9F7C8; color: #2F4A08; font-size: 11.5px; font-weight: 700;', btn: 'display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 12px; background: #6B63D6; color: #FFFFFF; font-weight: 700; font-size: 15px; text-decoration: none;', list2: 'list-style: none; margin: 0; padding: 18px 0 0; border-top: 1px solid #36325C; display: flex; flex-direction: column; gap: 11px; font-size: 13.5px; line-height: 1.45;', check: '#B4AEF5' };
-    var g = G[cur];
     var plan = function (base, key, o) {
-      var x = g[key];
-      // Remise recalculée à partir du montant affiché (arrondi vers le bas), dans la devise affichée.
-      var shown = Math.floor(parMois(x, key));
-      var pct = Math.round((x - shown) / x * 100);
+      var list = listOf(key);
+      var now = amount(parMois(EL[key], key), key);
+      // Remise recalculée à partir du montant affiché, dans la devise affichée.
+      var pct = Math.round((list - now) / list * 100);
       var off = '−' + pct + ' %';
-      return Object.assign({}, base, o, { priced: true, quote: false, href: '#inscription', list: m(x) + '/mois', now: n(parMois(x, key)), tagText: yearly ? (key === 'ess' ? 'Annuel · ' : 'Early access · ') + off : 'Early access · ' + off, sub: yearly ? m(total(x, key)) + ' facturés par an' + (key === 'pra' ? ' · 4 mois offerts' : key === 'ess' ? ' · 2 mois offerts' : '') : 'facturé chaque mois, sans engagement' });
+      var tot = amount(total(EL[key], key), key);
+      return Object.assign({}, base, o, { priced: true, quote: false, href: '#inscription', list: m(list) + '/mois', now: n(now), tagText: yearly ? (key === 'ess' ? 'Annuel · ' : 'Early access · ') + off : 'Early access · ' + off, sub: yearly ? m(tot) + ' facturés par an' + (key === 'pra' ? ' · 4 mois offerts' : key === 'ess' ? ' · 2 mois offerts' : '') : 'facturé chaque mois, sans engagement' });
     };
     var plans = [
       plan(light, 'etu', { name: 'Étudiant', featured: false, from: false, tagline: 'Pour apprendre, réviser et préparer ses examens.', cta: 'Commencer l’essai', features: ['OHADA + 1 pays au choix', 'Recherche intelligente', '30 questions à l’assistant IA par mois', '5 analyses de documents par mois', 'Sur justificatif étudiant'] }),
@@ -136,7 +137,7 @@ class Component extends DCLogic {
       seuil: yearly ? 'Dès deux' : 'Dès trois',
       unit: sym + '/mois',
       plans: plans,
-      extraCountry: m(parMois(g.pays)) + '/mois'
+      extraCountry: m(amount(parMois(EL.pays, 'pays'), 'pays')) + '/mois'
     };
   }
 }
