@@ -15,6 +15,20 @@ const SUBSCRIBE_URL = "https://4e427ef9.sibforms.com/serve/MUIFAPDN2gwe8jwDZl0aG
 // Éditions de la newsletter : la page de chaque édition est une page statique (public/newsletter/...)
 const EDITIONS = [
     {
+        id: 'numero-9',
+        number: '9',
+        href: '/newsletter/numero-9/',
+        date: { fr: 'Semaine du 20 au 27 décembre 2026', en: 'Week of 20 to 27 December 2026' },
+        title: {
+            fr: "La Revue de Presse Juridique d'Afrique Francophone",
+            en: "The Legal Press Review of French-speaking Africa",
+        },
+        intro: {
+            fr: "Code général des impôts du Sénégal rejeté en commission, budgets 2027 du Cameroun, du Togo et du Burkina Faso, nouvelle loi minière en Guinée équatoriale, nucléaire civil et AES : onze sujets de la semaine, sourcés.",
+            en: "Senegal's tax code sent back to committee, 2027 budgets in Cameroon, Togo and Burkina Faso, a new mining law in Equatorial Guinea, civil nuclear energy and the AES: eleven stories of the week, sourced.",
+        },
+    },
+    {
         id: 'numero-7',
         number: '7',
         href: '/newsletter/numero-7/',
